@@ -88,7 +88,7 @@ nav{display:flex;overflow-x:auto;margin-left:auto;scrollbar-width:none}nav a{fle
 <section class="band duel" id="target"><div class="in"><h2>Target nilai masuk</h2><p class="lead">Ketik jurusan dan kampus tujuanmu, lalu lihat nilai yang sebaiknya kamu kejar.</p>
 <button type="button" class="pick" data-k="hero-prodi"></button>
 <div class="tg" aria-live="polite"><div><p>Rapor untuk SNBP</p><b id="tg-r"></b><small>rata-rata rapor dan mapel pendukung, tanpa prestasi</small></div><div><p>TKA untuk SNBP</p><b id="tg-t"></b><small>rata-rata 5 mata uji, skala 200–800</small><br><em id="tg-tk"></em></div><div><p>UTBK untuk SNBT</p><b id="tg-u"></b><small>rata-rata 7 subtes</small><br><em id="tg-uk"></em></div></div>
-<div class="det"><div><h3>Target tiap subtes UTBK</h3><div class="sb" id="tg-s"></div></div>
+<div class="det"><div><h3>Target tiap subtes UTBK</h3><div class="sb" id="tg-s"></div><small style="margin-top:14px">Subtes yang lebih dekat dengan prodimu diberi target lebih tinggi. Pembagian ini asumsi kami, dan rata-ratanya tetap sama dengan target UTBK.</small></div>
 <div><h3>Persaingan SNBT</h3><div class="hall" style="margin-top:16px"><canvas id="hall" role="img" aria-label="Tiap titik satu peminat, titik kuning mendapat kursi"></canvas><div class="pod"><b id="pod-n"></b><span>kursi</span></div></div><div class="cap" id="hall-cap" aria-live="polite"></div></div></div>
 <div id="alt-w" style="margin-top:36px"><h3>Jurusan serupa dengan target lebih rendah</h3><div class="alt3" id="alt"></div></div>
 <small style="margin-top:20px">Ini perkiraan PTN Satset, bukan nilai minimal resmi. SNPMB dan PTN tidak menerbitkan nilai minimal. <span id="tg-src"></span></small></div></section>
@@ -99,6 +99,8 @@ nav{display:flex;overflow-x:auto;margin-left:auto;scrollbar-width:none}nav a{fle
 @keyframes masuk{from{opacity:0;transform:translateY(14px)}}.panel{animation:masuk .4s cubic-bezier(.2,.8,.2,1);padding-top:28px}
 .two{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(22px,3.5vw,48px);margin-top:22px;align-items:start}
 .form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 14px;align-items:end}.full{grid-column:1/-1}
+.form h4{margin:10px 0 -4px;font-size:18px}.form [hidden]{display:none}
+.rap{display:grid;grid-template-columns:minmax(0,1.9fr) repeat(5,minmax(0,1fr));gap:6px;align-items:center;font-size:14px;line-height:1.2}.rap+.rap{margin-top:6px}.mpc{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}.mpc button{min-height:44px;padding:0 14px;border:1px solid var(--line);border-radius:12px;background:none;font-size:15px}.mpc [aria-pressed=true]{background:var(--teal);border-color:var(--teal);color:#fff}.rap b{text-align:center}.rap input{min-width:0;min-height:44px;margin:0;padding:0 2px;text-align:center;font-size:16px;appearance:textfield;-moz-appearance:textfield}.rap input::-webkit-inner-spin-button{display:none}
 .pick{display:flex;align-items:center;gap:12px;min-height:62px;text-align:left;font-weight:600;line-height:1.3}.pick span:nth-child(2){flex:1}.pick small{font-weight:400;color:var(--dim)}.pick::after{content:"Ganti";font-size:14px;color:var(--main)}.pick.no::after{content:"Pilih"}
 .out{background:var(--soft);border-radius:24px;padding:clamp(18px,2.6vw,30px)}.out>div{padding:16px 0;border-bottom:1px solid var(--line)}.out>div:first-child{padding-top:0}.out>div:last-child{padding-bottom:0;border:0}
 .big{font:700 clamp(34px,5vw,54px)/1.05 Unbounded,Onest,sans-serif;letter-spacing:-.03em;color:var(--main)}
@@ -120,20 +122,30 @@ nav{display:flex;overflow-x:auto;margin-left:auto;scrollbar-width:none}nav a{fle
 <label for="j-lolos" class="full">Pernah lolos SNBP 2025 atau 2026?<select id="j-lolos"><option value="0">Belum pernah</option><option value="1">Pernah, diambil atau tidak</option></select></label>
 <label for="j-tka">Nilai TKA<select id="j-tka"><option value="1">Lengkap</option><option value="0">Tidak lengkap</option></select></label>
 <label for="j-elig">Siswa eligible?<select id="j-elig"><option value="?">Belum tahu</option><option value="1">Ya</option><option value="0">Tidak</option></select></label>
-<label for="j-umur" class="full">Usia per 1 Juli 2027<select id="j-umur"><option value="0">25 tahun atau kurang</option><option value="1">Lebih dari 25 tahun</option></select></label>
+<label for="j-usia" class="full">Usiamu per 1 Juli 2027 (tahun)<input id="j-usia" type="number" min="10" max="99" value="18" inputmode="numeric"></label>
 </div><div class="out" id="j-out" aria-live="polite"></div></div></div>
 
-<div class="panel" data-p="snbp" hidden><h3>Seberapa kuat posisimu di SNBP?</h3><div class="two"><div class="form">
+<div class="panel" data-p="snbp" hidden><h3>Berapa persen peluangmu di SNBP?</h3><div class="two"><div class="form">
+<h4 class="full">Nilaimu</h4>
+<label for="p-mode" class="full">Cara mengisi rapor<select id="p-mode"><option value="one">Rata-rata saja (cepat)</option><option value="all">Semua nilai, semester 1–5</option></select></label>
+<label for="p-rap">Rata-rata rapor semua mapel<input id="p-rap" type="number" min="0" max="100" step="0.1" value="90" inputmode="decimal"></label>
+<label for="p-tka">Rata-rata TKA-mu (200–800)<input id="p-tka" type="number" min="200" max="800" value="560" inputmode="numeric"></label>
+<div class="full"><span class="lb" id="p-mpl">Mapel pendukung prodimu, pilih satu atau lebih</span><div class="mpc" id="p-mpc" role="group" aria-labelledby="p-mpl"></div><input type="hidden" id="p-mp" value="12,9"></div>
+<div class="full"><div id="p-grid"></div><small class="dim" id="p-isi" style="display:block;margin-top:10px"></small></div>
+<label for="p-pres" class="full">Prestasi tertinggi<select id="p-pres"><option value="0">Belum ada / tingkat kota</option><option value="0.5">Juara provinsi</option><option value="1">Juara nasional / internasional</option></select></label>
+<h4 class="full">Sekolahmu</h4>
 <label for="p-akr">Akreditasi sekolah<select id="p-akr"><option value="40">A</option><option value="30">B</option><option value="20">C / lainnya</option></select></label>
 <label for="p-er">PDSS e-Rapor?<select id="p-er"><option value="5">Ya (+5%)</option><option value="0">Tidak / tidak tahu</option></select></label>
 <label for="p-n">Jumlah siswa kelas 12<input id="p-n" type="number" min="1" max="2000" value="320" inputmode="numeric"></label>
 <label for="p-rank">Peringkatmu<input id="p-rank" type="number" min="1" max="2000" value="24" inputmode="numeric"></label>
-<label for="p-map">Rata-rata mapel pendukung<input id="p-map" type="number" min="0" max="100" step="0.1" value="90" inputmode="decimal"></label>
-<label for="p-tka">Rata-rata TKA (200–800)<input id="p-tka" type="number" min="200" max="800" value="560" inputmode="numeric"></label>
-<label for="p-pres" class="full">Prestasi tertinggi<select id="p-pres"><option value="0">Belum ada / tingkat kota</option><option value="0.5">Juara provinsi</option><option value="1">Juara nasional / internasional</option></select></label>
-<label for="p-prov" class="full">Provinsi sekolah<select id="p-prov"></select></label>
-<div class="full"><span class="lb">PTN pilihan 1</span><button type="button" class="pick" data-k="p-a"></button></div>
-<div class="full"><span class="lb">PTN pilihan 2</span><button type="button" class="pick" data-k="p-b"></button></div>
+<label for="p-utbk" class="full">Peringkat UTBK sekolah se-Indonesia<select id="p-utbk"><option value="-0.15">Tidak tahu / di atas 1.000</option><option value="0.3">501–1.000</option><option value="0.7">1–500</option></select></label>
+<label for="p-tks">Rata-rata TKA sekolah<input id="p-tks" type="number" min="200" max="800" placeholder="kalau tahu" inputmode="numeric"></label>
+<label for="p-prov">Provinsi sekolah<select id="p-prov"></select></label>
+<h4 class="full">Tujuanmu</h4>
+<div class="full"><span class="lb">Pilihan 1</span><button type="button" class="pick" data-k="p-a"></button></div>
+<label for="p-al-a" class="full">Alumni sekolahmu yang lolos SNBP ke kampus ini tahun lalu<select id="p-al-a"><option value="0">Tidak tahu</option><option value="-0.3">Belum pernah ada</option><option value="0.1">1–5 orang</option><option value="0.4">Lebih dari 5 orang</option></select></label>
+<div class="full"><span class="lb">Pilihan 2</span><button type="button" class="pick" data-k="p-b"></button></div>
+<label for="p-al-b" class="full">Alumni sekolahmu yang lolos SNBP ke kampus ini tahun lalu<select id="p-al-b"><option value="0">Tidak tahu</option><option value="-0.3">Belum pernah ada</option><option value="0.1">1–5 orang</option><option value="0.4">Lebih dari 5 orang</option></select></label>
 </div><div class="out" id="p-out" aria-live="polite"></div></div></div>
 
 <div class="panel" data-p="snbt" hidden><h3>Skormu cukup untuk prodi mana?</h3><div class="two"><div>
@@ -145,8 +157,8 @@ nav{display:flex;overflow-x:auto;margin-left:auto;scrollbar-width:none}nav a{fle
 <div><div class="out"><div><div class="big" id="t-avg"></div><p>rata-rata skormu</p></div><div id="t-out" aria-live="polite" style="padding-top:0"></div><div><small>Pita kuning = perkiraan batas skor. Garis tegak = skormu. PTN dapat memberi bobot berbeda untuk tiap subtes.</small><button type="button" class="btn" id="salin" style="margin-top:14px">Salin hasil</button></div></div></div></div></div>
 
 <div class="panel" data-p="gap-year" hidden><h3>Gap year, layak dicoba atau tidak?</h3><div class="two"><div class="form">
-<label for="g-th">Tahun lulus<select id="g-th"><option value="2027">2027</option><option value="2026" selected>2026</option><option value="2025">2025</option><option value="2024">2024 / sebelumnya</option></select></label>
-<label for="g-lolos">Pernah lolos SNBP?<select id="g-lolos"><option value="0">Belum</option><option value="1">Pernah (2025–2027)</option></select></label>
+<label for="g-th">Tahun lulus<select id="g-th"><option value="2026">2026</option><option value="2025">2025</option><option value="2024">2024 / sebelumnya</option></select></label>
+<label for="g-lolos">Pernah lolos SNBP?<select id="g-lolos"><option value="0">Belum</option><option value="1">Pernah (2025 atau 2026)</option></select></label>
 <label for="g-skor">Skor UTBK terakhir<input id="g-skor" type="number" min="200" max="1200" value="620" inputmode="numeric"></label>
 <label for="g-jam">Belajar per minggu (jam)<input id="g-jam" type="number" min="0" max="100" value="20" inputmode="numeric"></label>
 <div class="full"><span class="lb">Prodi tujuan</span><button type="button" class="pick" data-k="g-prodi"></button></div>
@@ -196,10 +208,12 @@ footer{background:var(--teal);color:#fff;padding:36px max(5vw,16px)}footer p{mar
 <div><h3>Skor UTBK peserta diterima 2026</h3><p>967 skor kiriman peserta yang dihimpun @TakanashiKim, diolah <a href="https://gradient.academy/blog/passing-grade-utbk" target="_blank" rel="noopener">Gradient Academy</a>. ITS, Undip, dan Unsri tidak ada di ringkasannya. Skornya dihitung dengan cara dibagi 8, jadi kami tambah 20 poin supaya setara rata-rata 7 subtes.</p><span class="st mid">Survei</span></div>
 <div><h3>Skala dan kategori TKA</h3><p>Skala 200–800 dan rerata nasional dari Kemendikdasmen, dimuat <a href="https://www.medcom.id/pendidikan/news-pendidikan/5b2yaY4N-pengumuman-hasil-tka-2026-sma-smk-skor-mayoritas-provinsi-naik-dari-2025" target="_blank" rel="noopener">Medcom</a>. Batas kategori dari <a href="https://www.gawoh.com/hasil-tka-sma-smk-rerata-bahasa-inggris-skala-baru-241226" target="_blank" rel="noopener">Gawoh</a>.</p><span class="st mid">Pihak ketiga</span></div>
 <div><h3>Rata-rata UTBK 500</h3><p>Statistik UTBK 2026 yang dimuat <a href="https://impresiupdate.id/pendidikan/statistik-nilai-utbk-2026-resmi-dirilis" target="_blank" rel="noopener">Impresi Update</a>. Dokumen asli SNPMB-nya belum kami temukan.</p><span class="st mid">Pihak ketiga</span></div>
-<div><h3>Target rapor, TKA, dan poin SNBP</h3><p>Rumus buatan PTN Satset. Belum diuji, karena data rapor dan TKA siswa yang diterima belum ada yang bisa dipercaya.</p><span class="st hard">Asumsi kami</span></div>
+<div><h3>Indeks sekolah ITS</h3><p>Penjelasan Direktur Pendidikan ITS untuk SNBP 2023, dimuat <a href="https://www.detik.com/edu/seleksi-masuk-pt/d-6565742/catat-its-tambahkan-kriteria-ini-di-snbp-2023" target="_blank" rel="noopener">detikEdu</a>. Pemakaian TKA di ITS pada 2026 dari <a href="https://kumparan.com/berita-hari-ini/ptn-yang-menggunakan-nilai-tka-di-snbp-2026-ini-daftarnya-26cjbUQMvgU" target="_blank" rel="noopener">Kumparan</a>.</p><span class="st mid">Pihak ketiga</span></div>
+<div><h3>Indeks sekolah dan alumni ITB</h3><p>Laman <a href="https://admission.itb.ac.id/id/panduan-pendaftaran" target="_blank" rel="noopener">ITB Admission</a> dan <a href="https://itb.ac.id/berita/itb-gelar-sosialisasi-edisi-pertama-penerimaan-mahasiswa-baru-program-sarjana-tahun-akademik-20252026/62015" target="_blank" rel="noopener">berita ITB</a>. Pada 2026 ITB tidak membobot TKA, menurut <a href="https://www.kompas.id/artikel/nilai-tka-akan-semakin-menentukan-dalam-snbp-2027" target="_blank" rel="noopener">Kompas.id</a>. Aturan 2027 bisa berubah.</p><span class="st good">Resmi</span></div>
+<div><h3>Persentase SNBP, target rapor, TKA, dan tiap subtes UTBK</h3><p>Rumus buatan PTN Satset. Belum diuji, karena data rapor, TKA, dan skor per subtes siswa yang diterima belum ada yang bisa dipercaya.</p><span class="st hard">Asumsi kami</span></div>
 </div>
-<div class="how"><div><h3>Cara menghitung SNBP</h3><p>Kuota eligible memakai aturan resmi: A 40%, B 30%, lainnya 20%, ditambah 5% untuk e-Rapor. Poin dari peringkat, mapel pendukung, TKA, dan prestasi lalu dibandingkan dengan keketatan PTN. Target rapor dan TKA memakai taksiran keketatan prodi, dengan anggapan rata-rata pendaftar 89 untuk rapor dan 540 untuk TKA.</p></div>
-<div><h3>Cara menghitung SNBT</h3><p>Batas skor diperkirakan dari rasio kursi dan peminat, lalu disesuaikan dengan skor peserta yang diterima di tiap kampus. Diuji ke 57 prodi, rata-rata melesetnya sekitar 20 poin. Rentangnya ±25 poin, dan target memakai batas atasnya. SNPMB tidak menerbitkan skor minimal per prodi, jadi ini bukan passing grade.</p></div>
+<div class="how"><div><h3>Cara menghitung SNBP</h3><p>Kuota eligible memakai aturan resmi: A 40%, B 30%, lainnya 20%, ditambah 5% untuk e-Rapor. Rapor dan peringkat berbobot 50%, sisanya mapel pendukung, TKA, dan prestasi. Indeks sekolah (akreditasi, peringkat UTBK, TKA, alumni) lalu menggeser hasilnya, dan persentasenya dihitung terhadap keketatan prodi. Pembagian di luar 50% rapor adalah asumsi kami. Target rapor dan TKA memakai taksiran keketatan prodi, dengan anggapan rata-rata pendaftar 89 untuk rapor dan 540 untuk TKA.</p></div>
+<div><h3>Cara menghitung SNBT</h3><p>Batas skor diperkirakan dari rasio kursi dan peminat, lalu disesuaikan dengan skor peserta yang diterima di tiap kampus. Diuji ke 57 prodi, rata-rata melesetnya sekitar 20 poin. Rentangnya ±25 poin, dan target memakai batas atasnya. Target tiap subtes dibagi menurut rumpun prodi, misalnya matematika lebih tinggi untuk teknik. SNPMB tidak menerbitkan skor minimal per prodi, jadi ini bukan passing grade.</p></div>
 <div><h3>Logo kampus</h3><p>Logo adalah milik masing-masing kampus dan hanya dipakai sebagai penanda. Berkasnya dari <a href="https://arsiplogo.com/pendidikan/" target="_blank" rel="noopener">Arsip Logo</a> dan <a href="https://id.wikipedia.org" target="_blank" rel="noopener">Wikipedia Indonesia</a>. PTN Satset tidak berafiliasi dengan SNPMB atau kampus mana pun.</p></div></div></div></section>
 </main>
 <nav class="bawah" aria-label="Menu bawah"><a href="#target"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4.5"/><path d="M12 12h.01"/></svg>Target</a><a href="#alat" data-t="jalur"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-8M22 20H2"/></svg>Peluang</a><a href="#prodi"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>Prodi</a><a href="#kampus"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10l9-6 9 6M5 10v9M19 10v9M10 19v-5h4v5M3 20h18"/></svg>Kampus</a><a href="#jadwal"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16v14H4zM4 11h16M8 3v4M16 3v4"/></svg>Jadwal</a></nav>
@@ -232,12 +246,18 @@ $('c-ptn').innerHTML+=Object.keys(PRODI).map(u=>`<option>${u}</option>`).join(''
 const SUB=[['Penalaran umum',610],['Pengetahuan & pemahaman umum',600],['Bacaan & menulis',615],['Pengetahuan kuantitatif',640],['Literasi ilmu pengetahuan',605],['Literasi Bahasa Inggris',620],['Penalaran matematika',650]];
 $('t-sub').innerHTML=SUB.map(([n,v],i)=>`<label for="s-${i}">${n}<input id="s-${i}" type="number" min="0" max="1200" value="${v}" inputmode="numeric"></label>`).join('');
 
+const MP=['Pendidikan Agama','Pancasila','Bahasa Indonesia','Matematika','Bahasa Inggris','Sejarah','PJOK','Seni / Prakarya','Informatika','Fisika','Kimia','Biologi','Matematika Lanjut','Ekonomi','Geografi','Sosiologi','Mapel lain 1','Mapel lain 2'],SM=[1,2,3,4,5];
+$('p-grid').innerHTML='<div class="rap"><span></span>'+SM.map(s=>`<b>S${s}</b>`).join('')+'</div>'+MP.map((m,i)=>`<div class="rap" data-row="${i}"><span>${m}</span>`+SM.map(s=>`<input id="p-r-${i}-${s}" type="number" min="0" max="100" step="0.1" inputmode="decimal" aria-label="${m} semester ${s}">`).join('')+'</div>').join('');
+$('p-mpc').innerHTML=MP.map((m,i)=>`<button type="button" data-i="${i}">${m}</button>`).join('');
+const pilihMP=()=>$('p-mp').value.split(',').filter(i=>i!==''&&MP[i]).map(Number);
+
 /* keadaan: isian + pilihan, disimpan di browser */
-const KEY='petakursi-v1',els=$$('main input,main select'),P={'hero-prodi':'ITS: Teknik Informatika','t-1':'UGM: Teknik Industri','t-2':'ITB: Teknik Pertambangan dan Perminyakan, FTTM','t-3':'ITS: Teknik Fisika','t-4':'','g-prodi':'ITB: Teknik Pertambangan dan Perminyakan, FTTM','p-a':'Universitas Gadjah Mada','p-b':'Universitas Negeri Surabaya'},OPT=['t-2','t-3','t-4','p-b'];
+const KEY='petakursi-v1',els=$$('main input,main select'),P={'hero-prodi':'ITS: Teknik Informatika','t-1':'UGM: Teknik Industri','t-2':'ITB: Teknik Pertambangan dan Perminyakan, FTTM','t-3':'ITS: Teknik Fisika','t-4':'','g-prodi':'ITB: Teknik Pertambangan dan Perminyakan, FTTM','p-a':'ITB: Teknik Pertambangan dan Perminyakan, FTTM','p-b':'ITS: Teknik Informatika'},OPT=['t-2','t-3','t-4','p-b'];
 let mode='all';
+const tuju=(k,v)=>by[v]||(k[0]==='p'?pt[v]:undefined);
 const state=()=>({...Object.fromEntries(els.map(e=>[e.id,e.value])),...P,mode});
 function restore(o){for(const e of els)if(typeof o[e.id]==='string'){const c=e.value;e.value=o[e.id];if(e.tagName==='SELECT'&&e.selectedIndex<0)e.value=c}
-for(const k in P)if(k in o&&((k[0]==='p'?pt:by)[o[k]]||(o[k]===''&&OPT.includes(k))))P[k]=o[k];if(o.mode==='one'||o.mode==='all')mode=o.mode}
+for(const k in P)if(k in o&&(tuju(k,o[k])||(o[k]===''&&OPT.includes(k))))P[k]=o[k];if(o.mode==='one'||o.mode==='all')mode=o.mode}
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(state()))}catch{}};
 
 /* gerak halus: mulai dari posisi terakhir */
@@ -265,12 +285,14 @@ const AVG={};for(const u in PRODI){const L=D.filter(d=>d.u===u);AVG[u]=L.reduce(
 const kSnbp=d=>ASLI[d.id]??PTN.find(p=>p.u===d.u).k*(d.s/d.a)/AVG[d.u];
 const zk=k=>inv(1-Math.min(.9,Math.max(.005,k/100))),tR=k=>Math.min(99,89+2.6*zk(k)),tT=k=>Math.min(800,540+75*zk(k));
 const f1=v=>v.toFixed(1).replace('.',','),SD=[71.52,100,100,100,100,100,100],SDm=SD.reduce((a,b)=>a+b)/7,katT=t=>t>=725?'Istimewa':t>600?'Baik':t>400?'Memadai':'Kurang';
+/* pembagian target subtes menurut rumpun prodi: asumsi kami, tiap baris berjumlah 0 supaya rata-ratanya tetap sama dengan target UTBK */
+const CIRI=[[/sastra|bahasa|kebudayaan/i,[-2,3,8,-9,5,9,-14]],[/^(teknik|rekayasa)/i,[2,-9,-6,8,-4,-3,12]],[/dokter|farmasi|gizi|perawat|kebidanan|kesehatan|fisioterapi|higiene|biolog|bioteknologi|bioproses|psikologi|hewan|ternak|perikan|tani|agro|agri|hutan|tanah|tanaman|kelautan|akuak|perairan|pangan|SITH/i,[3,2,-6,4,5,-7,-1]],[/teknik|teknologi|rekayasa|informatika|komput|sistem informasi|sains data|statistik|matematika|fisika|kimia|geo|aktuaria|arsitektur|STEI|FT|FMIPA|oseanografi|instrumentasi|metalurgi|inovasi digital|perencanaan wilayah|kartografi|analitika/i,[2,-9,-6,8,-4,-3,12]],[/ekonomi|manajemen|akuntansi|bisnis|niaga|fiskal|perpajakan|kewirausahaan/i,[1,-4,-5,11,-3,-2,2]],[/./,[1,9,6,-6,5,-2,-13]]];
 const KW=/^(ilmu|teknik|sastra|bahasa|pendidikan|dan|teknologi|sekolah|manajemen|sains|kebudayaan|rekayasa|studi)$/;
 function target(){const d=by[P['hero-prodi']],k=kSnbp(d),r=tR(k),t=tT(k),u=cut(d)+25,x=avg(),m=num('p-tka',200,800);
 count($('tg-r'),r,f1);count($('tg-t'),t);count($('tg-u'),u);
 const beda=(v,g)=>v===null?'Isi skormu di bawah':Math.round(v)>=Math.round(g)?'Isianmu sudah mencapai':`Isianmu ${nf(v)}, kurang ${nf(Math.round(g)-Math.round(v))}`;
 $('tg-tk').textContent=`Kategori ${katT(t)}`;$('tg-uk').textContent=beda(x,u);
-const q=(u-500)/SDm;$('tg-s').innerHTML=SUB.map(([n],i)=>{const v=500+q*SD[i];return`<div><span>${n}</span><b>${nf(v)}</b><i><u ${mv('s'+i,`width:${Math.min(100,Math.max(4,(v-300)/5))}%`,'width:0')}></u></i></div>`}).join('');anim($('tg-s'));
+const q=(u-500)/SDm,ciri=CIRI.find(z=>z[0].test(d.n))[1];$('tg-s').innerHTML=SUB.map(([n],i)=>{const v=500+q*SD[i]+Math.max(1,Math.abs(q))*ciri[i];return`<div><span>${n}</span><b>${f1(v)}</b><i><u ${mv('s'+i,`width:${Math.min(100,Math.max(4,(v-300)/5))}%`,'width:0')}></u></i></div>`}).join('');anim($('tg-s'));
 const w=d.n.toLowerCase().replace(/[(),]/g,'').split(' ').filter(z=>z.length>3&&!KW.test(z)),c0=cut(d),A=D.filter(o=>o!==d&&w.some(z=>o.n.toLowerCase().split(/[ ,()]+/).includes(z))).map(o=>({o,c:cut(o)})).filter(z=>z.c<c0-4).sort((a,b)=>b.c-a.c).slice(0,3);
 $('alt-w').hidden=!A.length;$('alt').innerHTML=A.map(({o,c})=>`<button type="button" data-go="${o.id}">${bdg(o.u)}<span>${o.n}<small>${o.u}, target UTBK ${nf(c+25)}</small></span></button>`).join('');
 $('tg-src').textContent=(RERATA[d.u]?`Target UTBK disesuaikan dengan skor peserta yang diterima di ${d.u} (rata-rata sekitar ${RERATA[d.u]}). `:`Skor peserta diterima di ${d.u} belum ada datanya, jadi target UTBK-nya lebih kasar. `)+(ASLI[d.id]?`Target SNBP memakai keketatan asli prodi ini (${fm(ASLI[d.id])}%).`:'Target SNBP memakai taksiran keketatan prodi.')}
@@ -287,23 +309,43 @@ const dot=(i,f)=>{const [r,t]=Q[i];g.fillStyle=f;g.save();g.translate(w/2+r*Math
 Q.forEach((_,i)=>dot(i,'#6596c6'));let k=0;const t0=performance.now(),fill=t=>{const to=calm.matches||!fresh?d.s:Math.min(d.s,Math.ceil(d.s*Math.max(0,t-t0)/700));for(;k<to;k++)dot(k,'#ffd25e');if(k<d.s)hallR=requestAnimationFrame(fill)};fill(t0);
 count($('pod-n'),d.s);$('hall-cap').textContent=`${nf(d.a)} peminat, jadi sekitar 1 kursi untuk ${nf(d.a/d.s)} orang`}
 
-function jalur(){const y=+$('j-tahun').value,c=$('j-ijazah').value==='c',l=$('j-lolos').value==='1',tka=$('j-tka').value==='1',e=$('j-elig').value,old=$('j-umur').value==='1',O=['Terbuka','good'],T=['Tertutup','hard'],S=['Tergantung','mid'];let a,b;
+function jalur(){const y=+$('j-tahun').value,c=$('j-ijazah').value==='c',l=y!==2027&&$('j-lolos').value==='1',tka=$('j-tka').value==='1',e=$('j-elig').value,usia=num('j-usia',0,120),O=['Terbuka','good'],T=['Tertutup','hard'],S=['Tergantung','mid'];let a,b;$('j-lolos').parentNode.hidden=y===2027;
 if(y!==2027)a=[T,'SNBP hanya untuk siswa kelas terakhir tahun 2027.'];else if(c)a=[T,'SNBP diperuntukkan bagi siswa SMA, SMK, dan MA.'];else if(!tka)a=[T,'Nilai TKA lengkap adalah syarat wajib SNBP 2027.'];else if(e==='0')a=[T,'Hanya siswa eligible yang bisa mendaftar. Kalau kuotanya keliru, sekolah bisa menyanggah sampai 15 Januari 2027.'];else if(e==='?')a=[S,'Kamu harus masuk kuota eligible sekolah. Kuota diumumkan 29 Desember 2026.'];else a=[O,'Buat akun SNPMB mulai 13 Januari, lalu daftar 2–16 Februari 2027. Kalau lolos SNBP, kamu tidak bisa ikut SNBT dan mandiri PTN.'];
-if(l)b=[T,'Yang pernah lolos SNBP 2025, 2026, atau 2027 tidak boleh mendaftar UTBK-SNBT 2027.'];else if(y<2025)b=[T,'Peserta 2027 dibatasi untuk lulusan 2025, 2026, dan 2027.'];else if(c&&old)b=[T,'Peserta Paket C maksimal berusia 25 tahun per 1 Juli 2027.'];else b=[O,(y<2027?'Lulusan gap year wajib membuat akun SNPMB baru, 13 Januari–5 April. ':'')+'Daftar 29 Maret–5 April 2027, ujian 20–29 April 2027.'+(y===2025?' Ini kesempatan terakhirmu di SNBT.':'')];
+if(l)b=[T,'Yang pernah lolos SNBP 2025, 2026, atau 2027 tidak boleh mendaftar UTBK-SNBT 2027.'];else if(y<2025)b=[T,'Peserta 2027 dibatasi untuk lulusan 2025, 2026, dan 2027.'];else if(c&&usia===null)b=[S,'Isi usiamu dulu. Peserta Paket C maksimal berusia 25 tahun per 1 Juli 2027.'];else if(c&&usia>25)b=[T,'Peserta Paket C maksimal berusia 25 tahun per 1 Juli 2027.'];else b=[O,(y<2027?'Lulusan gap year wajib membuat akun SNPMB baru, 13 Januari–5 April. ':'')+'Daftar 29 Maret–5 April 2027, ujian 20–29 April 2027.'+(y===2025?' Ini kesempatan terakhirmu di SNBT.':'')];
 const m=[S,'Tiap PTN menentukan sendiri batas tahun lulus, biaya, dan dasar seleksinya. Cek laman kampus tujuanmu.'];
 const nx=a[0]!==T?['#snbp','Hitung peluang SNBP']:b[0]!==T?(y<2027?['#gap-year','Lanjut ke simulasi gap year']:['#snbt','Hitung peluang SNBT']):['#gap-year','Lihat pilihan yang tersisa'];
 $('j-out').innerHTML=[['SNBP',a],['SNBT',b],['Mandiri',m]].map(([n,[s,t]])=>`<div><div class="rw"><h3>${n}</h3><span class="st ${s[1]}">${s[0]}</span></div><p>${t}</p></div>`).join('')+`<div><a class="btn" href="${nx[0]}">${nx[1]}</a></div>`}
 
-function snbp(){const n=num('p-n',1,2000),r=num('p-rank',1,2000),mp=num('p-map',0,100),tk=num('p-tka',200,800),O=$('p-out');if([n,r,mp,tk].includes(null)){O.innerHTML='<div>Lengkapi semua angka untuk melihat hasil.</div>';return}
-const pc=+$('p-akr').value+ +$('p-er').value,q=Math.floor(n*pc/100);let h=`<div><div class="big">${nf(q)} siswa</div><p>perkiraan kuota eligible sekolahmu, yaitu ${pc}% dari ${nf(n)} siswa.</p></div>`;
-if(r>n){O.innerHTML=h+'<div>Peringkat tidak bisa lebih besar dari jumlah siswa. Periksa lagi isianmu.</div>';return}
-if(r>q){O.innerHTML=h+`<div><h3 class="hard">Di luar perkiraan kuota</h3><p>Peringkat ${nf(r)} terpaut ${nf(r-q)} dari batas. Kamu bisa naik bila siswa di atasmu mengundurkan diri atau TKA-nya tidak lengkap.</p></div><div><a class="btn" href="#snbt">Siapkan SNBT</a></div>`;return}
-const f=r/q,L=[[`Peringkat ${nf(r)} dari ${nf(q)} siswa eligible`,f<=.1?3:f<=.33?2:f<=.66?1:0,3],['Mapel pendukung',mp>=93?1:mp>=88?.5:0,1],['TKA',tk>=600?1:tk>=520?.5:0,1],['Prestasi',+$('p-pres').value,1]],t=L.reduce((a,b)=>a+b[1],0);
-h+=`<div><h3>Kekuatan profil: ${fm(t)} dari 6 poin</h3><div class="meter" aria-hidden="true"><i ${mv('prof',`left:0;width:${t/6*100}%`,'left:0;width:0')}></i></div><ul class="pts">${L.map(p=>`<li><span>${p[0]}</span><b>${fm(p[1])} dari ${p[2]}</b></li>`).join('')}</ul></div>`;
-const A=pt[P['p-a']],B=pt[P['p-b']],pv=$('p-prov').value;
-[A,B].filter(Boolean).forEach(p=>{const need=p.k<10?5:p.k<20?3.5:1.5,s=t>=need?['Peluang baik','good']:t>=need-2?['Bersaing','mid']:['Berat','hard'];h+=`<div><div class="rw">${bdg(p.u)}<h3>${p.n}</h3><span class="st ${s[1]}">${s[0]}</span></div><p>${p.k>=100?'Kursi 2025 lebih banyak daripada peminatnya':`Pada 2025, sekitar ${odds(p)} peminat mendapat kursi (${fm(p.k)}%)`}. Kursi SNBP 2026: ${nf(p.s)}.</p>${p.k<100?`<p style="margin-top:8px"><b>Target rata-rata kampus: rapor ${f1(tR(p.k))}, TKA ${nf(tT(p.k))}</b></p>`:''}</div>`});
-if(B&&A.p!==pv&&B.p!==pv)h+=`<div><h3 class="hard">Kombinasi pilihan belum sah</h3><p>Kalau memilih dua prodi, salah satunya harus di PTN yang satu provinsi dengan sekolahmu (${pv}).</p></div>`;
-O.innerHTML=h+'<div><small>Persaingan tiap prodi bisa jauh berbeda dari angka PTN. Cek juga jumlah alumni sekolahmu di prodi itu.</small></div>';anim(O)}
+/* peluang SNBP. w = bobot rapor+peringkat, mapel pendukung, TKA, prestasi; i = kuat pengaruh akreditasi, peringkat UTBK, TKA sekolah, alumni
+   50% rapor adalah aturan SNPMB. Pembagian lainnya asumsi: ITS menekankan peringkat UTBK sekolah, ITB rekam jejak alumni dan tidak membobot TKA */
+const BOBOT={ITS:{w:[.5,.25,.15,.1],i:[1,1.5,1,.5]},ITB:{w:[.5,.4,0,.1],i:[1,1,1,1.5]}},UMUM={w:[.5,.3,.1,.1],i:[.6,.6,.6,.6]};
+const cdf=x=>{const t=1/(1+.2316419*Math.abs(x)),p=.3989423*Math.exp(-x*x/2)*t*(.3193815+t*(-.3565638+t*(1.781478+t*(-1.821256+t*1.330274))));return x>0?1-p:p};
+const jepit=(v,m)=>Math.min(m,Math.max(-m,v));
+// z = posisi terhadap pendaftar lain (0 = rata-rata). .8 menyamakan sebaran gabungan nilai, .7 dan .714 = hasil seleksi tidak sepenuhnya bisa ditebak dari nilai
+const peluang=(k,B,z,sek)=>cdf((.7*(B.w.reduce((a,w,i)=>a+w*z[i],0)+.5*jepit(B.i.reduce((a,w,i)=>a+w*sek[i],0),1.5))/.8-inv(1-Math.min(.97,Math.max(.005,k/100))))/.714);
+
+// shortcut: lebih dari 2 mapel pendukung dihitung 2 tertinggi, ganti kalau daftar mapel resmi tiap prodi sudah ada
+function rapor(){const all=$('p-mode').value==='all',M=pilihMP(),mean=L=>L.length?L.reduce((a,b)=>a+b)/L.length:null,R=MP.map((_,i)=>SM.map(s=>num(`p-r-${i}-${s}`,0,100)).filter(v=>v!==null));
+$('p-rap').parentNode.hidden=all;$('p-grid').hidden=!all&&!M.length;$$('[data-row]').forEach(e=>e.hidden=!all&&!M.includes(+e.dataset.row));$$('#p-mpc button').forEach(b=>b.setAttribute('aria-pressed',M.includes(+b.dataset.i)));
+const rp=all?mean(R.flat()):num('p-rap',0,100),I=M.filter(i=>R[i].length).map(i=>[MP[i],mean(R[i])]).sort((a,b)=>b[1]-a[1]),D2=I.slice(0,2),mp=D2.length?mean(D2.map(x=>x[1])):rp;
+$('p-isi').textContent=[all&&rp!==null?`${R.flat().length} nilai terisi, rata-rata rapor ${f1(rp)}.`:'',D2.length?`Mapel pendukung: ${I.map(x=>`${x[0]} ${f1(x[1])}`).join(', ')}. ${I.length>2?`Aturannya paling banyak 2 mapel per prodi, jadi yang dihitung ${D2[0][0]} dan ${D2[1][0]}: `:'Rata-ratanya '}${f1(mp)}.`:'Nilai mapel pendukung belum diisi, jadi sementara dianggap sama dengan rata-rata rapormu.',all?'Mapel yang tidak kamu ambil biarkan kosong.':''].filter(Boolean).join(' ');
+return[rp,mp]}
+
+function snbp(){const n=num('p-n',1,2000),r=num('p-rank',1,2000),[rp,mp]=rapor(),tk=num('p-tka',200,800),O=$('p-out');if([n,r,rp,mp,tk].includes(null)){O.innerHTML='<div>Lengkapi nilai rapor, TKA, dan data sekolah untuk melihat hasil.</div>';return}
+const pc=+$('p-akr').value+ +$('p-er').value,q=Math.floor(n*pc/100);let h='';const kuota=`<div><h3>Kuota eligible: ${nf(q)} siswa</h3><p>Perkiraan ${pc}% dari ${nf(n)} siswa. Peringkatmu ${nf(r)}.</p></div>`;
+if(r>n){O.innerHTML=kuota+'<div>Peringkat tidak bisa lebih besar dari jumlah siswa. Periksa lagi isianmu.</div>';return}
+if(r>q){O.innerHTML=kuota+`<div><h3 class="hard">Di luar perkiraan kuota</h3><p>Peringkat ${nf(r)} terpaut ${nf(r-q)} dari batas. Kamu bisa naik bila siswa di atasmu mengundurkan diri atau TKA-nya tidak lengkap.</p></div><div><a class="btn" href="#snbt">Siapkan SNBT</a></div>`;return}
+const zn=v=>jepit((v-89)/2.6,3),tks=num('p-tks',200,800),utbk=+$('p-utbk').value,pv=$('p-prov').value,
+z=[(zn(rp)+inv(1-Math.min(.99,Math.max(.01,(r-.5)/q))))/2,zn(mp),jepit((tk-540)/75,3),{0:-.2,.5:.8,1:2}[$('p-pres').value]],
+C=['p-a','p-b'].map(k=>{const o=tuju(k,P[k]);return o&&{k,o,p:PTN.find(p=>p.u===o.u)}}).filter(Boolean),
+pp=v=>v<.01?'di bawah 1%':v>.8?'di atas 80%':`±${nf(v*100)}%`,sel=v=>Math.abs(v)<.0005?'0%':(v>0?'+':'−')+f1(Math.abs(v)*100)+'%';
+for(const {k,o,p} of C){const kt=o.id?kSnbp(o):p.k,nama=o.id?`${o.n} ${o.u}`:o.n;if(kt>=100){h+=`<div><div class="rw">${bdg(o.u)}<h3>${nama}</h3></div><p>Kursi 2025 lebih banyak daripada peminatnya.</p></div>`;continue}
+const B=BOBOT[o.u]||UMUM,sek=[{40:0,30:-.4,20:-.8}[$('p-akr').value],utbk,tks===null?0:jepit((tks-500)/250,.5),+$('p-al-'+k[2]).value],v=peluang(kt,B,z,sek),
+tanpa=i=>peluang(kt,B,z.map((x,j)=>j===i?0:x),sek),s=v>=.5?['Peluang baik','good']:v>=.2?['Bersaing','mid']:['Berat','hard'],
+L=[...['Rapor dan peringkat','Mapel pendukung','TKA','Prestasi'].map((t,i)=>[t,B.w[i]?sel(v-tanpa(i)):'tidak dibobot']),['Indeks sekolah',sel(v-peluang(kt,B,z,[0,0,0,0]))]];
+h+=`<div><div class="rw">${bdg(o.u)}<h3>${nama}</h3><span class="st ${s[1]}">${s[0]}</span></div><div class="big">${pp(v)}</div><p>perkiraan peluang lolosmu. Rata-rata pendaftar: ${kt<10?fm(Math.round(kt*10)/10):nf(kt)}%.</p><div class="meter" aria-hidden="true"><i ${mv('pl'+k,`left:0;width:${v*100}%`,'left:0;width:0')}></i><u style="left:${Math.min(100,kt)}%"></u></div><p>Pengaruh tiap faktor ke peluangmu:</p><ul class="pts">${L.map(x=>`<li><span>${x[0]}</span><b>${x[1]}</b></li>`).join('')}</ul><p style="margin-top:12px"><b>Target aman: rapor ${f1(tR(kt))}${B.w[2]?`, TKA ${nf(tT(kt))}`:''}</b></p>${o.u==='ITS'&&k==='p-a'&&r<=3&&utbk===.7?'<p style="margin-top:8px">Pada SNBP 2023, ITS memprioritaskan peringkat 1–3 dari sekolah dengan peringkat UTBK 1–500 yang memilih ITS di pilihan pertama. Peluangmu bisa lebih besar dari angka ini.</p>':''}</div>`}
+if(C.length===2&&C.every(c=>c.p.p!==pv))h+=`<div><h3 class="hard">Kombinasi pilihan belum sah</h3><p>Kalau memilih dua prodi, salah satunya harus di PTN yang satu provinsi dengan sekolahmu (${pv}).</p></div>`;
+O.innerHTML=h+kuota+'<div><small>Ini simulasi, bukan rumus resmi. Kampus tidak mengumumkan bobot dan indeks tiap sekolah, jadi pakai angkanya untuk membandingkan pilihan.</small></div>';anim(O)}
 
 let ring='';
 function snbt(){const x=avg();$('mode-all').setAttribute('aria-pressed',mode==='all');$('mode-one').setAttribute('aria-pressed',mode==='one');$('t-sub').hidden=mode!=='all';$('t-one').hidden=mode!=='one';
@@ -324,7 +366,7 @@ const H=L.slice(from,klim).map((p,i)=>`<button type="button" class="it" data-n="
 from?$('k-out').insertAdjacentHTML('beforeend',H):$('k-out').innerHTML=H;$('k-info').textContent=L.length?`${Math.min(klim,L.length)} dari ${L.length} kampus`:'Kampus itu belum ada di daftar kami.';$('k-more').hidden=L.length<=klim}
 
 function gap(){const y=+$('g-th').value,l=$('g-lolos').value==='1',d=by[P['g-prodi']],sk=num('g-skor',200,1200),jam=num('g-jam',0,100)??0,[H,B,U,K]=['g-hidup','g-bimbel','g-ukt','g-kos'].map(i=>num(i,0,1e9)??0);
-const T=l?[]:[2027,2028,2029].filter(t=>t<=y+2);let h=`<div><h3>${l?'SNBT 2027 tertutup':T.length?`Sisa ${T.length} kesempatan SNBT`:'Kesempatan SNBT sudah habis'}</h3>${T.length?`<div class="try">${T.map((t,i)=>`<span class="${i?'':'on'}">UTBK ${t}</span>`).join('')}</div>`:''}<p>${l?'Karena pernah lolos SNBP, jalur yang tersisa adalah mandiri di PTN yang mengizinkan atau PTS.':T.length?(T.length>1?'Tahun setelah 2027 memakai anggapan aturan tiga angkatan tetap berlaku.':'Setelah 2027, angkatanmu tidak bisa ikut lagi bila aturannya tetap. Siapkan jalur mandiri atau PTS sebagai cadangan.'):'Peserta dibatasi tiga angkatan terakhir. Pertimbangkan mandiri di PTN yang mengizinkan atau PTS.'}</p></div>`;
+const T=l?[]:[2027,2028].filter(t=>t<=y+2);let h=`<div><h3>${l?'SNBT 2027 tertutup':T.length?`Sisa ${T.length} kesempatan SNBT`:'Kesempatan SNBT sudah habis'}</h3>${T.length?`<div class="try">${T.map((t,i)=>`<span class="${i?'':'on'}">UTBK ${t}</span>`).join('')}</div>`:''}<p>${l?'Karena pernah lolos SNBP, jalur yang tersisa adalah mandiri di PTN yang mengizinkan atau PTS.':T.length?(T.length>1?'Tahun setelah 2027 memakai anggapan aturan tiga angkatan tetap berlaku.':'Setelah 2027, angkatanmu tidak bisa ikut lagi bila aturannya tetap. Siapkan jalur mandiri atau PTS sebagai cadangan.'):'Peserta dibatasi tiga angkatan terakhir. Pertimbangkan mandiri di PTN yang mengizinkan atau PTS.'}</p></div>`;
 if(T.length&&sk!==null){const c=cut(d),g=c-sk,w=Math.max(0,Math.floor(day(2027,4,20)/7));h+=`<div><div class="big">${g>0?'+'+nf(g)+' poin':'Tercapai'}</div><p>${g>0?`rata-rata lagi menuju perkiraan batas ${d.n} ${d.u} (${nf(c)}).`:`Skormu sudah melewati perkiraan batas ${d.n} ${d.u} (${nf(c)}).`} ${w?`Tersisa ${w} minggu sebelum UTBK 2027, sekitar ${nf(w*jam)} jam belajar.`:''}</p>${g>80?'<p style="margin-top:8px">Jaraknya jauh. Siapkan juga prodi yang batasnya lebih rendah.</p>':''}</div>`}
 const f=[['Gap year penuh',12*(H+B)+2e5,'Waktu belajar paling leluasa, tetapi mulai kuliah mundur setahun.'],['Kuliah sambil coba lagi',2*U+12*(K+B)+2e5,'Ada cadangan, tetapi waktu terbagi. Cek aturan kampus soal mengundurkan diri.'],['Kuliah tahun ini, tanpa ulang',2*U+12*K,'Tidak kehilangan waktu. Cocok bila prodinya sudah sesuai minat.']],mx=Math.max(...f.map(z=>z[1]),1);
 h+='<div><h3>Biaya selama 12 bulan</h3></div>'+f.map((z,i)=>T.length||i===2?`<div><div class="rw"><b style="flex:1">${z[0]}</b><b>${rp(z[1])}</b></div><div class="bar" ${mv('g'+i,`width:${z[1]/mx*100}%`,'width:0')}></div><p>${z[2]}</p></div>`:'').join('');
@@ -338,11 +380,11 @@ const nx=J.find(j=>j.s>=0);$('next-n').textContent=nx?(nx.s?`${nx.s} hari lagi: 
 /* pemilih kampus dan prodi */
 const dlg=$('dlg');let dk='',dc='';
 const isPtn=()=>dk[0]==='p';
-function paint(){$$('.pick').forEach(b=>{const k=b.dataset.k,v=P[k],o=k[0]==='p'?pt[v]:by[v];b.classList.toggle('no',!o);b.innerHTML=o?bdg(o.u)+`<span>${o.n}<small>${k[0]==='p'?o.p:`${o.u}, ${nf(o.s)} kursi`}</small></span>`:'<span></span><span class="dim">Belum dipilih</span>'})}
-function dlist(){const q=$('d-q').value.trim().toLowerCase(),L=(isPtn()?PTN:D).filter(o=>(!dc||o.u===dc)&&(o.n+' '+o.u+' '+(o.p||'')).toLowerCase().includes(q)).sort((a,b)=>a.n.localeCompare(b.n));
-$('d-c').hidden=isPtn();$('d-c').innerHTML=['',...Object.keys(PRODI)].map(u=>`<button type="button" data-u="${u}" aria-pressed="${dc===u}">${u||'Semua'}</button>`).join('');
-$('d-l').innerHTML=(OPT.includes(dk)&&P[dk]?'<button type="button" data-id="">Kosongkan pilihan ini</button>':'')+L.slice(0,80).map(o=>`<button type="button" data-id="${isPtn()?o.n:o.id}">${bdg(o.u)}<span>${o.n}<small>${isPtn()?o.p:`${o.u}, ${nf(o.s)} kursi, ${nf(o.a)} peminat`}</small></span></button>`).join('')+(L.length>80?`<p class="dim" style="padding-top:14px">${L.length-80} lainnya. Ketik nama untuk mempersempit.</p>`:L.length?'':'<p class="dim" style="padding-top:14px">Tidak ditemukan. Coba kata lain.</p>')}
-document.addEventListener('click',e=>{const b=e.target.closest('.pick');if(!b)return;dk=b.dataset.k;dc='';$('d-q').value='';$('d-t').textContent=isPtn()?'Pilih kampus':'Pilih prodi';$('d-q').placeholder=isPtn()?'Nama atau singkatan kampus':'Nama prodi, misalnya pertambangan';dlist();dlg.showModal();$('d-l').scrollTop=0});
+function paint(){$$('.pick').forEach(b=>{const k=b.dataset.k,v=P[k],o=tuju(k,v);b.classList.toggle('no',!o);b.innerHTML=o?bdg(o.u)+`<span>${o.n}<small>${o.id?`${o.u}, ${nf(o.s)} kursi${k[0]==='p'?' SNBT':''}`:o.p}</small></span>`:'<span></span><span class="dim">Belum dipilih</span>'})}
+function dlist(){const q=$('d-q').value.trim().toLowerCase(),L=(isPtn()?[...D,...PTN.filter(p=>!PRODI[p.u])]:D).filter(o=>(!dc||o.u===dc)&&(o.n+' '+o.u+' '+(o.p||'')).toLowerCase().includes(q)).sort((a,b)=>a.n.localeCompare(b.n));
+$('d-c').innerHTML=['',...Object.keys(PRODI)].map(u=>`<button type="button" data-u="${u}" aria-pressed="${dc===u}">${u||'Semua'}</button>`).join('');
+$('d-l').innerHTML=(OPT.includes(dk)&&P[dk]?'<button type="button" data-id="">Kosongkan pilihan ini</button>':'')+L.slice(0,80).map(o=>`<button type="button" data-id="${o.id||o.n}">${bdg(o.u)}<span>${o.n}<small>${o.id?`${o.u}, ${nf(o.s)} kursi, ${nf(o.a)} peminat${isPtn()?' (SNBT)':''}`:o.p}</small></span></button>`).join('')+(L.length>80?`<p class="dim" style="padding-top:14px">${L.length-80} lainnya. Ketik nama untuk mempersempit.</p>`:L.length?'':'<p class="dim" style="padding-top:14px">Tidak ditemukan. Coba kata lain.</p>')}
+document.addEventListener('click',e=>{const b=e.target.closest('.pick');if(!b)return;dk=b.dataset.k;dc='';$('d-q').value='';$('d-t').textContent=isPtn()?'Pilih prodi atau kampus':'Pilih prodi';$('d-q').placeholder=isPtn()?'Nama prodi atau kampus':'Nama prodi, misalnya pertambangan';dlist();dlg.showModal();$('d-l').scrollTop=0});
 $('d-q').addEventListener('input',dlist);$('d-x').addEventListener('click',()=>dlg.close());dlg.addEventListener('click',e=>{if(e.target===dlg)dlg.close()});
 $('d-c').addEventListener('click',e=>{const b=e.target.closest('button');if(b){dc=b.dataset.u;const x=$('d-c').scrollLeft;dlist();$('d-c').scrollLeft=x}});
 $('d-l').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;P[dk]=b.dataset.id;dlg.close();paint();dk==='hero-prodi'?(hall(),target()):all();save()});
@@ -364,6 +406,7 @@ addEventListener('hashchange',route);
 
 const all=()=>{target();jalur();snbp();snbt();lim=12;cari();gap()};
 document.querySelector('main').addEventListener('input',e=>{const i=e.target.id;if(i.startsWith('c-')){lim=12;cari()}else if(i.startsWith('k-')){klim=12;kampus()}else if(i[0]==='j')jalur();else if(i.startsWith('p-'))snbp();else if(i.startsWith('g-'))gap();else{target();snbt();lim=12;cari();gap()}save()});
+$('p-mpc').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const i=+b.dataset.i,M=pilihMP();$('p-mp').value=(M.includes(i)?M.filter(x=>x!==i):[...M,i]).join();snbp();save()});
 $('c-more').addEventListener('click',()=>{lim+=12;cari(lim-12)});$('k-more').addEventListener('click',()=>{klim+=12;kampus(klim-12)});
 $('k-out').addEventListener('click',e=>{const b=e.target.closest('[data-n]');if(!b)return;P['p-a']=b.dataset.n;if(P['p-b']===P['p-a'])P['p-b']='';paint();snbp();save();show('snbp');$('alat').scrollIntoView()});
 [['mode-all','all'],['mode-one','one']].forEach(([i,m])=>$(i).addEventListener('click',()=>{mode=m;all();save()}));
