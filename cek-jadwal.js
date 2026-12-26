@@ -1,0 +1,5 @@
+// Uji: pita pengumuman berganti sendiri tepat pukul 15.00 WIB, di zona waktu mana pun
+const s=require('fs').readFileSync(__dirname+'/index.html','utf8'),A=require('assert');
+const siaran=new Function(s.slice(s.indexOf('const hariWib='),s.indexOf(',day=(y'))+';'+s.slice(s.indexOf('const J=['),s.indexOf('function jadwal()'))+'return siaran')();
+for(const [t,x] of [['2026-12-27T02:30','2 hari lagi: Pengumuman kuota'],['2026-12-28T23:59','Besok: Pengumuman kuota'],['2026-12-29T14:59','Hari ini: Pengumuman kuota'],['2026-12-29T15:00','Cek sekarang: Pengumuman kuota'],['2026-12-30T15:00','5 hari lagi: Registrasi akun sekolah'],['2027-02-10T09:00','Ditutup 6 hari lagi: Pendaftaran SNBP'],['2027-02-16T14:59','Ditutup hari ini: Pendaftaran SNBP'],['2027-02-16T15:00','41 hari lagi: Pendaftaran UTBK'],['2027-03-30T15:00','Cek sekarang: Pengumuman SNBP'],['2027-04-19T10:00','Besok: Pelaksanaan UTBK'],['2027-04-29T20:00','Berakhir hari ini: Pelaksanaan UTBK'],['2027-06-01T15:00','Cek sekarang: Pengumuman SNBT'],['2027-07-23T15:00','Rangkaian SNPMB 2027 sudah selesai']]){
+const [a,b]=siaran(Date.parse(t+':00+07:00'));console.log(t,'|',a,'|',b);A(a.startsWith(x),x)}

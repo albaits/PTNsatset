@@ -8,6 +8,7 @@ Website untuk melihat target nilai dan peluang masuk PTN 2027 lewat SNBP, SNBT, 
 - `data.js`: data prodi, kampus, dan daftar logo
 - `kalibrasi.py`: uji rumus target UTBK ke 57 prodi dan rerata 50 prodi Unesa
 - `cek-snbp.js`: uji rumus persentase SNBP (`node cek-snbp.js`)
+- `cek-jadwal.js`: uji pita pengumuman otomatis (`node cek-jadwal.js`)
 - `logo/`: logo 79 kampus
 
 Tidak perlu instalasi. Buka `index.html` di browser untuk mencobanya.
