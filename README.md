@@ -6,7 +6,7 @@ Website untuk melihat target nilai dan peluang masuk PTN 2027 lewat SNBP, SNBT, 
 
 - `index.html`: tampilan dan rumus perhitungan
 - `data.js`: data prodi, kampus, dan daftar logo
-- `kalibrasi.py`: uji rumus target UTBK ke 57 prodi
+- `kalibrasi.py`: uji rumus target UTBK ke 57 prodi dan rerata 50 prodi Unesa
 - `cek-snbp.js`: uji rumus persentase SNBP (`node cek-snbp.js`)
 - `logo/`: logo 79 kampus
 
@@ -16,6 +16,7 @@ Tidak perlu instalasi. Buka `index.html` di browser untuk mencobanya.
 
 - Jadwal dan aturan 2027: paparan SNPMB 2027
 - Kursi SNBT 2026 dan peminat 2025 per prodi: Pintarly, mengutip SNPMB
+- Data 6 kampus tambahan (UNS, UPNVJ, UNJ, UPI, Unnes, Unesa) dan keketatan SNBP 2025 per prodi: Kampus Impian, mengutip SNPMB
 - Kursi SNBP 2026 dan keketatan 2025 per PTN: Halokampus, mengutip SNPMB
 - Keketatan SNBP 2025–2026 untuk 12 prodi: Katadata, mengutip SNPMB
 - Keketatan per prodi: SIMAK UI (2026), Unair (2025), Undip (kursi 2026, pendaftar 2025)
@@ -23,6 +24,8 @@ Tidak perlu instalasi. Buka `index.html` di browser untuk mencobanya.
 - Skor UTBK peserta diterima: rerata SNPMB 2024 (Kompas) dan survei @TakanashiKim 2026 (Gradient Academy)
 
 Target nilai dan status peluang adalah perkiraan dari rumus PTN Satset, bukan nilai minimal resmi, dan tidak menjamin kelulusan.
+
+Ada data yang salah? Laporkan ke Telegram [@itssatset](https://t.me/itssatset).
 
 ## Logo
 
