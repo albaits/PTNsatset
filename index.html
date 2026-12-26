@@ -261,7 +261,8 @@ dialog{width:min(620px,calc(100% - 24px));height:min(680px,calc(100% - 32px));pa
 </style>
 <dialog id="dlg" aria-labelledby="d-t"><div class="dh"><div class="rw"><h3 id="d-t"></h3><button type="button" id="d-x">Tutup</button></div><input id="d-q" type="search" aria-label="Cari" autocomplete="off"><div class="chips" id="d-c"></div></div><div class="dl" id="d-l"></div></dialog>
 
-<script src="data.js"></script>
+<!-- naikkan angka v setiap data.js berubah, supaya browser tidak memakai versi lama -->
+<script src="data.js?v=7"></script>
 <script>
 {
 const $=i=>document.getElementById(i),$$=q=>[...document.querySelectorAll(q)],nf=n=>Math.round(n).toLocaleString('id-ID'),rp=n=>'Rp'+nf(n),fm=x=>String(x).replace('.',','),calm=matchMedia('(prefers-reduced-motion:reduce)');
