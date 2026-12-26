@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="id"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PTN Satset</title>
+<meta name="claude:search" content="Website berbahasa Indonesia untuk memperkirakan peluang masuk PTN 2027 lewat SNBP, SNBT, atau gap year. Pengguna mengecek jalur yang terbuka, kuota eligible, posisi skor UTBK terhadap prodi, target nilai rapor, TKA, dan UTBK tiap prodi, biaya gap year, dan persaingan kampus. Tampilan bertema musim dingin dan tahun baru: kampus bersalju, kembang api, dan siswa naik skuter. Nama lain: kalkulator peluang PTN, rasionalisasi SNBP SNBT.">
+<meta name="description" content="Cek target nilai rapor, TKA, dan UTBK serta peluang masuk PTN 2027 lewat SNBP, SNBT, atau gap year. Gratis, tanpa akun.">
+<meta property="og:title" content="PTN Satset"><meta property="og:description" content="Target nilai dan peluang masuk PTN 2027: SNBP, SNBT, dan gap year."><meta property="og:type" content="website"><meta name="theme-color" content="#0e2f61">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 34 34'%3E%3Cpath d='M8 1h25l-7 32H1z' fill='%23c2203e'/%3E%3Cpath d='M10 9l8 8-10 8M18 9l8 8-10 8' fill='none' stroke='%23ffd25e' stroke-width='3.6' stroke-linejoin='round' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Onest:wght@400;600;700&family=Unbounded:wght@600;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0b1a33);--ink:light-dark(#10264a,#eef6ff);--dim:light-dark(#4b6182,#afc6e2);--soft:light-dark(#e4f2fc,#152c50);--line:light-dark(#b9d8ec,#31517f);--field:light-dark(#fff,#0f2242);--main:light-dark(#0b5fa3,#8fd3ff);--btn:#c2203e;--teal:#0f3a68;--sun:#ffd25e;--good:light-dark(#0b6b5c,#7fe3c8);--mid:light-dark(#835000,#ffd25e);--hard:light-dark(#b5123f,#ffa3b5)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}html{scroll-padding-top:76px;scroll-behavior:smooth}[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Onest,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Unbounded,Onest,sans-serif;line-height:1.12;margin:0;text-wrap:balance;letter-spacing:-.02em}h1{font-size:clamp(31px,4.6vw,52px);font-weight:700}h2{font-size:clamp(26px,3.4vw,40px);font-weight:700}h3{font-size:18px;font-weight:600;line-height:1.3}
+p{margin:0;max-width:64ch}a{color:inherit;text-underline-offset:3px}.dim{color:var(--dim)}small{font-size:14px;line-height:1.5;display:block}
+.band{padding:clamp(44px,6vw,84px) max(5vw,16px)}.in{max-width:1180px;margin:auto}.lead{margin-top:12px;color:var(--dim)}
+label,.lb{display:block;font-weight:600;font-size:15px}
+input,select,.pick{display:block;width:100%;min-height:48px;margin-top:5px;padding:8px 12px;font:16px Onest,system-ui,sans-serif;color:var(--ink);background:var(--field);border:1.5px solid var(--line);border-radius:12px;transition:border-color .2s}
+input:hover,select:hover,.pick:hover{border-color:var(--main)}
+:focus-visible{outline:3px solid var(--main);outline-offset:2px}
+button{font:600 16px Onest,system-ui,sans-serif;color:inherit;cursor:pointer}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 22px;border:0;border-radius:999px;background:var(--btn);color:#fff;font-weight:700;text-decoration:none;transition:transform .2s}.btn:hover{transform:translateY(-2px)}.btn:active{transform:scale(.97)}
+.st{font-weight:700;white-space:nowrap}.good{color:var(--good)}.mid{color:var(--mid)}.hard{color:var(--hard)}
+.bdg{flex:none;display:inline-grid;place-items:center;width:50px;height:50px;border-radius:14px;font:600 11px/1 Unbounded,Onest,sans-serif;letter-spacing:-.04em;color:#fff;text-align:center;overflow:hidden}.bdg.l{font-size:8.5px}.bdg img{width:100%;height:100%;object-fit:contain;background:#fff;padding:3px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+
+<style>
+header{position:sticky;top:0;z-index:5;background:var(--bg);padding:0 max(5vw,16px);border-bottom:1px solid var(--line)}
+header .in{display:flex;align-items:center;gap:18px;min-height:62px}
+.logo{display:flex;align-items:center;gap:10px;font:700 18px Unbounded,Onest,sans-serif;letter-spacing:-.03em;text-decoration:none;flex:none}.logo svg{width:34px;height:34px}
+nav{display:flex;overflow-x:auto;margin-left:auto;scrollbar-width:none}nav a{flex:none;padding:11px;font-weight:600;font-size:15px;text-decoration:none;border-radius:10px;transition:background .2s}nav a:hover{background:var(--soft)}
+.bawah,.lihat{display:none}
+@media(max-width:760px){header{position:static}header .in{min-height:58px}header nav{display:none}html{scroll-padding-top:12px}body{padding-bottom:70px}
+.bawah{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));position:fixed;inset:auto 0 0;z-index:6;margin:0;background:var(--bg);border-top:1px solid var(--line);padding:4px 4px 6px;overflow:visible}.bawah a{display:grid;justify-items:center;gap:2px;padding:7px 2px 4px;font-size:13px;line-height:1.2;color:var(--dim)}.bawah a:hover{background:none}.bawah svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}.bawah [aria-current=true]{color:var(--main)}
+.lihat{display:inline-flex;position:fixed;right:16px;bottom:82px;z-index:6;box-shadow:0 6px 20px #07122666}.lihat[hidden]{display:none}
+.go .btn{flex:1 1 40%;padding:0 14px}.hero p{font-size:16px}.band{padding-block:40px}}
+.hero{position:relative;overflow:hidden;background:linear-gradient(light-dark(#0e2f61,#071226),light-dark(#1d5796,#0f2d5a) 45%,light-dark(#7dbbe8,#2b5f9e) 88%);color:#fff;padding:clamp(34px,4.5vw,62px) max(5vw,16px) clamp(250px,33vw,400px)}
+.hero .in{position:relative;z-index:1}.hero h1{max-width:15ch}.hero p{margin:16px 0 22px;font-size:18px;max-width:44ch}
+.go{display:flex;flex-wrap:wrap;gap:10px}.go .alt{background:#fff;color:#10264a}
+.scene{position:absolute;left:0;bottom:0;width:100%;height:clamp(300px,42vw,520px)}
+@keyframes jalan{to{transform:translateX(-120px)}}@keyframes gas{50%{transform:translateY(-3px)}}@keyframes roda{to{transform:rotate(360deg)}}@keyframes kibar{50%{transform:rotate(7deg)}}@keyframes salju{to{transform:translate(40px,760px)}}@keyframes api{0%{transform:scale(.08);opacity:0}12%{opacity:1}45%{transform:scale(1);opacity:1}70%,100%{transform:scale(1.12);opacity:0}}@keyframes kedip{50%{opacity:.35}}
+.dash{animation:jalan .7s linear infinite}.bob{animation:gas .45s ease-in-out infinite}.roda{animation:roda .6s linear infinite;transform-box:fill-box;transform-origin:center}.syal{animation:kibar .5s ease-in-out infinite;transform-box:fill-box;transform-origin:right center}.api{transform-box:fill-box;transform-origin:center;animation:api 4s ease-out infinite}.api.b{animation-delay:1.3s}.api.c{animation-delay:2.5s}.lampu circle:nth-child(even){animation:kedip 1.6s infinite}.lampu circle:nth-child(odd){animation:kedip 1.6s .8s infinite}
+.salju{position:absolute;inset:0;pointer-events:none}.salju i{position:absolute;top:-12px;border-radius:50%;background:#fff;animation:salju linear infinite;will-change:transform}.diam *{animation-play-state:paused!important}
+@media(max-width:760px){.salju i:nth-child(2n){display:none}}@media(prefers-reduced-motion:reduce){.api{opacity:1}.salju{display:none}}
+.next{background:var(--btn);color:#fff;padding:14px max(5vw,16px)}.next .in{display:flex;flex-wrap:wrap;gap:4px 18px;align-items:baseline;justify-content:space-between}.next b{font-size:18px}
+</style>
+<header><div class="in"><a class="logo" href="#beranda"><svg viewBox="0 0 34 34" aria-hidden="true"><path d="M8 1h25l-7 32H1z" fill="#c2203e"/><path d="M10 9l8 8-10 8M18 9l8 8-10 8" fill="none" stroke="#ffd25e" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round"/></svg>PTN Satset</a><nav aria-label="Menu utama"><a href="#target">Target nilai</a><a href="#jalur">Cek peluang</a><a href="#prodi">Cari prodi</a><a href="#kampus">Kampus</a><a href="#jadwal">Jadwal</a><a href="#sumber">Sumber data</a></nav></div></header>
+<main>
+<section class="hero" id="beranda"><div class="in"><h1>Tahu peluang PTN-mu sebelum mendaftar</h1><p>SNBP, SNBT, atau gap year. Jawab beberapa isian, langsung kelihatan jalur dan prodi yang masuk akal buatmu.</p>
+<div class="go"><a class="btn" href="#target">Lihat target nilai</a><a class="btn alt" href="#jalur" id="go-12">Aku kelas 12</a><a class="btn alt" href="#gap-year">Aku gap year</a><a class="btn alt" href="#snbt">Punya skor UTBK</a></div></div>
+<svg class="scene" viewBox="0 0 1200 420" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+<style>.bk{fill:light-dark(#a9d2f0,#3a6ba8)}.h2{fill:light-dark(#d9edfb,#7ba6d6)}.sn{fill:light-dark(#fff,#e3f0fc)}.w{fill:light-dark(#f7e6cf,#8c9cc4)}.ws{fill:light-dark(#dcc3a6,#66779f)}.rf{fill:light-dark(#a3203c,#6d1b36)}.rs{fill:light-dark(#7d1730,#491227)}.jd{fill:#ffd25e}.pn{fill:light-dark(#1f6b66,#16505a)}.tk{fill:#5a3a2e}.rd{fill:light-dark(#2d4c74,#0a1a35)}</style>
+<circle cx="1084" cy="38" r="26" fill="#fff6d8"/><circle cx="1095" cy="32" r="23" fill="light-dark(#1f5a99,#12346a)" style="fill:light-dark(#205a99,#12346a)"/>
+<g class="api a"><path d="M803 84L842 84M802 91L837 107M797 96L822 126M791 99L800 137M785 99L776 137M779 96L754 126M774 91L739 107M773 84L734 84M774 77L739 61M779 72L754 42M785 69L776 31M791 69L800 31M797 72L822 42M802 77L837 61" stroke="#ffd25e" stroke-width="4" stroke-linecap="round"/><g fill="#ffd25e"><circle cx="849" cy="98" r="3"/><circle cx="837" cy="123" r="3"/><circle cx="815" cy="140" r="3"/><circle cx="788" cy="147" r="3"/><circle cx="761" cy="140" r="3"/><circle cx="739" cy="123" r="3"/><circle cx="727" cy="98" r="3"/><circle cx="727" cy="70" r="3"/><circle cx="739" cy="45" r="3"/><circle cx="761" cy="28" r="3"/><circle cx="788" cy="21" r="3"/><circle cx="815" cy="28" r="3"/><circle cx="837" cy="45" r="3"/><circle cx="849" cy="70" r="3"/></g></g><g class="api b"><path d="M917 48L946 48M916 53L942 65M913 57L931 79M908 59L915 87M904 59L897 87M899 57L881 79M896 53L870 65M895 48L866 48M896 43L870 31M899 39L881 17M904 37L897 9M908 37L915 9M913 39L931 17M916 43L942 31" stroke="#ff8fa3" stroke-width="4" stroke-linecap="round"/><g fill="#ff8fa3"><circle cx="951" cy="58" r="3"/><circle cx="942" cy="77" r="3"/><circle cx="926" cy="90" r="3"/><circle cx="906" cy="94" r="3"/><circle cx="886" cy="90" r="3"/><circle cx="870" cy="77" r="3"/><circle cx="861" cy="58" r="3"/><circle cx="861" cy="38" r="3"/><circle cx="870" cy="19" r="3"/><circle cx="886" cy="6" r="3"/><circle cx="906" cy="2" r="3"/><circle cx="926" cy="6" r="3"/><circle cx="942" cy="19" r="3"/><circle cx="951" cy="38" r="3"/></g></g><g class="api c"><path d="M1034 112L1070 112M1033 118L1065 134M1029 123L1051 151M1023 126L1031 161M1017 126L1009 161M1011 123L989 151M1007 118L975 134M1006 112L970 112M1007 106L975 90M1011 101L989 73M1017 98L1009 63M1023 98L1031 63M1029 101L1051 73M1033 106L1065 90" stroke="#bfeaff" stroke-width="4" stroke-linecap="round"/><g fill="#bfeaff"><circle cx="1077" cy="125" r="3"/><circle cx="1065" cy="148" r="3"/><circle cx="1045" cy="164" r="3"/><circle cx="1020" cy="170" r="3"/><circle cx="995" cy="164" r="3"/><circle cx="975" cy="148" r="3"/><circle cx="963" cy="125" r="3"/><circle cx="963" cy="99" r="3"/><circle cx="975" cy="76" r="3"/><circle cx="995" cy="60" r="3"/><circle cx="1020" cy="54" r="3"/><circle cx="1045" cy="60" r="3"/><circle cx="1065" cy="76" r="3"/><circle cx="1077" cy="99" r="3"/></g></g>
+<path class="bk" d="M0 280L120 190l80 60 110-90 130 110 120-70 140 90 130-110 120 90 110-70 140 100v180H0z"/><path class="sn" d="M120 190l42 32-24-4-18 14-20-10-20 2zM310 160l46 39-26-6-20 16-22-14-20 6zM830 160l45 34-25-5-20 14-22-12-22 7z"/>
+<path class="h2" d="M0 318c170-50 300-16 460-6s300-50 740-8v116H0z"/>
+<g><path class="ws" d="M960 236h170v130H960z"/><path class="jd" d="M978 260h24v22h-24zM1016 260h24v22h-24zM1054 260h24v22h-24zM1092 260h24v22h-24zM978 298h24v22h-24zM1016 298h24v22h-24zM1054 298h24v22h-24zM1092 298h24v22h-24z"/><path class="sn" d="M946 240q-2-16 16-16h166q18 0 16 16-10 10-22 2-12 10-26 0-14 12-30 0-14 10-28 0-14 12-30 0-12 10-26 0-16 12-36-2z"/><path class="w" d="M60 250h150v116H60z"/><path class="jd" d="M78 274h22v22H78zM114 274h22v22h-22zM150 274h22v22h-22zM78 312h22v22H78zM114 312h22v22h-22zM150 312h22v22h-22z"/><path class="sn" d="M46 254q-2-16 16-16h146q18 0 16 16-12 10-24 1-14 11-28 0-14 10-30 0-14 12-30 0-14 10-28 0-16 11-38-1z"/></g>
+<g><path class="w" d="M560 262h340v104H560z"/><path class="ws" d="M560 262h340v14H560z"/><path class="rf" d="M536 264l54-42h280l54 42z"/><path class="rs" d="M730 222h140l54 42H730z"/><path class="sn" d="M562 244l28-24h280l28 24q-18 8-34-2-18 12-36 0-20 12-40 0-18 10-36 0-20 12-40 0-18 10-38 0-20 12-40 0-18 10-36 0-18 10-36 2z"/><path class="w" d="M640 192h180v30H640z"/><path class="rf" d="M620 194l70-52h80l70 52z"/><path class="rs" d="M730 142h40l70 52H730z"/><path class="sn" d="M652 170l38-30h80l38 30q-14 9-28 0-16 11-32 0-18 11-36 0-16 10-32 0-14 9-28 0z"/>
+<path class="jd" d="M580 292h28v36h-28zM622 292h28v36h-28zM810 292h28v36h-28zM852 292h28v36h-28zM656 200h22v14h-22zM694 200h22v14h-22zM744 200h22v14h-22zM782 200h22v14h-22z"/><path class="rs" d="M694 366v-46a36 36 0 0 1 72 0v46z"/><path class="ws" d="M664 276h12v90h-12zM784 276h12v90h-12z"/>
+<rect x="672" y="268" width="116" height="38" rx="8" fill="#10264a"/><text x="730" y="298" text-anchor="middle" font-family="Unbounded,Onest,sans-serif" font-weight="700" font-size="29" fill="#ffd25e">2027</text>
+<path d="M210 262Q380 320 560 266M900 266Q930 292 960 250" fill="none" stroke="#10264a" stroke-width="2"/><g class="lampu" fill="#ffd25e"><circle cx="238" cy="276" r="5"/><circle cx="267" cy="283" r="5" fill="#ff8fa3"/><circle cx="296" cy="289" r="5" fill="#bfeaff"/><circle cx="324" cy="293" r="5"/><circle cx="353" cy="296" r="5" fill="#ff8fa3"/><circle cx="382" cy="297" r="5" fill="#bfeaff"/><circle cx="412" cy="297" r="5"/><circle cx="441" cy="295" r="5" fill="#ff8fa3"/><circle cx="471" cy="291" r="5" fill="#bfeaff"/><circle cx="500" cy="286" r="5"/><circle cx="530" cy="279" r="5" fill="#ff8fa3"/></g></g>
+<g transform="translate(262 372) scale(0.95)"><path class="tk" d="M-6-14H6V2H-6z"/><path class="pn" d="M0-128L30-78H16L44-42H26L56-10H-56L-26-42H-44L-16-78H-30z"/><path class="sn" d="M0-128L30-78Q15-92 0-80T-30-78zM16-78l28 36Q30-54 14-46T-14-46-44-42l28-36Q0-66 16-78zM26-42l30 32Q40-22 20-14T-20-14-56-10l30-32Q0-28 26-42z" opacity=".9"/></g><g transform="translate(318 374) scale(0.7)"><path class="tk" d="M-6-14H6V2H-6z"/><path class="pn" d="M0-128L30-78H16L44-42H26L56-10H-56L-26-42H-44L-16-78H-30z"/><path class="sn" d="M0-128L30-78Q15-92 0-80T-30-78zM16-78l28 36Q30-54 14-46T-14-46-44-42l28-36Q0-66 16-78zM26-42l30 32Q40-22 20-14T-20-14-56-10l30-32Q0-28 26-42z" opacity=".9"/></g><g transform="translate(528 374) scale(0.72)"><path class="tk" d="M-6-14H6V2H-6z"/><path class="pn" d="M0-128L30-78H16L44-42H26L56-10H-56L-26-42H-44L-16-78H-30z"/><path class="sn" d="M0-128L30-78Q15-92 0-80T-30-78zM16-78l28 36Q30-54 14-46T-14-46-44-42l28-36Q0-66 16-78zM26-42l30 32Q40-22 20-14T-20-14-56-10l30-32Q0-28 26-42z" opacity=".9"/></g><g transform="translate(928 374) scale(0.95)"><path class="tk" d="M-6-14H6V2H-6z"/><path class="pn" d="M0-128L30-78H16L44-42H26L56-10H-56L-26-42H-44L-16-78H-30z"/><path class="sn" d="M0-128L30-78Q15-92 0-80T-30-78zM16-78l28 36Q30-54 14-46T-14-46-44-42l28-36Q0-66 16-78zM26-42l30 32Q40-22 20-14T-20-14-56-10l30-32Q0-28 26-42z" opacity=".9"/></g><g transform="translate(1170 374) scale(1.05)"><path class="tk" d="M-6-14H6V2H-6z"/><path class="pn" d="M0-128L30-78H16L44-42H26L56-10H-56L-26-42H-44L-16-78H-30z"/><path class="sn" d="M0-128L30-78Q15-92 0-80T-30-78zM16-78l28 36Q30-54 14-46T-14-46-44-42l28-36Q0-66 16-78zM26-42l30 32Q40-22 20-14T-20-14-56-10l30-32Q0-28 26-42z" opacity=".9"/></g><g transform="translate(20 374) scale(0.95)"><path class="tk" d="M-6-14H6V2H-6z"/><path class="pn" d="M0-128L30-78H16L44-42H26L56-10H-56L-26-42H-44L-16-78H-30z"/><path class="sn" d="M0-128L30-78Q15-92 0-80T-30-78zM16-78l28 36Q30-54 14-46T-14-46-44-42l28-36Q0-66 16-78zM26-42l30 32Q40-22 20-14T-20-14-56-10l30-32Q0-28 26-42z" opacity=".9"/></g>
+<path class="sn" d="M0 372q60-16 130-6t150-4 160 4 170-6 170 6 170-4 150 4 100-4v26H0z"/><path class="rd" d="M0 384h1200v36H0z"/><g class="dash" stroke="#fff" stroke-width="4" opacity=".85"><path d="M0 406h1400" stroke-dasharray="60 60"/></g>
+<g transform="translate(400 376)"><ellipse cx="52" cy="20" rx="92" ry="5" fill="#000" opacity=".3"/>
+<g class="roda"><circle r="20" fill="#0c1730"/><circle r="9" fill="#dbe8f4"/><path d="M-9 0H9M0-9V9" stroke="#0c1730" stroke-width="2.5"/></g><g transform="translate(112 0)"><g class="roda"><circle r="20" fill="#0c1730"/><circle r="9" fill="#dbe8f4"/><path d="M-9 0H9M0-9V9" stroke="#0c1730" stroke-width="2.5"/></g></g>
+<g class="bob"><rect x="-12" y="-124" width="32" height="50" rx="11" fill="#1b5fa0"/><rect x="-16" y="-104" width="14" height="24" rx="6" fill="#3b8bd0"/>
+<path d="M-30-8C-34-42-6-54 40-50 47-38 50-26 57-18h22c8-14 12-32 15-58l13-2c1 26 9 44 32 68l-19-3a24 24 0 0 0-32 7H26a26 26 0 0 0-50-4z" fill="#c2203e"/><path d="M-30-8C-34-42-6-54 40-50l4 10C6-44-16-34-30-8z" fill="#ee6076"/><rect x="-18" y="-60" width="62" height="12" rx="6" fill="#10264a"/>
+<path d="M20-66q34-4 44 8 2 18 4 38" fill="none" stroke="#7d8696" stroke-width="17" stroke-linecap="round" stroke-linejoin="round"/><path d="M60-20h20a6 6 0 0 1 6 6H58z" fill="#0c1730"/>
+<path d="M6-62C4-92 14-120 34-120c14 0 18 12 14 30L42-60z" fill="#fff"/><path d="M36-108q16 24 54 20" fill="none" stroke="#fff" stroke-width="12" stroke-linecap="round"/><circle cx="92" cy="-88" r="7" fill="#b9754f"/><path d="M98-76l-6-16" stroke="#10264a" stroke-width="5" stroke-linecap="round"/><circle cx="110" cy="-66" r="7" fill="#ffe7a8"/>
+<path d="M34-124h16v12H34z" fill="#b9754f"/><path class="syal" d="M36-122l-30-4q-14-4-28 4l2 13q14-7 28-2l30 6z" fill="#ffd25e"/><rect x="29" y="-125" width="27" height="13" rx="6" fill="#ffd25e"/><circle cx="46" cy="-138" r="18" fill="#b9754f"/><path d="M24-136a22 22 0 0 1 43-7l1 6H48l-6 16c-12 0-18-6-18-15z" fill="#3b8bd0"/><path d="M50-143h19q3 5 0 10H50z" fill="#10264a"/></g></g></svg><div class="salju" id="salju" aria-hidden="true"></div></section>
+<div class="next"><div class="in"><b id="next-n"></b><span id="next-t"></span></div></div>
+
+<style>
+.duel{background:var(--teal);color:#fff}.duel .lead,.duel small{color:#cfe4f7}.duel h3{color:#fff}.duel .pick{background:#0a2a4e;color:#fff;border-color:#5b8fc4;margin:22px 0}.duel .pick small{color:#cfe4f7}.duel .pick::after{color:var(--sun)}
+.tg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));background:var(--sun);color:#10264a;border-radius:28px;overflow:hidden}.tg>div{padding:clamp(18px,2.6vw,32px);border-left:2px dashed #b98a1c}.tg>div:first-child{border:0}.tg p{font-weight:600}.tg b{display:block;font:700 clamp(38px,6.4vw,76px)/1.05 Unbounded,Onest,sans-serif;letter-spacing:-.05em;margin:8px 0 6px}.tg small{color:#4a3a10}.tg em{display:inline-block;font-style:normal;font-weight:700;font-size:14px;padding:4px 12px;margin-top:10px;border-radius:999px;background:#10264a;color:#fff}
+.det{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,4vw,60px);margin-top:36px;align-items:start}
+.sb{display:grid;gap:11px;margin-top:16px}.sb div{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:3px 12px;font-size:15px}.sb b{font:600 17px Unbounded,Onest,sans-serif;color:var(--sun)}.sb i{grid-column:1/-1;height:8px;border-radius:4px;background:#0a2a4e;overflow:hidden}.sb u{display:block;height:100%;background:var(--sun);border-radius:4px;transition:width .7s cubic-bezier(.2,.8,.2,1)}
+.hall{position:relative}.hall canvas{display:block;width:100%;aspect-ratio:2/1.06}.pod{position:absolute;left:50%;bottom:0;transform:translateX(-50%);text-align:center;line-height:1.15;width:28%}.pod b{display:block;font:700 clamp(22px,3.4vw,40px)/1 Unbounded,Onest,sans-serif;color:var(--sun)}.pod span{font-size:13px}.cap{text-align:center;margin-top:14px;font-weight:600}
+.alt3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:14px 0 24px}.alt3 button{display:flex;gap:12px;align-items:center;text-align:left;padding:12px;border:1.5px solid #5b8fc4;border-radius:16px;background:none;color:#fff;line-height:1.3;transition:background .2s}.alt3 button:hover{background:#0a2a4e}.alt3 small{font-weight:400}
+@media(max-width:820px){.det{grid-template-columns:minmax(0,1fr)}.alt3{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:620px){.tg{grid-template-columns:minmax(0,1fr)}.tg>div{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 14px;border-left:0;border-top:2px dashed #b98a1c;padding:16px 18px}.tg b{grid-column:2;grid-row:1/4;align-self:center;margin:0;font-size:44px}.tg br{display:none}.tg em{justify-self:start;margin-top:4px}}
+</style>
+<section class="band duel" id="target"><div class="in"><h2>Target nilai masuk</h2><p class="lead">Ketik jurusan dan kampus tujuanmu, lalu lihat nilai yang sebaiknya kamu kejar.</p>
+<button type="button" class="pick" data-k="hero-prodi"></button>
+<div class="tg" aria-live="polite"><div><p>Rapor untuk SNBP</p><b id="tg-r"></b><small>rata-rata rapor dan mapel pendukung, tanpa prestasi</small></div><div><p>TKA untuk SNBP</p><b id="tg-t"></b><small>rata-rata 5 mata uji, skala 200–800</small><br><em id="tg-tk"></em></div><div><p>UTBK untuk SNBT</p><b id="tg-u"></b><small>rata-rata 7 subtes</small><br><em id="tg-uk"></em></div></div>
+<div class="det"><div><h3>Target tiap subtes UTBK</h3><div class="sb" id="tg-s"></div></div>
+<div><h3>Persaingan SNBT</h3><div class="hall" style="margin-top:16px"><canvas id="hall" role="img" aria-label="Tiap titik satu peminat, titik kuning mendapat kursi"></canvas><div class="pod"><b id="pod-n"></b><span>kursi</span></div></div><div class="cap" id="hall-cap" aria-live="polite"></div></div></div>
+<div id="alt-w" style="margin-top:36px"><h3>Jurusan serupa dengan target lebih rendah</h3><div class="alt3" id="alt"></div></div>
+<small style="margin-top:20px">Ini perkiraan PTN Satset, bukan nilai minimal resmi. SNPMB dan PTN tidak menerbitkan nilai minimal. <span id="tg-src"></span></small></div></section>
+
+<style>
+.tabs{position:relative;display:flex;gap:6px;overflow-x:auto;margin:26px 0 0;padding:6px;background:var(--soft);border-radius:18px;scrollbar-width:none}
+.tabs a{flex:1 0 auto;text-align:center;padding:12px 18px;border-radius:13px;font-weight:700;text-decoration:none;white-space:nowrap;transition:background .25s,color .25s}.tabs a:hover{background:var(--bg)}.tabs a[aria-current=true]{background:var(--btn);color:#fff}
+@keyframes masuk{from{opacity:0;transform:translateY(14px)}}.panel{animation:masuk .4s cubic-bezier(.2,.8,.2,1);padding-top:28px}
+.two{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(22px,3.5vw,48px);margin-top:22px;align-items:start}
+.form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 14px;align-items:end}.full{grid-column:1/-1}
+.pick{display:flex;align-items:center;gap:12px;min-height:62px;text-align:left;font-weight:600;line-height:1.3}.pick span:nth-child(2){flex:1}.pick small{font-weight:400;color:var(--dim)}.pick::after{content:"Ganti";font-size:14px;color:var(--main)}.pick.no::after{content:"Pilih"}
+.out{background:var(--soft);border-radius:24px;padding:clamp(18px,2.6vw,30px)}.out>div{padding:16px 0;border-bottom:1px solid var(--line)}.out>div:first-child{padding-top:0}.out>div:last-child{padding-bottom:0;border:0}
+.big{font:700 clamp(34px,5vw,54px)/1.05 Unbounded,Onest,sans-serif;letter-spacing:-.03em;color:var(--main)}
+.rw{display:flex;gap:12px;align-items:center;margin-bottom:8px}.rw h3{flex:1}
+.pts{display:grid;gap:9px;margin:12px 0 0;padding:0;list-style:none}.pts li{display:flex;justify-content:space-between;gap:14px;font-size:15px}.pts b{white-space:nowrap}
+.meter{position:relative;height:22px;margin:12px 0 10px;background:var(--bg);border-radius:11px}.meter i,.meter u{position:absolute;transition:left .7s cubic-bezier(.2,.8,.2,1),width .7s cubic-bezier(.2,.8,.2,1)}.meter i{top:0;bottom:0;background:var(--sun);border-radius:11px}.meter u{top:-5px;width:8px;height:32px;margin-left:-4px;background:var(--ink);border:2px solid var(--soft);border-radius:5px}
+.bar{height:18px;background:var(--sun);border-radius:9px;margin:4px 0 8px;min-width:6px;transition:width .7s cubic-bezier(.2,.8,.2,1)}
+.try{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0}.try span{padding:8px 14px;border-radius:999px;background:var(--bg);font-weight:700}.try .on{background:var(--teal);color:#fff}
+.seg{display:flex;padding:4px;background:var(--soft);border-radius:14px;margin-bottom:16px}.seg button{flex:1;min-height:44px;border:0;border-radius:11px;background:none;transition:background .2s}.seg [aria-pressed=true]{background:var(--teal);color:#fff}
+@media(max-width:820px){.two{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:760px){.tabs{position:sticky;top:0;z-index:4;margin-inline:-10px}.tabs a{padding:12px 14px}.out{border-radius:20px}}
+</style>
+<section class="band" id="alat"><div class="in"><h2>Cek peluangmu</h2><p class="lead">Isian awal hanya contoh. Ganti dengan datamu, hasilnya langsung berubah.</p>
+<div class="tabs" id="tabs"><a href="#jalur">Cek jalur</a><a href="#snbp">SNBP</a><a href="#snbt">SNBT</a><a href="#gap-year">Gap year</a><a href="#prodi">Cari prodi</a></div>
+
+<div class="panel" data-p="jalur"><h3>Jalur mana yang masih terbuka untukmu?</h3><div class="two"><div class="form">
+<label for="j-tahun">Tahun lulus<select id="j-tahun"><option value="2027">2027 (kelas 12)</option><option value="2026">2026</option><option value="2025">2025</option><option value="2024">2024 / sebelumnya</option></select></label>
+<label for="j-ijazah">Pendidikan<select id="j-ijazah"><option value="sma">SMA/SMK/MA</option><option value="c">Paket C</option></select></label>
+<label for="j-lolos" class="full">Pernah lolos SNBP 2025 atau 2026?<select id="j-lolos"><option value="0">Belum pernah</option><option value="1">Pernah, diambil atau tidak</option></select></label>
+<label for="j-tka">Nilai TKA<select id="j-tka"><option value="1">Lengkap</option><option value="0">Tidak lengkap</option></select></label>
+<label for="j-elig">Siswa eligible?<select id="j-elig"><option value="?">Belum tahu</option><option value="1">Ya</option><option value="0">Tidak</option></select></label>
+<label for="j-umur" class="full">Usia per 1 Juli 2027<select id="j-umur"><option value="0">25 tahun atau kurang</option><option value="1">Lebih dari 25 tahun</option></select></label>
+</div><div class="out" id="j-out" aria-live="polite"></div></div></div>
+
+<div class="panel" data-p="snbp" hidden><h3>Seberapa kuat posisimu di SNBP?</h3><div class="two"><div class="form">
+<label for="p-akr">Akreditasi sekolah<select id="p-akr"><option value="40">A</option><option value="30">B</option><option value="20">C / lainnya</option></select></label>
+<label for="p-er">PDSS e-Rapor?<select id="p-er"><option value="5">Ya (+5%)</option><option value="0">Tidak / tidak tahu</option></select></label>
+<label for="p-n">Jumlah siswa kelas 12<input id="p-n" type="number" min="1" max="2000" value="320" inputmode="numeric"></label>
+<label for="p-rank">Peringkatmu<input id="p-rank" type="number" min="1" max="2000" value="24" inputmode="numeric"></label>
+<label for="p-map">Rata-rata mapel pendukung<input id="p-map" type="number" min="0" max="100" step="0.1" value="90" inputmode="decimal"></label>
+<label for="p-tka">Rata-rata TKA (200–800)<input id="p-tka" type="number" min="200" max="800" value="560" inputmode="numeric"></label>
+<label for="p-pres" class="full">Prestasi tertinggi<select id="p-pres"><option value="0">Belum ada / tingkat kota</option><option value="0.5">Juara provinsi</option><option value="1">Juara nasional / internasional</option></select></label>
+<label for="p-prov" class="full">Provinsi sekolah<select id="p-prov"></select></label>
+<div class="full"><span class="lb">PTN pilihan 1</span><button type="button" class="pick" data-k="p-a"></button></div>
+<div class="full"><span class="lb">PTN pilihan 2</span><button type="button" class="pick" data-k="p-b"></button></div>
+</div><div class="out" id="p-out" aria-live="polite"></div></div></div>
+
+<div class="panel" data-p="snbt" hidden><h3>Skormu cukup untuk prodi mana?</h3><div class="two"><div>
+<div class="seg" role="group" aria-label="Cara mengisi skor"><button type="button" id="mode-all">Isi 7 subtes</button><button type="button" id="mode-one">Rata-rata saja</button></div>
+<div class="form" id="t-sub"></div><label for="s-one" id="t-one">Rata-rata skor UTBK atau tryout IRT<input id="s-one" type="number" min="0" max="1200" value="620" inputmode="numeric"></label>
+<div class="form" style="margin-top:16px"><label for="t-pool" class="full">Kekuatan pesaing<select id="t-pool"><option value="500">Setara rata-rata nasional (500)</option><option value="530" selected>Di atas rata-rata (530)</option><option value="560">Sangat kuat, prodi favorit (560)</option></select></label>
+<div class="full"><span class="lb">Pilihan 1</span><button type="button" class="pick" data-k="t-1"></button></div><div class="full"><span class="lb">Pilihan 2</span><button type="button" class="pick" data-k="t-2"></button></div><div class="full"><span class="lb">Pilihan 3</span><button type="button" class="pick" data-k="t-3"></button></div><div class="full"><span class="lb">Pilihan 4</span><button type="button" class="pick" data-k="t-4"></button></div>
+<small class="full dim">Prodimu belum ada? Isi angkanya dari <a href="https://snpmb.id/utbk-snbt/daya-tampung-snbt" target="_blank" rel="noopener">snpmb.id</a>.</small>
+<label for="t-ms">Daya tampung<input id="t-ms" type="number" min="1" inputmode="numeric" placeholder="mis. 40"></label><label for="t-mp">Peminat<input id="t-mp" type="number" min="1" inputmode="numeric" placeholder="mis. 900"></label></div></div>
+<div><div class="out"><div><div class="big" id="t-avg"></div><p>rata-rata skormu</p></div><div id="t-out" aria-live="polite" style="padding-top:0"></div><div><small>Pita kuning = perkiraan batas skor. Garis tegak = skormu. PTN dapat memberi bobot berbeda untuk tiap subtes.</small><button type="button" class="btn" id="salin" style="margin-top:14px">Salin hasil</button></div></div></div></div></div>
+
+<div class="panel" data-p="gap-year" hidden><h3>Gap year, layak dicoba atau tidak?</h3><div class="two"><div class="form">
+<label for="g-th">Tahun lulus<select id="g-th"><option value="2027">2027</option><option value="2026" selected>2026</option><option value="2025">2025</option><option value="2024">2024 / sebelumnya</option></select></label>
+<label for="g-lolos">Pernah lolos SNBP?<select id="g-lolos"><option value="0">Belum</option><option value="1">Pernah (2025–2027)</option></select></label>
+<label for="g-skor">Skor UTBK terakhir<input id="g-skor" type="number" min="200" max="1200" value="560" inputmode="numeric"></label>
+<label for="g-jam">Belajar per minggu (jam)<input id="g-jam" type="number" min="0" max="100" value="20" inputmode="numeric"></label>
+<div class="full"><span class="lb">Prodi tujuan</span><button type="button" class="pick" data-k="g-prodi"></button></div>
+<label for="g-hidup">Biaya hidup per bulan saat gap year<input id="g-hidup" type="number" min="0" step="50000" value="800000" inputmode="numeric"></label>
+<label for="g-bimbel">Bimbel per bulan<input id="g-bimbel" type="number" min="0" step="50000" value="300000" inputmode="numeric"></label>
+<label for="g-kos">Biaya hidup per bulan saat kuliah<input id="g-kos" type="number" min="0" step="50000" value="1500000" inputmode="numeric"></label>
+<label for="g-ukt">Kuliah per semester<input id="g-ukt" type="number" min="0" step="100000" value="4000000" inputmode="numeric"></label>
+<small class="full dim">Semua biaya dalam rupiah.</small>
+</div><div class="out" id="g-out" aria-live="polite"></div></div></div>
+
+<style>
+.flt{display:grid;grid-template-columns:2fr 1fr 1fr;gap:14px;margin:22px 0 12px}.list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:clamp(22px,4vw,48px)}
+.it{display:flex;align-items:center;gap:13px;padding:13px 0;border-bottom:1px solid var(--line);animation:masuk .35s backwards}.it>div{flex:1}.it b{display:block;line-height:1.3}.it small{color:var(--dim)}
+.more{margin:20px 0 0;display:flex;gap:16px;align-items:center;flex-wrap:wrap}
+@media(max-width:820px){.list{grid-template-columns:minmax(0,1fr)}}@media(max-width:600px){.flt{grid-template-columns:repeat(2,minmax(0,1fr))}.flt label:first-child{grid-column:1/-1}}
+</style>
+<div class="panel" data-p="prodi" hidden><h3>Prodi yang paling dekat dengan skormu</h3><p class="lead">Memakai skor dari tab SNBT: <b id="c-skor"></b>. Ketuk prodi untuk melihat target nilainya.</p>
+<div class="flt"><label for="c-q">Cari prodi<input id="c-q" type="search" placeholder="teknik, hukum, gizi…"></label><label for="c-ptn">Kampus<select id="c-ptn"><option value="">Semua</option></select></label><label for="c-st">Status<select id="c-st"><option value="">Semua</option><option>Peluang baik</option><option>Bersaing</option><option>Berat</option></select></label></div>
+<div class="list" id="c-out"></div><div class="more"><button class="btn" id="c-more" type="button">Tampilkan lagi</button><span class="dim" id="c-info" aria-live="polite"></span></div></div>
+</div></section>
+
+
+<section class="band" id="kampus"><div class="in"><h2>Persaingan SNBP di 79 kampus</h2><p class="lead">Ketuk kampus untuk menghitung peluangmu di sana.</p>
+<div class="flt"><label for="k-q">Cari kampus<input id="k-q" type="search" placeholder="ITS, Brawijaya, politeknik…"></label><label for="k-prov">Provinsi<select id="k-prov"><option value="">Semua</option></select></label><label for="k-sort">Urutkan<select id="k-sort"><option value="k">Paling ketat</option><option value="l">Paling longgar</option><option value="s">Kursi terbanyak</option></select></label></div>
+<style>button.it{background:none;border-width:0 0 1px;border-style:solid;border-color:var(--line);text-align:left;width:100%;font-weight:400;transition:padding .2s}button.it:hover{padding-left:8px}button.it b{font-weight:700}#k-out .odd{text-align:right;flex:none}.odd b{font:600 16px Unbounded,Onest,sans-serif;color:var(--main)}</style>
+<div class="list" id="k-out"></div><div class="more"><button class="btn" id="k-more" type="button">Tampilkan lagi</button><span class="dim" id="k-info" aria-live="polite"></span></div></div></section>
+
+<style>
+.tint{background:var(--soft)}.tl{list-style:none;padding:0;margin:26px 0 0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:clamp(24px,5vw,64px)}.tl li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 14px;padding:13px 0;border-bottom:1px solid var(--line)}.tl span{color:var(--dim);font-size:15px}.tl em{font-style:normal;font-weight:700;color:var(--main);grid-row:1/3;grid-column:2;align-self:center}.tl .past{opacity:.6}
+@media(max-width:700px){.tl{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band tint" id="jadwal"><div class="in"><h2>Jadwal resmi SNPMB 2027</h2><ul class="tl" id="tl"></ul><small class="dim" style="margin-top:16px">Jadwal seleksi mandiri diumumkan oleh tiap PTN.</small></div></section>
+
+<style>
+.src{margin-top:26px;border-top:2px solid var(--main)}.src>div{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,5fr) 130px;gap:6px 28px;padding:18px 0;border-bottom:1px solid var(--line)}.src .st{text-align:right}
+@media(max-width:760px){.src>div{grid-template-columns:minmax(0,1fr)}.src .st{text-align:left;grid-row:1}}
+.how{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px clamp(22px,4vw,48px);margin-top:36px}.how p{margin-top:8px}@media(max-width:820px){.how{grid-template-columns:minmax(0,1fr)}}
+footer{background:var(--teal);color:#fff;padding:36px max(5vw,16px)}footer p{margin-top:12px;color:#cfe4f7}
+</style>
+<section class="band" id="sumber"><div class="in"><h2>Dari mana datanya?</h2><p class="lead">Semua diambil 26 Desember 2026. Angka resmi untuk 2027 bisa berubah, jadi cek ulang di <a href="https://snpmb.id" target="_blank" rel="noopener">snpmb.id</a> sebelum mendaftar.</p>
+<div class="src">
+<div><h3>Jadwal, syarat, dan kuota sekolah 2027</h3><p><a href="https://files.snpmb.id/web2027/Informasi%20SNPMB%202027.pdf" target="_blank" rel="noopener">Paparan Informasi SNPMB 2027</a> dari panitia SNPMB.</p><span class="st good">Resmi</span></div>
+<div><h3>Kursi SNBT 2026 dan peminat 2025 per prodi</h3><p><a href="https://www.pintarly.id/ptn" target="_blank" rel="noopener">Pintarly</a>, yang mengutip SNPMB, untuk UI, ITB, UGM, ITS, Unair, UB, Unpad, dan Undip. Sepuluh prodi ITS kami cocokkan dengan <a href="https://www.detik.com/edu/seleksi-masuk-pt/d-8403355/10-jurusan-di-its-dengan-daya-tampung-terbanyak-pada-snbt-2026-ti-fisika" target="_blank" rel="noopener">detikEdu</a> dan angkanya sama. Prodi tanpa data peminat tidak ditampilkan.</p><span class="st mid">Pihak ketiga</span></div>
+<div><h3>Kursi SNBP 2026 dan keketatan 2025 per PTN</h3><p><a href="https://www.halokampus.net/data/snbp-snbt" target="_blank" rel="noopener">Halokampus</a>, yang mengambilnya dari SNPMB pada 18 November 2026. Kami memuat 79 dari 146 PTN.</p><span class="st mid">Pihak ketiga</span></div>
+<div><h3>Keketatan SNBP 2026 untuk 10 prodi favorit</h3><p><a href="https://katadata.co.id/lifestyle/varia/6b1a5423790c9/jelang-snbp-2027-ini-daftar-prodi-paling-diminati-dan-terketat-2025-2026" target="_blank" rel="noopener">Katadata</a>, dari paparan SNPMB 31 Maret 2026. Hanya menghitung pendaftar pilihan pertama.</p><span class="st mid">Pihak ketiga</span></div>
+<div><h3>Skala dan kategori TKA</h3><p>Skala 200–800 dan rerata nasional dari Kemendikdasmen, dimuat <a href="https://www.medcom.id/pendidikan/news-pendidikan/5b2yaY4N-pengumuman-hasil-tka-2026-sma-smk-skor-mayoritas-provinsi-naik-dari-2025" target="_blank" rel="noopener">Medcom</a>. Batas kategori dari <a href="https://www.gawoh.com/hasil-tka-sma-smk-rerata-bahasa-inggris-skala-baru-241226" target="_blank" rel="noopener">Gawoh</a>.</p><span class="st mid">Pihak ketiga</span></div>
+<div><h3>Rata-rata UTBK 500</h3><p>Statistik UTBK 2026 yang dimuat <a href="https://impresiupdate.id/pendidikan/statistik-nilai-utbk-2026-resmi-dirilis" target="_blank" rel="noopener">Impresi Update</a>. Dokumen asli SNPMB-nya belum kami temukan.</p><span class="st mid">Pihak ketiga</span></div>
+<div><h3>Target nilai, kekuatan pesaing, dan poin SNBP</h3><p>Rumus buatan PTN Satset. Belum diuji dengan data siswa yang sudah diterima.</p><span class="st hard">Asumsi kami</span></div>
+</div>
+<div class="how"><div><h3>Cara menghitung SNBP</h3><p>Kuota eligible memakai aturan resmi: A 40%, B 30%, lainnya 20%, ditambah 5% untuk e-Rapor. Poin dari peringkat, mapel pendukung, TKA, dan prestasi lalu dibandingkan dengan keketatan PTN. Target rapor dan TKA memakai taksiran keketatan prodi, dengan anggapan rata-rata pendaftar 89 untuk rapor dan 540 untuk TKA.</p></div>
+<div><h3>Cara menghitung SNBT</h3><p>Batas skor diperkirakan dari rasio kursi dan peminat, dengan anggapan rata-rata skor menyebar normal bersimpangan 75. Rentangnya ±25 poin, dan target memakai batas atasnya. SNPMB tidak menerbitkan skor minimal per prodi, jadi ini bukan passing grade.</p></div>
+<div><h3>Logo kampus</h3><p>Logo adalah milik masing-masing kampus dan hanya dipakai sebagai penanda. Berkasnya dari <a href="https://arsiplogo.com/pendidikan/" target="_blank" rel="noopener">Arsip Logo</a> dan <a href="https://id.wikipedia.org" target="_blank" rel="noopener">Wikipedia Indonesia</a>. PTN Satset tidak berafiliasi dengan SNPMB atau kampus mana pun.</p></div></div></div></section>
+</main>
+<nav class="bawah" aria-label="Menu bawah"><a href="#target"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4.5"/><path d="M12 12h.01"/></svg>Target</a><a href="#alat" data-t="jalur"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-8M22 20H2"/></svg>Peluang</a><a href="#prodi"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>Prodi</a><a href="#kampus"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10l9-6 9 6M5 10v9M19 10v9M10 19v-5h4v5M3 20h18"/></svg>Kampus</a><a href="#jadwal"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16v14H4zM4 11h16M8 3v4M16 3v4"/></svg>Jadwal</a></nav>
+<button type="button" class="btn lihat" id="lihat" hidden>Lihat hasil</button>
+<footer><div class="in"><b style="font:700 20px Unbounded,Onest,sans-serif">PTN Satset</b><p>Hasil di sini adalah perkiraan, bukan keputusan SNPMB atau PTN, dan tidak menjamin kelulusan. Isianmu hanya tersimpan di browser ini.</p><p><a href="#sumber">Lihat sumber data</a></p></div></footer>
+
+<style>
+dialog{width:min(620px,calc(100% - 24px));height:min(680px,calc(100% - 32px));padding:0;border:0;border-radius:24px;background:var(--bg);color:var(--ink);overflow:hidden}dialog[open]{display:flex;flex-direction:column;animation:masuk .3s cubic-bezier(.2,.8,.2,1)}dialog::backdrop{background:#071226cc}
+.dh{padding:18px 18px 12px;border-bottom:1px solid var(--line)}.dh .rw{margin:0 0 4px}.dh .rw button{border:0;background:var(--soft);border-radius:999px;min-height:44px;padding:0 16px}
+.chips{display:flex;gap:6px;overflow-x:auto;margin-top:12px;scrollbar-width:none}.chips button{flex:none;min-height:44px;padding:0 15px;border:0;border-radius:999px;background:var(--soft)}.chips [aria-pressed=true]{background:var(--teal);color:#fff}
+.dl{flex:1;overflow-y:auto;padding:4px 18px 18px;overscroll-behavior:contain}.dl button{display:flex;align-items:center;gap:13px;width:100%;padding:11px 0;border:0;border-bottom:1px solid var(--line);background:none;text-align:left;line-height:1.3}.dl button:hover{color:var(--main)}.dl small{font-weight:400;color:var(--dim)}
+</style>
+<dialog id="dlg" aria-labelledby="d-t"><div class="dh"><div class="rw"><h3 id="d-t"></h3><button type="button" id="d-x">Tutup</button></div><input id="d-q" type="search" aria-label="Cari" autocomplete="off"><div class="chips" id="d-c"></div></div><div class="dl" id="d-l"></div></dialog>
+
+<script src="data.js"></script>
+<script>
+{
+const $=i=>document.getElementById(i),$$=q=>[...document.querySelectorAll(q)],nf=n=>Math.round(n).toLocaleString('id-ID'),rp=n=>'Rp'+nf(n),fm=x=>String(x).replace('.',','),calm=matchMedia('(prefers-reduced-motion:reduce)');
+const PTN=KAMPUS.split('\n').map(l=>{const [u,n,p,s,k]=l.split('|');return{u,n,p,s:+s,k:+k}}),D=[];
+for(const u in PRODI)PRODI[u].split('\n').forEach(l=>{const [n,s,a]=l.split('|');D.push({id:u+': '+n,u,n,s:+s,a:+a})});
+const by=Object.fromEntries(D.map(d=>[d.id,d])),pt=Object.fromEntries(PTN.map(p=>[p.n,p]));
+const HUE=['#0b5fa3','#2a6f97','#6b2f7a','#a3203c','#1a6666','#4a3f9a'],hue=u=>HUE[[...u].reduce((a,c)=>(a*31+c.charCodeAt(0))%9973,7)%6];
+const bdg=u=>`<span class="bdg${u.length>4?' l':''}" style="background:${LOGO[u]?'#fff':hue(u)}" aria-hidden="true">${LOGO[u]?`<img src="${LOGO[u]}" alt="" loading="lazy" decoding="async">`:u}</span>`;
+const odds=p=>p.k>=100?'Kursi melebihi peminat':'1 dari '+nf(100/p.k);
+
+/* isi pilihan */
+const provs=[...new Set(PTN.map(p=>p.p))].sort();
+$('p-prov').innerHTML=provs.map(p=>`<option>${p}</option>`).join('');$('p-prov').value='Jawa Timur';$('k-prov').innerHTML+=$('p-prov').innerHTML;
+$('c-ptn').innerHTML+=Object.keys(PRODI).map(u=>`<option>${u}</option>`).join('');
+const SUB=[['Penalaran umum',610],['Pengetahuan & pemahaman umum',600],['Bacaan & menulis',615],['Pengetahuan kuantitatif',640],['Literasi ilmu pengetahuan',605],['Literasi Bahasa Inggris',620],['Penalaran matematika',650]];
+$('t-sub').innerHTML=SUB.map(([n,v],i)=>`<label for="s-${i}">${n}<input id="s-${i}" type="number" min="0" max="1200" value="${v}" inputmode="numeric"></label>`).join('');
+
+/* keadaan: isian + pilihan, disimpan di browser */
+const KEY='petakursi-v1',els=$$('main input,main select'),P={'hero-prodi':'ITS: Teknik Informatika','t-1':'UGM: Teknik Industri','t-2':'ITS: Teknik Material','t-3':'ITS: Teknik Fisika','t-4':'','g-prodi':'ITS: Teknik Material','p-a':'Universitas Gadjah Mada','p-b':'Universitas Negeri Surabaya'},OPT=['t-2','t-3','t-4','p-b'];
+let mode='all';
+const state=()=>({...Object.fromEntries(els.map(e=>[e.id,e.value])),...P,mode});
+function restore(o){for(const e of els)if(typeof o[e.id]==='string'){const c=e.value;e.value=o[e.id];if(e.tagName==='SELECT'&&e.selectedIndex<0)e.value=c}
+for(const k in P)if(k in o&&((k[0]==='p'?pt:by)[o[k]]||(o[k]===''&&OPT.includes(k))))P[k]=o[k];if(o.mode==='one'||o.mode==='all')mode=o.mode}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(state()))}catch{}};
+
+/* gerak halus: mulai dari posisi terakhir */
+const last={};
+function anim(root){const L=[...root.querySelectorAll('[data-a]')];L.forEach(e=>e.style.cssText=last[e.dataset.k]||e.dataset.z);root.offsetWidth;L.forEach(e=>{e.style.cssText=e.dataset.a;last[e.dataset.k]=e.dataset.a})}
+const mv=(k,a,z)=>`data-k="${k}" data-a="${a}" data-z="${z}"`;
+function count(el,to,f=nf){cancelAnimationFrame(el._r);const a=el._v??to*.6,t0=performance.now();if(calm.matches||a===to){el._v=to;el.textContent=f(to);return}const step=t=>{const q=Math.min(1,Math.max(0,(t-t0)/500)),v=a+(to-a)*(1-(1-q)**3);el._v=v;el.textContent=f(v);if(q<1)el._r=requestAnimationFrame(step)};el.textContent=f(a);el._r=requestAnimationFrame(step)}
+
+/* model */
+function inv(p){const a=[-39.69683028665376,220.9460984245205,-275.9285104469687,138.357751867269,-30.66479806614716,2.506628277459239],b=[-54.47609879822406,161.5858368580409,-155.6989798598866,66.80131188771972,-13.28068155288572],c=[-.007784894002430293,-.3223964580411365,-2.400758277161838,-2.549732539343734,4.374664141464968,2.938163982698783],d=[.007784695709041462,.3224671290700398,2.445134137142996,3.754408661907416];
+if(p>.97575)return -inv(1-p);if(p<.02425){const q=Math.sqrt(-2*Math.log(p));return(((((c[0]*q+c[1])*q+c[2])*q+c[3])*q+c[4])*q+c[5])/((((d[0]*q+d[1])*q+d[2])*q+d[3])*q+1)}
+const q=p-.5,r=q*q;return(((((a[0]*r+a[1])*r+a[2])*r+a[3])*r+a[4])*r+a[5])*q/(((((b[0]*r+b[1])*r+b[2])*r+b[3])*r+b[4])*r+1)}
+const cut=(s,a)=>+$('t-pool').value+75*inv(1-Math.min(.995,Math.max(.002,s/a)));
+const stat=(x,c)=>x>=c+25?['Peluang baik','good']:x>=c-25?['Bersaing','mid']:['Berat','hard'];
+const num=(id,lo,hi)=>{const v=parseFloat($(id).value);return Number.isFinite(v)?Math.min(hi,Math.max(lo,v)):null};
+const avg=()=>{if(mode==='one')return num('s-one',0,1200);const v=SUB.map((_,i)=>num('s-'+i,0,1200)).filter(x=>x!==null);return v.length===7?v.reduce((a,b)=>a+b)/7:null};
+const now=new Date(),today=new Date(now.getFullYear(),now.getMonth(),now.getDate()),day=(y,m,d)=>Math.round((new Date(y,m-1,d)-today)/864e5);
+
+/* target nilai */
+const ASLI={'ITB: Teknik Pertambangan dan Perminyakan, FTTM':4.7,'UI: Pendidikan Dokter':3.09,'UGM: Kedokteran':2.79,'ITB: STEI Komputasi':2.82,'ITB: Teknik Mesin dan Dirgantara, FTMD':4.69,'Unpad: Farmasi':3.08,'Unpad: Ilmu Keperawatan':3.62,'Unair: Kedokteran':4.08,'Undip: Hukum':12.03,'UI: Ilmu Hukum':8.03};
+const AVG={};for(const u in PRODI){const L=D.filter(d=>d.u===u);AVG[u]=L.reduce((a,d)=>a+d.s,0)/L.reduce((a,d)=>a+d.a,0)}
+const kSnbp=d=>ASLI[d.id]??PTN.find(p=>p.u===d.u).k*(d.s/d.a)/AVG[d.u];
+const zk=k=>inv(1-Math.min(.9,Math.max(.005,k/100))),tR=k=>Math.min(99,89+2.6*zk(k)),tT=k=>Math.min(800,540+75*zk(k));
+const f1=v=>v.toFixed(1).replace('.',','),SD=[71.52,100,100,100,100,100,100],SDm=SD.reduce((a,b)=>a+b)/7,katT=t=>t>=725?'Istimewa':t>600?'Baik':t>400?'Memadai':'Kurang';
+const KW=/^(ilmu|teknik|sastra|bahasa|pendidikan|dan|teknologi|sekolah|manajemen|sains|kebudayaan|rekayasa|studi)$/;
+function target(){const d=by[P['hero-prodi']],k=kSnbp(d),r=tR(k),t=tT(k),u=cut(d.s,d.a)+25,x=avg(),m=num('p-tka',200,800);
+count($('tg-r'),r,f1);count($('tg-t'),t);count($('tg-u'),u);
+const beda=(v,g)=>v===null?'Isi skormu di bawah':Math.round(v)>=Math.round(g)?'Isianmu sudah mencapai':`Isianmu ${nf(v)}, kurang ${nf(Math.round(g)-Math.round(v))}`;
+$('tg-tk').textContent=`Kategori ${katT(t)}`;$('tg-uk').textContent=beda(x,u);
+const q=(u-500)/SDm;$('tg-s').innerHTML=SUB.map(([n],i)=>{const v=500+q*SD[i];return`<div><span>${n}</span><b>${nf(v)}</b><i><u ${mv('s'+i,`width:${Math.min(100,Math.max(4,(v-300)/5))}%`,'width:0')}></u></i></div>`}).join('');anim($('tg-s'));
+const w=d.n.toLowerCase().replace(/[(),]/g,'').split(' ').filter(z=>z.length>3&&!KW.test(z)),c0=cut(d.s,d.a),A=D.filter(o=>o!==d&&w.some(z=>o.n.toLowerCase().split(/[ ,()]+/).includes(z))).map(o=>({o,c:cut(o.s,o.a)})).filter(z=>z.c<c0-4).sort((a,b)=>b.c-a.c).slice(0,3);
+$('alt-w').hidden=!A.length;$('alt').innerHTML=A.map(({o,c})=>`<button type="button" data-go="${o.id}">${bdg(o.u)}<span>${o.n}<small>${o.u}, target UTBK ${nf(c+25)}</small></span></button>`).join('');
+$('tg-src').textContent=ASLI[d.id]?`Target SNBP prodi ini memakai keketatan SNBP 2026 yang dipublikasikan (${fm(ASLI[d.id])}%).`:'Target SNBP memakai taksiran keketatan prodi dari data kampusnya.'}
+function buka(id){P['hero-prodi']=id;paint();hall();target();save();$('target').scrollIntoView()}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-go]');if(b)buka(b.dataset.go)});
+
+/* titik persaingan */
+let hallR=0,hallK='';
+function hall(){const d=by[P['hero-prodi']],c=$('hall'),w=c.clientWidth,h=c.clientHeight,dp=Math.min(devicePixelRatio||1,2);if(!w)return;const fresh=hallK!==d.id;hallK=d.id;cancelAnimationFrame(hallR);c.width=w*dp;c.height=h*dp;const g=c.getContext('2d');g.scale(dp,dp);
+const R=Math.min(w/2,h)-6,r0=R*.32;let s=Math.sqrt(Math.PI*(R*R-r0*r0)/2/d.a),rows;
+for(;;s*=.985){rows=[];let t=0;for(let r=r0;r<=R;r+=s){const n=Math.floor(Math.PI*r/s);rows.push([r,n]);t+=n}if(t>=d.a)break}
+const z=s*.74,Q=[];for(const [r,n] of rows)for(let i=0;i<n&&Q.length<d.a;i++)Q.push([r,Math.PI*(1-(i+.5)/n)]);
+const dot=(i,f)=>{const [r,t]=Q[i];g.fillStyle=f;g.save();g.translate(w/2+r*Math.cos(t),h-3-r*Math.sin(t));g.rotate(Math.PI/2-t);g.beginPath();g.roundRect?g.roundRect(-z/2,-z/2,z,z,z*.35):g.rect(-z/2,-z/2,z,z);g.fill();g.restore()};
+Q.forEach((_,i)=>dot(i,'#6596c6'));let k=0;const t0=performance.now(),fill=t=>{const to=calm.matches||!fresh?d.s:Math.min(d.s,Math.ceil(d.s*Math.max(0,t-t0)/700));for(;k<to;k++)dot(k,'#ffd25e');if(k<d.s)hallR=requestAnimationFrame(fill)};fill(t0);
+count($('pod-n'),d.s);$('hall-cap').textContent=`${nf(d.a)} peminat, jadi sekitar 1 kursi untuk ${nf(d.a/d.s)} orang`}
+
+function jalur(){const y=+$('j-tahun').value,c=$('j-ijazah').value==='c',l=$('j-lolos').value==='1',tka=$('j-tka').value==='1',e=$('j-elig').value,old=$('j-umur').value==='1',O=['Terbuka','good'],T=['Tertutup','hard'],S=['Tergantung','mid'];let a,b;
+if(y!==2027)a=[T,'SNBP hanya untuk siswa kelas terakhir tahun 2027.'];else if(c)a=[T,'SNBP diperuntukkan bagi siswa SMA, SMK, dan MA.'];else if(!tka)a=[T,'Nilai TKA lengkap adalah syarat wajib SNBP 2027.'];else if(e==='0')a=[T,'Hanya siswa eligible yang bisa mendaftar. Kalau kuotanya keliru, sekolah bisa menyanggah sampai 15 Januari 2027.'];else if(e==='?')a=[S,'Kamu harus masuk kuota eligible sekolah. Kuota diumumkan 29 Desember 2026.'];else a=[O,'Buat akun SNPMB mulai 13 Januari, lalu daftar 2–16 Februari 2027. Kalau lolos SNBP, kamu tidak bisa ikut SNBT dan mandiri PTN.'];
+if(l)b=[T,'Yang pernah lolos SNBP 2025, 2026, atau 2027 tidak boleh mendaftar UTBK-SNBT 2027.'];else if(y<2025)b=[T,'Peserta 2027 dibatasi untuk lulusan 2025, 2026, dan 2027.'];else if(c&&old)b=[T,'Peserta Paket C maksimal berusia 25 tahun per 1 Juli 2027.'];else b=[O,(y<2027?'Lulusan gap year wajib membuat akun SNPMB baru, 13 Januari–5 April. ':'')+'Daftar 29 Maret–5 April 2027, ujian 20–29 April 2027.'+(y===2025?' Ini kesempatan terakhirmu di SNBT.':'')];
+const m=[S,'Tiap PTN menentukan sendiri batas tahun lulus, biaya, dan dasar seleksinya. Cek laman kampus tujuanmu.'];
+const nx=a[0]!==T?['#snbp','Hitung peluang SNBP']:b[0]!==T?(y<2027?['#gap-year','Lanjut ke simulasi gap year']:['#snbt','Hitung peluang SNBT']):['#gap-year','Lihat pilihan yang tersisa'];
+$('j-out').innerHTML=[['SNBP',a],['SNBT',b],['Mandiri',m]].map(([n,[s,t]])=>`<div><div class="rw"><h3>${n}</h3><span class="st ${s[1]}">${s[0]}</span></div><p>${t}</p></div>`).join('')+`<div><a class="btn" href="${nx[0]}">${nx[1]}</a></div>`}
+
+function snbp(){const n=num('p-n',1,2000),r=num('p-rank',1,2000),mp=num('p-map',0,100),tk=num('p-tka',200,800),O=$('p-out');if([n,r,mp,tk].includes(null)){O.innerHTML='<div>Lengkapi semua angka untuk melihat hasil.</div>';return}
+const pc=+$('p-akr').value+ +$('p-er').value,q=Math.floor(n*pc/100);let h=`<div><div class="big">${nf(q)} siswa</div><p>perkiraan kuota eligible sekolahmu, yaitu ${pc}% dari ${nf(n)} siswa.</p></div>`;
+if(r>n){O.innerHTML=h+'<div>Peringkat tidak bisa lebih besar dari jumlah siswa. Periksa lagi isianmu.</div>';return}
+if(r>q){O.innerHTML=h+`<div><h3 class="hard">Di luar perkiraan kuota</h3><p>Peringkat ${nf(r)} terpaut ${nf(r-q)} dari batas. Kamu bisa naik bila siswa di atasmu mengundurkan diri atau TKA-nya tidak lengkap.</p></div><div><a class="btn" href="#snbt">Siapkan SNBT</a></div>`;return}
+const f=r/q,L=[[`Peringkat ${nf(r)} dari ${nf(q)} siswa eligible`,f<=.1?3:f<=.33?2:f<=.66?1:0,3],['Mapel pendukung',mp>=93?1:mp>=88?.5:0,1],['TKA',tk>=600?1:tk>=520?.5:0,1],['Prestasi',+$('p-pres').value,1]],t=L.reduce((a,b)=>a+b[1],0);
+h+=`<div><h3>Kekuatan profil: ${fm(t)} dari 6 poin</h3><div class="meter" aria-hidden="true"><i ${mv('prof',`left:0;width:${t/6*100}%`,'left:0;width:0')}></i></div><ul class="pts">${L.map(p=>`<li><span>${p[0]}</span><b>${fm(p[1])} dari ${p[2]}</b></li>`).join('')}</ul></div>`;
+const A=pt[P['p-a']],B=pt[P['p-b']],pv=$('p-prov').value;
+[A,B].filter(Boolean).forEach(p=>{const need=p.k<10?5:p.k<20?3.5:1.5,s=t>=need?['Peluang baik','good']:t>=need-2?['Bersaing','mid']:['Berat','hard'];h+=`<div><div class="rw">${bdg(p.u)}<h3>${p.n}</h3><span class="st ${s[1]}">${s[0]}</span></div><p>${p.k>=100?'Kursi 2025 lebih banyak daripada peminatnya':`Pada 2025, sekitar ${odds(p)} peminat mendapat kursi (${fm(p.k)}%)`}. Kursi SNBP 2026: ${nf(p.s)}.</p>${p.k<100?`<p style="margin-top:8px"><b>Target rata-rata kampus: rapor ${f1(tR(p.k))}, TKA ${nf(tT(p.k))}</b></p>`:''}</div>`});
+if(B&&A.p!==pv&&B.p!==pv)h+=`<div><h3 class="hard">Kombinasi pilihan belum sah</h3><p>Kalau memilih dua prodi, salah satunya harus di PTN yang satu provinsi dengan sekolahmu (${pv}).</p></div>`;
+O.innerHTML=h+'<div><small>Persaingan tiap prodi bisa jauh berbeda dari angka PTN. Cek juga jumlah alumni sekolahmu di prodi itu.</small></div>';anim(O)}
+
+let ring='';
+function snbt(){const x=avg();$('mode-all').setAttribute('aria-pressed',mode==='all');$('mode-one').setAttribute('aria-pressed',mode==='one');$('t-sub').hidden=mode!=='all';$('t-one').hidden=mode!=='one';
+if(x===null){cancelAnimationFrame($('t-avg')._r);$('t-avg').textContent='–';ring='';$('t-out').innerHTML='Lengkapi skor untuk melihat hasil.';return}count($('t-avg'),x);
+const L=[1,2,3,4].map(i=>by[P['t-'+i]]).filter(Boolean),s=num('t-ms',1,1e5),a=num('t-mp',1,1e6);if(s&&a)L.push({n:'Prodi isian sendiri',u:'',s,a});
+const pos=v=>Math.min(100,Math.max(0,(v-400)/4)),R=L.map(d=>{const c=cut(d.s,d.a);return{d,c,st:stat(x,c)}});
+ring=`Hasil PTN Satset, rata-rata skor ${nf(x)}\n`+R.map(({d,c,st})=>`- ${d.n} ${d.u}: ${st[0]} (perkiraan batas ${nf(c-25)}–${nf(c+25)})`).join('\n')+'\nPerkiraan, bukan jaminan kelulusan.';
+$('t-out').innerHTML=R.map(({d,c,st},i)=>`<div style="padding-top:18px"><div class="rw">${d.u?bdg(d.u):''}<h3>${d.n} ${d.u}</h3><span class="st ${st[1]}">${st[0]}</span></div><div class="meter" aria-hidden="true"><i ${mv('b'+i,`left:${pos(c-25)}%;width:${pos(c+25)-pos(c-25)}%`,'left:0;width:0')}></i><u ${mv('u'+i,`left:${pos(x)}%`,'left:0')}></u></div><p>Perkiraan batas ${nf(c-25)}–${nf(c+25)}. ${nf(d.s)} kursi untuk ${nf(d.a)} peminat.</p></div>`).join('');anim($('t-out'))}
+
+let lim=12,klim=12;
+function cari(from=0){const x=avg(),q=$('c-q').value.trim().toLowerCase(),u=$('c-ptn').value,s=$('c-st').value;$('c-skor').textContent=x===null?'belum lengkap':nf(x);if(x===null){$('c-out').innerHTML='';$('c-info').textContent='Lengkapi dulu skormu di tab SNBT.';$('c-more').hidden=true;return}
+const L=D.filter(d=>(!u||d.u===u)&&d.n.toLowerCase().includes(q)).map(d=>({...d,c:cut(d.s,d.a)})).filter(d=>!s||stat(x,d.c)[0]===s).sort((a,b)=>Math.abs(a.c-x)-Math.abs(b.c-x));
+const H=L.slice(from,lim).map((d,i)=>{const [t,k]=stat(x,d.c);return`<button type="button" class="it" data-go="${d.id}" style="animation-delay:${i*20}ms">${bdg(d.u)}<div><b>${d.n}</b><small>${d.u}, target UTBK ${nf(d.c+25)}, rapor ${f1(tR(kSnbp(d)))}</small></div><span class="st ${k}">${t}</span></button>`}).join('');
+from?$('c-out').insertAdjacentHTML('beforeend',H):$('c-out').innerHTML=H;
+$('c-info').textContent=L.length?`${Math.min(lim,L.length)} dari ${L.length} prodi`:'Tidak ada yang cocok. Coba kata kunci atau status lain.';$('c-more').hidden=L.length<=lim}
+function kampus(from=0){const q=$('k-q').value.trim().toLowerCase(),v=$('k-prov').value,o=$('k-sort').value,L=PTN.filter(p=>(!v||p.p===v)&&(p.n+' '+p.u).toLowerCase().includes(q)).sort((a,b)=>o==='k'?a.k-b.k:o==='l'?b.k-a.k:b.s-a.s);
+const H=L.slice(from,klim).map((p,i)=>`<button type="button" class="it" data-n="${p.n}" style="animation-delay:${i*20}ms">${bdg(p.u)}<div><b>${p.n}</b><small>${p.p}, ${nf(p.s)} kursi SNBP</small></div><div class="odd"><b>${p.k>=100?'Longgar':odds(p)}</b><small>${p.k>=100?'kursi > peminat':'peminat diterima'}</small></div></button>`).join('');
+from?$('k-out').insertAdjacentHTML('beforeend',H):$('k-out').innerHTML=H;$('k-info').textContent=L.length?`${Math.min(klim,L.length)} dari ${L.length} kampus`:'Kampus itu belum ada di daftar kami.';$('k-more').hidden=L.length<=klim}
+
+function gap(){const y=+$('g-th').value,l=$('g-lolos').value==='1',d=by[P['g-prodi']],sk=num('g-skor',200,1200),jam=num('g-jam',0,100)??0,[H,B,U,K]=['g-hidup','g-bimbel','g-ukt','g-kos'].map(i=>num(i,0,1e9)??0);
+const T=l?[]:[2027,2028,2029].filter(t=>t<=y+2);let h=`<div><h3>${l?'SNBT 2027 tertutup':T.length?`Sisa ${T.length} kesempatan SNBT`:'Kesempatan SNBT sudah habis'}</h3>${T.length?`<div class="try">${T.map((t,i)=>`<span class="${i?'':'on'}">UTBK ${t}</span>`).join('')}</div>`:''}<p>${l?'Karena pernah lolos SNBP, jalur yang tersisa adalah mandiri di PTN yang mengizinkan atau PTS.':T.length?(T.length>1?'Tahun setelah 2027 memakai anggapan aturan tiga angkatan tetap berlaku.':'Setelah 2027, angkatanmu tidak bisa ikut lagi bila aturannya tetap. Siapkan jalur mandiri atau PTS sebagai cadangan.'):'Peserta dibatasi tiga angkatan terakhir. Pertimbangkan mandiri di PTN yang mengizinkan atau PTS.'}</p></div>`;
+if(T.length&&sk!==null){const c=cut(d.s,d.a),g=c-sk,w=Math.max(0,Math.floor(day(2027,4,20)/7));h+=`<div><div class="big">${g>0?'+'+nf(g)+' poin':'Tercapai'}</div><p>${g>0?`rata-rata lagi menuju perkiraan batas ${d.n} ${d.u} (${nf(c)}).`:`Skormu sudah melewati perkiraan batas ${d.n} ${d.u} (${nf(c)}).`} ${w?`Tersisa ${w} minggu sebelum UTBK 2027, sekitar ${nf(w*jam)} jam belajar.`:''}</p>${g>80?'<p style="margin-top:8px">Jaraknya jauh. Siapkan juga prodi yang batasnya lebih rendah.</p>':''}</div>`}
+const f=[['Gap year penuh',12*(H+B)+2e5,'Waktu belajar paling leluasa, tetapi mulai kuliah mundur setahun.'],['Kuliah sambil coba lagi',2*U+12*(K+B)+2e5,'Ada cadangan, tetapi waktu terbagi. Cek aturan kampus soal mengundurkan diri.'],['Kuliah tahun ini, tanpa ulang',2*U+12*K,'Tidak kehilangan waktu. Cocok bila prodinya sudah sesuai minat.']],mx=Math.max(...f.map(z=>z[1]),1);
+h+='<div><h3>Biaya selama 12 bulan</h3></div>'+f.map((z,i)=>T.length||i===2?`<div><div class="rw"><b style="flex:1">${z[0]}</b><b>${rp(z[1])}</b></div><div class="bar" ${mv('g'+i,`width:${z[1]/mx*100}%`,'width:0')}></div><p>${z[2]}</p></div>`:'').join('');
+$('g-out').innerHTML=h+(T.length?'<div><small>Dua pilihan pertama sudah termasuk biaya UTBK Rp200.000. Uang pangkal tidak dihitung.</small></div>':'<div><small>Uang pangkal tidak dihitung.</small></div>');anim($('g-out'))}
+
+/* jadwal */
+const J=[['Pengumuman kuota sekolah','29 Desember 2026',[2026,12,29],[2026,12,29]],['Masa sanggah kuota','29 Desember – 15 Januari',[2026,12,29],[2027,1,15]],['Registrasi akun sekolah','4–22 Januari 2027',[2027,1,4],[2027,1,22]],['Pengisian PDSS oleh sekolah','4 Januari – 1 Februari',[2027,1,4],[2027,2,1]],['Registrasi akun siswa untuk SNBP','13 Januari – 16 Februari',[2027,1,13],[2027,2,16]],['Registrasi akun siswa untuk SNBT','13 Januari – 5 April',[2027,1,13],[2027,4,5]],['Pendaftaran SNBP','2–16 Februari 2027',[2027,2,2],[2027,2,16]],['Pendaftaran UTBK-SNBT','29 Maret – 5 April',[2027,3,29],[2027,4,5]],['Pembayaran UTBK','29 Maret – 6 April',[2027,3,29],[2027,4,6]],['Pengumuman SNBP','30 Maret 2027',[2027,3,30],[2027,3,30]],['Unduh kartu peserta UTBK','11–14 April 2027',[2027,4,11],[2027,4,14]],['Pelaksanaan UTBK','20–29 April 2027',[2027,4,20],[2027,4,29]],['Pengumuman SNBT','1 Juni 2027',[2027,6,1],[2027,6,1]],['Unduh sertifikat UTBK','1 Juni – 23 Juli',[2027,6,1],[2027,7,23]]].map(([n,t,a,b])=>({n,t,s:day(...a),e:day(...b)}));
+$('tl').innerHTML=J.map(j=>`<li class="${j.e<0?'past':''}"><b>${j.n}</b><span>${j.t}</span><em>${j.e<0?'Selesai':j.s<=0?'Berlangsung':j.s+' hari lagi'}</em></li>`).join('');
+const nx=J.find(j=>j.s>=0);$('next-n').textContent=nx?(nx.s?`${nx.s} hari lagi: ${nx.n}`:`Hari ini: ${nx.n}`):'Rangkaian SNPMB 2027 sudah selesai';$('next-t').textContent=nx?nx.t:'';
+
+/* pemilih kampus dan prodi */
+const dlg=$('dlg');let dk='',dc='';
+const isPtn=()=>dk[0]==='p';
+function paint(){$$('.pick').forEach(b=>{const k=b.dataset.k,v=P[k],o=k[0]==='p'?pt[v]:by[v];b.classList.toggle('no',!o);b.innerHTML=o?bdg(o.u)+`<span>${o.n}<small>${k[0]==='p'?o.p:`${o.u}, ${nf(o.s)} kursi`}</small></span>`:'<span></span><span class="dim">Belum dipilih</span>'})}
+function dlist(){const q=$('d-q').value.trim().toLowerCase(),L=(isPtn()?PTN:D).filter(o=>(!dc||o.u===dc)&&(o.n+' '+o.u+' '+(o.p||'')).toLowerCase().includes(q)).sort((a,b)=>a.n.localeCompare(b.n));
+$('d-c').hidden=isPtn();$('d-c').innerHTML=['',...Object.keys(PRODI)].map(u=>`<button type="button" data-u="${u}" aria-pressed="${dc===u}">${u||'Semua'}</button>`).join('');
+$('d-l').innerHTML=(OPT.includes(dk)&&P[dk]?'<button type="button" data-id="">Kosongkan pilihan ini</button>':'')+L.slice(0,80).map(o=>`<button type="button" data-id="${isPtn()?o.n:o.id}">${bdg(o.u)}<span>${o.n}<small>${isPtn()?o.p:`${o.u}, ${nf(o.s)} kursi, ${nf(o.a)} peminat`}</small></span></button>`).join('')+(L.length>80?`<p class="dim" style="padding-top:14px">${L.length-80} lainnya. Ketik nama untuk mempersempit.</p>`:L.length?'':'<p class="dim" style="padding-top:14px">Tidak ditemukan. Coba kata lain.</p>')}
+document.addEventListener('click',e=>{const b=e.target.closest('.pick');if(!b)return;dk=b.dataset.k;dc='';$('d-q').value='';$('d-t').textContent=isPtn()?'Pilih kampus':'Pilih prodi';$('d-q').placeholder=isPtn()?'Nama atau singkatan kampus':'Nama prodi, misalnya material';dlist();dlg.showModal();$('d-l').scrollTop=0});
+$('d-q').addEventListener('input',dlist);$('d-x').addEventListener('click',()=>dlg.close());dlg.addEventListener('click',e=>{if(e.target===dlg)dlg.close()});
+$('d-c').addEventListener('click',e=>{const b=e.target.closest('button');if(b){dc=b.dataset.u;const x=$('d-c').scrollLeft;dlist();$('d-c').scrollLeft=x}});
+$('d-l').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;P[dk]=b.dataset.id;dlg.close();paint();dk==='hero-prodi'?(hall(),target()):all();save()});
+
+/* salju, menu bawah, tombol hasil */
+$('salju').innerHTML=Array.from({length:44},(_,i)=>{const z=3+i*7%6;return`<i style="left:${(i*37.7)%100}%;width:${z}px;height:${z}px;opacity:${.45+i%5*.12};animation-duration:${7+i*13%9}s;animation-delay:-${i*17%16}s"></i>`}).join('');
+const heroIO=new IntersectionObserver(e=>$('beranda').classList.toggle('diam',!e[0].isIntersecting));heroIO.observe($('beranda'));
+const navIO=new IntersectionObserver(L=>L.forEach(e=>{if(e.isIntersecting)$$('.bawah a').forEach(a=>a.setAttribute('aria-current',a.hash==='#'+e.target.id&&!(e.target.id==='alat')||e.target.id==='alat'&&(a.hash==='#prodi')===!$$('[data-p=prodi]')[0].hidden&&['#alat','#prodi'].includes(a.hash)))}),{rootMargin:'-45% 0px -50% 0px'});['target','alat','kampus','jadwal'].forEach(i=>navIO.observe($(i)));
+const cekHasil=()=>{const a=$('alat').getBoundingClientRect(),o=$$('.panel:not([hidden]) .out')[0],h=innerHeight;$('lihat').hidden=!o||a.top>h*.45||a.bottom<h*.6||o.getBoundingClientRect().top<h-120};
+let tik=0;addEventListener('scroll',()=>{if(!tik)tik=requestAnimationFrame(()=>{tik=0;cekHasil()})},{passive:true});
+$('lihat').addEventListener('click',()=>{const o=$$('.panel:not([hidden]) .out')[0];if(o)scrollTo({top:scrollY+o.getBoundingClientRect().top-80,behavior:calm.matches?'auto':'smooth'})});
+
+/* tab */
+const TAB=['jalur','snbp','snbt','gap-year','prodi'];
+function show(t){$$('.panel').forEach(p=>p.hidden=p.dataset.p!==t);$$('#tabs a').forEach(a=>{const on=a.hash==='#'+t;a.setAttribute('aria-current',on);if(on)$('tabs').scrollLeft=a.offsetLeft-60});$$('.bawah a').forEach(a=>{if(['#alat','#prodi'].includes(a.hash))a.setAttribute('aria-current',$('alat').getBoundingClientRect().top<innerHeight/2&&$('alat').getBoundingClientRect().bottom>0&&(a.hash==='#prodi')===(t==='prodi'))})}
+function route(){const t=location.hash.slice(1);if(TAB.includes(t)){show(t);$('alat').scrollIntoView()}}
+document.addEventListener('click',e=>{const a=e.target.closest('a[href^="#"]');if(!a)return;const t=a.dataset.t||a.hash.slice(1);if(a.id==='go-12'){$('j-tahun').value='2027';jalur();save()}if(TAB.includes(t)){e.preventDefault();show(t);try{history.replaceState(null,'','#'+t)}catch{}$(a.closest('#tabs')?'tabs':'alat').scrollIntoView({block:a.closest('#tabs')?'nearest':'start'})}});
+addEventListener('hashchange',route);
+
+const all=()=>{target();jalur();snbp();snbt();lim=12;cari();gap()};
+document.querySelector('main').addEventListener('input',e=>{const i=e.target.id;if(i.startsWith('c-')){lim=12;cari()}else if(i.startsWith('k-')){klim=12;kampus()}else if(i[0]==='j')jalur();else if(i.startsWith('p-'))snbp();else if(i.startsWith('g-'))gap();else{target();snbt();lim=12;cari();gap()}save()});
+$('c-more').addEventListener('click',()=>{lim+=12;cari(lim-12)});$('k-more').addEventListener('click',()=>{klim+=12;kampus(klim-12)});
+$('k-out').addEventListener('click',e=>{const b=e.target.closest('[data-n]');if(!b)return;P['p-a']=b.dataset.n;if(P['p-b']===P['p-a'])P['p-b']='';paint();snbp();save();show('snbp');$('alat').scrollIntoView()});
+[['mode-all','all'],['mode-one','one']].forEach(([i,m])=>$(i).addEventListener('click',()=>{mode=m;all();save()}));
+$('salin').addEventListener('click',async()=>{const b=$('salin');try{if(!ring)throw 0;await navigator.clipboard.writeText(ring);b.textContent='Tersalin'}catch{b.textContent=ring?'Gagal menyalin':'Skor belum lengkap'}setTimeout(()=>b.textContent='Salin hasil',1800)});
+const draw=()=>{paint();all();kampus();hall()};
+try{restore(JSON.parse(localStorage.getItem(KEY)||'{}'))}catch{}
+show('jalur');draw();route();
+const hallRO=new ResizeObserver(hall);hallRO.observe($('hall'));
+const hot=window.claude?.hot;hot?.snapshot?.(()=>({f:state()}));hot?.ready?.(d=>{if(d?.f){restore(d.f);draw()}});
+}
+</script>
+</body></html>
