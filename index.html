@@ -148,7 +148,7 @@ nav{display:flex;overflow-x:auto;margin-left:auto;scrollbar-width:none}nav a{fle
 <div class="panel" data-p="gap-year" hidden><h3>Gap year, layak dicoba atau tidak?</h3><div class="two"><div class="form">
 <label for="g-th">Tahun lulus<select id="g-th"><option value="2027">2027</option><option value="2026" selected>2026</option><option value="2025">2025</option><option value="2024">2024 / sebelumnya</option></select></label>
 <label for="g-lolos">Pernah lolos SNBP?<select id="g-lolos"><option value="0">Belum</option><option value="1">Pernah (2025–2027)</option></select></label>
-<label for="g-skor">Skor UTBK terakhir<input id="g-skor" type="number" min="200" max="1200" value="560" inputmode="numeric"></label>
+<label for="g-skor">Skor UTBK terakhir<input id="g-skor" type="number" min="200" max="1200" value="620" inputmode="numeric"></label>
 <label for="g-jam">Belajar per minggu (jam)<input id="g-jam" type="number" min="0" max="100" value="20" inputmode="numeric"></label>
 <div class="full"><span class="lb">Prodi tujuan</span><button type="button" class="pick" data-k="g-prodi"></button></div>
 <label for="g-hidup">Biaya hidup per bulan saat gap year<input id="g-hidup" type="number" min="0" step="50000" value="800000" inputmode="numeric"></label>
@@ -232,7 +232,7 @@ const SUB=[['Penalaran umum',610],['Pengetahuan & pemahaman umum',600],['Bacaan 
 $('t-sub').innerHTML=SUB.map(([n,v],i)=>`<label for="s-${i}">${n}<input id="s-${i}" type="number" min="0" max="1200" value="${v}" inputmode="numeric"></label>`).join('');
 
 /* keadaan: isian + pilihan, disimpan di browser */
-const KEY='petakursi-v1',els=$$('main input,main select'),P={'hero-prodi':'ITS: Teknik Informatika','t-1':'UGM: Teknik Industri','t-2':'ITS: Teknik Material','t-3':'ITS: Teknik Fisika','t-4':'','g-prodi':'ITS: Teknik Material','p-a':'Universitas Gadjah Mada','p-b':'Universitas Negeri Surabaya'},OPT=['t-2','t-3','t-4','p-b'];
+const KEY='petakursi-v1',els=$$('main input,main select'),P={'hero-prodi':'ITS: Teknik Informatika','t-1':'UGM: Teknik Industri','t-2':'ITB: Teknik Pertambangan dan Perminyakan, FTTM','t-3':'ITS: Teknik Fisika','t-4':'','g-prodi':'ITB: Teknik Pertambangan dan Perminyakan, FTTM','p-a':'Universitas Gadjah Mada','p-b':'Universitas Negeri Surabaya'},OPT=['t-2','t-3','t-4','p-b'];
 let mode='all';
 const state=()=>({...Object.fromEntries(els.map(e=>[e.id,e.value])),...P,mode});
 function restore(o){for(const e of els)if(typeof o[e.id]==='string'){const c=e.value;e.value=o[e.id];if(e.tagName==='SELECT'&&e.selectedIndex<0)e.value=c}
@@ -338,7 +338,7 @@ function paint(){$$('.pick').forEach(b=>{const k=b.dataset.k,v=P[k],o=k[0]==='p'
 function dlist(){const q=$('d-q').value.trim().toLowerCase(),L=(isPtn()?PTN:D).filter(o=>(!dc||o.u===dc)&&(o.n+' '+o.u+' '+(o.p||'')).toLowerCase().includes(q)).sort((a,b)=>a.n.localeCompare(b.n));
 $('d-c').hidden=isPtn();$('d-c').innerHTML=['',...Object.keys(PRODI)].map(u=>`<button type="button" data-u="${u}" aria-pressed="${dc===u}">${u||'Semua'}</button>`).join('');
 $('d-l').innerHTML=(OPT.includes(dk)&&P[dk]?'<button type="button" data-id="">Kosongkan pilihan ini</button>':'')+L.slice(0,80).map(o=>`<button type="button" data-id="${isPtn()?o.n:o.id}">${bdg(o.u)}<span>${o.n}<small>${isPtn()?o.p:`${o.u}, ${nf(o.s)} kursi, ${nf(o.a)} peminat`}</small></span></button>`).join('')+(L.length>80?`<p class="dim" style="padding-top:14px">${L.length-80} lainnya. Ketik nama untuk mempersempit.</p>`:L.length?'':'<p class="dim" style="padding-top:14px">Tidak ditemukan. Coba kata lain.</p>')}
-document.addEventListener('click',e=>{const b=e.target.closest('.pick');if(!b)return;dk=b.dataset.k;dc='';$('d-q').value='';$('d-t').textContent=isPtn()?'Pilih kampus':'Pilih prodi';$('d-q').placeholder=isPtn()?'Nama atau singkatan kampus':'Nama prodi, misalnya material';dlist();dlg.showModal();$('d-l').scrollTop=0});
+document.addEventListener('click',e=>{const b=e.target.closest('.pick');if(!b)return;dk=b.dataset.k;dc='';$('d-q').value='';$('d-t').textContent=isPtn()?'Pilih kampus':'Pilih prodi';$('d-q').placeholder=isPtn()?'Nama atau singkatan kampus':'Nama prodi, misalnya pertambangan';dlist();dlg.showModal();$('d-l').scrollTop=0});
 $('d-q').addEventListener('input',dlist);$('d-x').addEventListener('click',()=>dlg.close());dlg.addEventListener('click',e=>{if(e.target===dlg)dlg.close()});
 $('d-c').addEventListener('click',e=>{const b=e.target.closest('button');if(b){dc=b.dataset.u;const x=$('d-c').scrollLeft;dlist();$('d-c').scrollLeft=x}});
 $('d-l').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;P[dk]=b.dataset.id;dlg.close();paint();dk==='hero-prodi'?(hall(),target()):all();save()});
