@@ -451,7 +451,156 @@ Administrasi Publik (Rembang)|45|237
 Perikanan Tangkap|38|179
 Teknologi Hasil Perikanan|44|201
 Fisika|63|272
-Agribisnis (Batang)|30|101`};
+Agribisnis (Batang)|30|101`,
+"Unhas":`Teknik Pertambangan|58|2065
+Teknik Informatika|64|1961
+Pendidikan Dokter|132|3172
+Pendidikan Dokter Gigi|80|1895
+Psikologi|53|1095
+Farmasi|90|1746
+Teknik Industri|60|1043
+Hukum Administrasi Negara|36|613
+Teknik Sipil|76|1137
+Ilmu Komunikasi|71|1062
+Sistem Informasi|58|833
+Teknik Geologi|65|914
+Ilmu Hukum|178|2477
+Ilmu Gizi|75|997
+Fisioterapi|47|606
+Teknik Metalurgi dan Material|40|508
+Administrasi Publik|60|761
+Ilmu Keperawatan|87|1062
+Manajemen|154|1739
+Kesehatan Masyarakat|175|1961
+Akuntansi|130|1326
+Teknik Lingkungan|65|621
+Ilmu Hubungan Internasional|70|667
+Teknik Mesin|65|585
+Ekonomi dan Bisnis Islam|38|340
+Kedokteran Hewan|65|550
+Teknik Arsitektur|60|497
+Teknik Elektro|95|746
+Perencanaan Wilayah dan Kota|50|388
+Statistika|44|312
+Ilmu Pemerintahan|65|437
+Pariwisata|54|360
+Ilmu Politik|46|306
+Teknik Perkapalan|55|334
+Agribisnis|95|576
+Ilmu dan Teknologi Pangan|70|408
+Sastra Inggris|99|517
+Ilmu Aktuaria|53|247
+Teknik Pertanian|67|311
+Bahasa Mandarin dan Kebudayaan Tiongkok|68|313
+Agroteknologi|110|470
+Kehutanan|162|677
+Ekonomi Pembangunan|135|553
+Sastra Arab|45|183
+Kimia|55|214
+Teknologi Industri Pertanian|45|159
+Geofisika|55|189
+Teknik Geodesi|36|121
+Biologi|66|216
+Sastra Jepang|84|267
+Teknik Sistem Perkapalan|62|196
+Sosiologi|71|219
+Sastra Indonesia|75|218
+Ilmu Sejarah|46|131
+Matematika|44|124
+Antropologi|62|161
+Teknik Kelautan|77|191
+Arkeologi|60|144
+Sastra Perancis|17|39
+Rekayasa Kehutanan|54|113
+Ilmu Tanah|85|170
+Agrobisnis Perikanan|76|143
+Ilmu Kelautan|122|224
+Konservasi Hutan|43|78
+Manajemen Sumberdaya Perairan|64|116
+Fisika|44|79
+Peternakan|225|387
+Proteksi Tanaman|82|133
+Sastra Daerah|17|26
+Pemanfaatan Sumberdaya Perikanan|47|68
+Budidaya Perairan|60|86
+Teknologi Hasil Perikanan|47|62`,
+"Unsri":`Teknik Pertambangan|70|2533
+Pendidikan Dokter Gigi|32|1084
+Psikologi|32|930
+Farmasi|50|1403
+Pendidikan Guru Sekolah Dasar|52|1405
+Gizi|41|1105
+Pendidikan Dokter|100|2107
+Teknik Geologi|44|920
+Ilmu Keperawatan|48|959
+Manajemen|85|1520
+Teknik Sipil|70|1118
+Akuntansi|85|1329
+Teknik Informatika|80|1226
+Teknik Mesin|70|1067
+Ilmu Kesehatan Masyarakat|100|1510
+Kesehatan Lingkungan|41|596
+Teknik Elektro|70|1015
+Ilmu Komunikasi|89|1266
+Sistem Informasi|80|1109
+Administrasi Publik|90|1231
+Bimbingan dan Konseling|55|704
+Pendidikan Bahasa, Sastra Indonesia dan Daerah|40|493
+Teknik Pertanian|50|562
+Ilmu Hukum|206|2232
+Pendidikan Pancasila dan Kewarganegaraan|40|399
+Pendidikan Bahasa Inggris|46|417
+Teknik Kimia|70|558
+Sistem Komputer|80|633
+Agribisnis|95|702
+Arsitektur|44|319
+Pendidikan Biologi|50|338
+Agroekoteknologi|50|324
+Ekonomi Pembangunan|85|550
+Pendidikan Sejarah|44|283
+Pendidikan Matematika|48|299
+Ilmu Hubungan Internasional|89|554
+Pendidikan Ekonomi|40|240
+Teknologi Hasil Pertanian|50|289
+Pendidikan Jasmani dan Kesehatan|50|276
+Sosiologi|75|406
+Ilmu Tanah|50|241
+Biologi|48|204
+Ilmu Kelautan|48|191
+Pendidikan Anak Usia Dini|50|190
+Peternakan|50|181
+Pendidikan Teknik Mesin|50|175
+Agronomi|50|161
+Proteksi Tanaman|50|160
+Pendidikan Masyarakat|50|149
+Pendidikan Kimia|50|140
+Kimia|48|127
+Matematika|48|116
+Budidaya Perairan|50|117
+Teknologi Hasil Perikanan|50|114
+Pendidikan Fisika|50|113
+Fisika|48|83`,
+"UPNYK":`Teknik Pertambangan|129|4322
+Teknik Perminyakan|106|2734
+Metalurgi|68|1334
+Teknik Geologi|161|2777
+Teknik Industri|139|2377
+Teknik Lingkungan|99|1619
+Ilmu Komunikasi|139|1928
+Teknik Informatika|130|1589
+Ilmu Administrasi Bisnis|138|1641
+Teknik Geofisika|66|784
+Sistem Informasi|101|1140
+Hubungan Masyarakat|111|1241
+Akuntansi|216|2005
+Agribisnis|133|1083
+Manajemen|354|2832
+Teknik Kimia|137|1087
+Teknik Geomatika|62|457
+Ilmu Tanah|86|595
+Ilmu Hubungan Internasional|137|868
+Ekonomi Pembangunan|192|1191
+Agroteknologi|173|1065`};
 // KAMPUS: singkatan|nama|provinsi|kursi SNBP 2026|keketatan SNBP 2025 % (SNPMB lewat halokampus.net)
 const KAMPUS=`USK|Universitas Syiah Kuala|Aceh|3108|12.60
 Unimal|Universitas Malikussaleh|Aceh|3669|46.38
