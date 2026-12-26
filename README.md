@@ -18,6 +18,8 @@ Tidak perlu instalasi. Buka `index.html` di browser untuk mencobanya.
 - Kursi SNBT 2026 dan peminat 2025 per prodi: Pintarly, mengutip SNPMB
 - Kursi SNBP 2026 dan keketatan 2025 per PTN: Halokampus, mengutip SNPMB
 - Keketatan SNBP 2025–2026 untuk 12 prodi: Katadata, mengutip SNPMB
+- Keketatan per prodi: SIMAK UI (2026), Unair (2025), Undip (kursi 2026, pendaftar 2025)
+- Mapel pendukung: ITS Admisi, PMB ITB, dan Kepmendikdasmen 102/M/2025
 - Skor UTBK peserta diterima: rerata SNPMB 2024 (Kompas) dan survei @TakanashiKim 2026 (Gradient Academy)
 
 Target nilai dan status peluang adalah perkiraan dari rumus PTN Satset, bukan nilai minimal resmi, dan tidak menjamin kelulusan.

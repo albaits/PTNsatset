@@ -604,6 +604,175 @@ Agroteknologi|173|1065`};
 // RERATA: rata-rata skor UTBK peserta diterima, skala rata-rata 7 subtes. Rerata SNPMB 2024 digeser +8 (beda rata-rata 7 kampus ke survei 2026),
 // dirata-rata dengan median survei @TakanashiKim 2026, lalu +20 karena surveinya memakai cara dibagi 8. ITS dan Undip hanya dari SNPMB, Unhas hanya dari survei.
 const RERATA={ITB:748,UI:727,UGM:719,ITS:702,Unair:684,Undip:681,Unpad:677,UB:662,UPNYK:655,Unhas:620};
+// KETAT: prodi|keketatan SNBP %|keketatan mandiri %. UI: SNBP dan SIMAK 2026 (simak.ui.ac.id). Unair: SNBP 2025, mandiri 2025, Kedokteran SNBP 2026. Undip: mandiri = kursi 2026 / pendaftar 2025
+const KETAT=`UGM: Kedokteran||1.04
+UI: Akuntansi|4.3|1.92
+UI: Antropologi Sosial|7.14|4.87
+UI: Arkeologi Indonesia|10.74|8.9
+UI: Arsitektur|4.72|3.72
+UI: Arsitektur Interior|3.89|3.08
+UI: Bahasa dan Kebudayaan Korea|5.58|6
+UI: Biologi|7.87|6.55
+UI: Bisnis Islam|4.17|3.27
+UI: Farmasi|5.35|4.45
+UI: Fisika|13.53|11.66
+UI: Geofisika|8.25|5.79
+UI: Geografi|10|9.77
+UI: Geologi|6.35|3.96
+UI: Gizi|3.49|3.66
+UI: Ilmu Administrasi Fiskal|7.53|2.79
+UI: Ilmu Administrasi Negara|9.88|3.31
+UI: Ilmu Administrasi Niaga|7.17|2.23
+UI: Aktuaria|4.29|3.86
+UI: Ilmu Ekonomi|5.12|3.1
+UI: Ilmu Ekonomi Islam|4.88|4.95
+UI: Ilmu Filsafat|11.35|15.34
+UI: Ilmu Hubungan Internasional|2.01|1.25
+UI: Ilmu Hukum|6.75|3.03
+UI: Ilmu Keperawatan|7.81|5.06
+UI: Ilmu Kesehatan Masyarakat|8.88|3.05
+UI: Ilmu Kesejahteraan Sosial|5.13|2.65
+UI: Ilmu Komputer|5.95|5.16
+UI: Ilmu Komunikasi|3.24|0.93
+UI: Ilmu Perpustakaan|4.79|4.15
+UI: Ilmu Politik|4.47|2.61
+UI: Ilmu Psikologi|5.02|2.02
+UI: Ilmu Sejarah|5.93|10.14
+UI: Kesehatan Lingkungan|4.68|2.83
+UI: Keselamatan dan Kesehatan Kerja|3.08|1.91
+UI: Kimia|11.81|8.88
+UI: Kriminologi|2.23|2.32
+UI: Manajemen|4.44|1.4
+UI: Matematika|5.82|6.1
+UI: Pendidikan Dokter|2.76|0.42
+UI: Pendidikan Dokter Gigi|5.34|1.62
+UI: Sastra Arab|4.48|9.59
+UI: Sastra Belanda|10.53|10.99
+UI: Sastra Cina|3.8|4.23
+UI: Sastra Jawa|19.75|36.49
+UI: Sastra Indonesia|5.48|7.55
+UI: Sastra Inggris|3.14|2.89
+UI: Sastra Jepang|5.99|6.18
+UI: Sastra Jerman|6.67|7.18
+UI: Sastra Perancis|8.21|6.98
+UI: Sastra Rusia|18.82|14.45
+UI: Sistem Informasi|7.81|3.9
+UI: Sosiologi|3.76|2.86
+UI: Statistika|5.37|3.89
+UI: Teknik Biomedis|3.24|3.3
+UI: Teknologi Bioproses|5.38|4.08
+UI: Teknik Elektro|5.81|3.59
+UI: Teknik Industri|7.07|2.3
+UI: Teknik Kimia|8.15|3.88
+UI: Teknik Komputer|5.31|6.3
+UI: Teknik Lingkungan|6.67|2.28
+UI: Teknik Mesin|7.92|3.4
+UI: Teknik Metalurgi dan Material|7.8|2.2
+UI: Teknik Perkapalan|11.16|4.51
+UI: Teknik Sipil|8.16|3.43
+Unair: Kedokteran|4.08|
+Unair: Farmasi|4.31|
+Unair: Keperawatan|5.19|43.86
+Unair: Sistem Informasi|5.31|
+Unair: Teknik Biomedis|5.44|
+Unair: Teknik Industri|5.66|
+Unair: Kedokteran Gigi|6.36|
+Unair: Gizi|7.12|
+Unair: Kebidanan|7.37|59.76
+Unair: Kedokteran (Banyuwangi)|7.8|
+Unair: Kesehatan Masyarakat|8.02|
+Unair: Teknik Lingkungan|8.27|
+Unair: Teknik Elektro|8.3|
+Unair: Teknologi Sains Data|9.38|31.03
+Unair: Akuakultur|27.22|52.34
+Unair: Teknik Robotika dan Kecerdasan Buatan|11.07|
+Unair: Statistika|11.25|
+Unair: Kimia|11.72|
+Unair: Kesehatan Masyarakat (Banyuwangi)|11.79|52.34
+Unair: Biologi|11.95|40.85
+Unair: Kedokteran Hewan|12.79|
+Unair: Matematika|14.02|45.33
+Unair: Kedokteran Hewan (Banyuwangi)|15.27|36.36
+Unair: Rekayasa Nanoteknologi|18.45|53.01
+Unair: Fisika|20.66|52.94
+Unair: Teknologi Hasil Perikanan|24.02|
+Unair: Akuakultur (Banyuwangi)|36.62|
+Unair: Ilmu Komunikasi|4.75|
+Unair: Psikologi|5.16|
+Unair: Akuntansi|5.27|
+Unair: Manajemen|6.29|
+Unair: Ilmu Hubungan Internasional|6.3|
+Unair: Administrasi Publik|6.48|
+Unair: Ilmu Hukum|7.25|
+Unair: Bahasa dan Sastra Jepang|12.71|51.47
+Unair: Ilmu Ekonomi|12.76|
+Unair: Ilmu Politik|12.95|21.6
+Unair: Antropologi|13.33|43.75
+Unair: Bahasa dan Sastra Inggris|13.52|38.57
+Unair: Ilmu Informasi dan Perpustakaan|15.81|51.72
+Unair: Sosiologi|15.83|34.87
+Unair: Bahasa dan Sastra Indonesia|16.08|48.61
+Unair: Ekonomi Islam|17.99|40.1
+Unair: Ilmu Sejarah|22.52|53.19
+Undip: Hukum||6.86
+Undip: Ekonomi||8.01
+Undip: Ekonomi Islam||7.96
+Undip: Manajemen||4.36
+Undip: Bisnis Digital||2.15
+Undip: Akuntansi||5.53
+Undip: Administrasi Publik (Rembang)||21.37
+Undip: Administrasi Publik||5.3
+Undip: Administrasi Bisnis||3.64
+Undip: Hubungan Internasional||3.88
+Undip: Ilmu Pemerintahan||6.76
+Undip: Ilmu Komunikasi||3.45
+Undip: Ilmu Perpustakaan||14.37
+Undip: Sastra Indonesia||15.92
+Undip: Sastra Inggris||6.26
+Undip: Bahasa dan Kebudayaan Jepang||14.35
+Undip: Sejarah||13.9
+Undip: Antropologi Sosial||8.69
+Undip: Psikologi||4.05
+Undip: Kesehatan Masyarakat||6.12
+Undip: Keselamatan dan Kesehatan Kerja||2.62
+Undip: Kedokteran||1.82
+Undip: Kedokteran Gigi||0.91
+Undip: Gizi||5.82
+Undip: Keperawatan||13.31
+Undip: Farmasi||2.55
+Undip: Teknologi Pangan||4.7
+Undip: Agribisnis||6.25
+Undip: Agroekoteknologi||7.53
+Undip: Agribisnis (Batang)||24.63
+Undip: Peternakan||12.07
+Undip: Matematika||20.18
+Undip: Fisika||25.3
+Undip: Biologi||15.64
+Undip: Kimia||14.19
+Undip: Statistika||12
+Undip: Bioteknologi||8.7
+Undip: Informatika||9.65
+Undip: Oseanografi||22.28
+Undip: Ilmu Kelautan||14.71
+Undip: Manajemen Sumberdaya Perairan||21.87
+Undip: Akuakultur||20.27
+Undip: Teknologi Hasil Perikanan||19.11
+Undip: Perikanan Tangkap||28.11
+Undip: Teknologi dan Bisnis Perikanan dan Kelautan||7.63
+Undip: Teknik Elektro||6.91
+Undip: Teknik Mesin||6.15
+Undip: Teknik Sipil||4.46
+Undip: Arsitektur||9.48
+Undip: Teknik Kimia||7.87
+Undip: Teknik Lingkungan||5.54
+Undip: Teknik Industri||3
+Undip: Teknik Geodesi||9.18
+Undip: Teknik Geologi||4.1
+Undip: Perencanaan Wilayah dan Kota||9.59
+Undip: Teknik Perkapalan||12.04
+Undip: Teknik Komputer||9.11`;
+// MAPEL_ITS: mapel pendukung resmi ITS 2026 (its.ac.id/admission). Kunci = indeks MP di index.html, koma = keduanya
+const MAPEL_ITS={"9": "Fisika|Teknik Material|Rekayasa Keselamatan Proses|Teknik Geofisika|Teknik Pertambangan|Teknologi Kedokteran", "12": "Matematika|Statistika|Sains Aktuaria|Sains Data|Teknik Industri|Teknik Geomatika|Teknik Komputer|Teknik Informatika|Teknologi Informasi|Rekayasa Perangkat Lunak|Rekayasa Kecerdasan Artifisial", "10,3": "Kimia|Sains Analitik dan Instrumentasi Kimia|Teknik Kimia", "11": "Biologi|Bioteknologi|Teknik Lingkungan", "9,3": "Teknik Mesin|Teknik Fisika|Teknik Sipil|Teknik Perkapalan|Teknik Sistem Perkapalan|Teknik Sistem Perkapalan (gelar ganda ITS–Jerman)|Teknik Kelautan|Teknik Transportasi Laut|Teknik Lepas Pantai|Teknik Elektro|Teknik Telekomunikasi|Teknik Sipil (D4)|Teknologi Rekayasa Konstruksi Bangunan Air (D4)|Teknologi Rekayasa Manufaktur (D4)|Teknologi Rekayasa Konversi Energi (D4)|Teknologi Rekayasa Otomasi (D4)|Teknologi Rekayasa Instrumentasi (D4)", "10,11": "Teknik Pangan", "3": "Arsitektur|Perencanaan Wilayah dan Kota|Manajemen Bisnis|Studi Pembangunan|Bisnis Digital|Statistika Bisnis (D4)|Analitika Logistik Terapan (D4)", "9,11": "Teknik Biomedik", "12,4": "Sistem Informasi|Inovasi Digital", "11,10": "Kedokteran", "3,2": "Desain Produk Industri|Desain Interior|Desain Komunikasi Visual|Sains Komunikasi", "9,10": "Teknologi Rekayasa Kimia Industri (D4)"};
 // KAMPUS: singkatan|nama|provinsi|kursi SNBP 2026|keketatan SNBP 2025 % (SNPMB lewat halokampus.net)
 const KAMPUS=`USK|Universitas Syiah Kuala|Aceh|3108|12.60
 Unimal|Universitas Malikussaleh|Aceh|3669|46.38
