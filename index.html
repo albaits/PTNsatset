@@ -308,7 +308,7 @@ namaMapel=s=>s?s.split(',').map(c=>idx(c).map(i=>MP[i]).join(c.includes('+')?' +
 const pilihMP=()=>$('p-mp').value.split(',').filter(i=>i!==''&&MP[i]).map(Number);
 
 /* keadaan: isian + pilihan, disimpan di browser */
-const KEY='petakursi-v1',els=$$('main input,main select'),P={'hero-prodi':'ITS: Teknik Informatika','t-1':'UGM: Teknik Industri','t-2':'ITB: Teknik Pertambangan dan Perminyakan, FTTM','t-3':'ITS: Teknik Fisika','t-4':'','g-prodi':'ITB: Teknik Pertambangan dan Perminyakan, FTTM','p-a':'ITB: Teknik Pertambangan dan Perminyakan, FTTM','p-b':'ITS: Teknik Informatika'},OPT=['t-2','t-3','t-4','p-b'];
+const KEY='petakursi-v1',els=$$('main input,main select'),P={'hero-prodi':'ITB: Teknik Mesin dan Dirgantara, FTMD','t-1':'UGM: Teknik Industri','t-2':'ITB: Teknik Mesin dan Dirgantara, FTMD','t-3':'ITS: Teknik Mesin','t-4':'','g-prodi':'ITB: Teknik Mesin dan Dirgantara, FTMD','p-a':'ITB: Teknik Mesin dan Dirgantara, FTMD','p-b':'ITS: Teknik Mesin'},OPT=['t-2','t-3','t-4','p-b'];
 let mode='all';
 const tuju=(k,v)=>by[v]||(k[0]==='p'?pt[v]:undefined);
 const state=()=>({...Object.fromEntries(els.map(e=>[e.id,e.value])),...P,mode});
