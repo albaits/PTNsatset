@@ -6,6 +6,7 @@ Website untuk melihat target nilai dan peluang masuk PTN 2027 lewat SNBP, SNBT, 
 
 - `index.html`: tampilan dan rumus perhitungan
 - `data.js`: data prodi, kampus, dan daftar logo
+- `kalibrasi.py`: uji rumus target UTBK ke 57 prodi
 - `logo/`: logo 79 kampus
 
 Tidak perlu instalasi. Buka `index.html` di browser untuk mencobanya.
@@ -15,7 +16,8 @@ Tidak perlu instalasi. Buka `index.html` di browser untuk mencobanya.
 - Jadwal dan aturan 2027: paparan SNPMB 2027
 - Kursi SNBT 2026 dan peminat 2025 per prodi: Pintarly, mengutip SNPMB
 - Kursi SNBP 2026 dan keketatan 2025 per PTN: Halokampus, mengutip SNPMB
-- Keketatan SNBP 2026 untuk 10 prodi: Katadata, mengutip SNPMB
+- Keketatan SNBP 2025–2026 untuk 12 prodi: Katadata, mengutip SNPMB
+- Skor UTBK peserta diterima: rerata SNPMB 2024 (Kompas) dan survei @TakanashiKim 2026 (Gradient Academy)
 
 Target nilai dan status peluang adalah perkiraan dari rumus PTN Satset, bukan nilai minimal resmi, dan tidak menjamin kelulusan.
 

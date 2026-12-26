@@ -601,6 +601,9 @@ Ilmu Tanah|86|595
 Ilmu Hubungan Internasional|137|868
 Ekonomi Pembangunan|192|1191
 Agroteknologi|173|1065`};
+// RERATA: rata-rata skor UTBK peserta diterima, skala rata-rata 7 subtes. Rerata SNPMB 2024 digeser +8 (beda rata-rata 7 kampus ke survei 2026),
+// dirata-rata dengan median survei @TakanashiKim 2026, lalu +20 karena surveinya memakai cara dibagi 8. ITS dan Undip hanya dari SNPMB, Unhas hanya dari survei.
+const RERATA={ITB:748,UI:727,UGM:719,ITS:702,Unair:684,Undip:681,Unpad:677,UB:662,UPNYK:655,Unhas:620};
 // KAMPUS: singkatan|nama|provinsi|kursi SNBP 2026|keketatan SNBP 2025 % (SNPMB lewat halokampus.net)
 const KAMPUS=`USK|Universitas Syiah Kuala|Aceh|3108|12.60
 Unimal|Universitas Malikussaleh|Aceh|3669|46.38
