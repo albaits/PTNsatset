@@ -1,5 +1,5 @@
 // PTN Satset: data persaingan. Sumber lengkap ada di bagian Sumber data pada index.html
-// PRODI: prodi|kursi SNBT 2026|peminat SNBT 2025 (SNPMB lewat pintarly.id; UNS, UPNVJ, UNJ, UPI, Unnes, Unesa lewat kampusimpian.com)
+// PRODI: prodi|kursi SNBT 2026|peminat SNBT 2025 (SNPMB lewat pintarly.id; UNS, UPNVJ, UNJ, UPI, Unnes, Unesa lewat kampusimpian.com; Polnep lewat analitica.id)
 const PRODI={
 "UI":`Ilmu Hubungan Internasional|18|1281
 Kriminologi|23|1583
@@ -1072,7 +1072,41 @@ Teknologi Pangan dan Hasil Pertanian|37|507
 Teknologi Pendidikan|92|343
 Teknologi Pendidikan (Magetan)|37|78
 Teknologi Rekayasa Otomotif (D4)|54|221
-Transportasi (D4)|47|487`};
+Transportasi (D4)|47|487`,
+"Polnep":`Akuntansi Perpajakan (D4)|33|433
+Administrasi Negara (D4)|89|1075
+Administrasi Bisnis (D3)|90|1113
+Teknik Informatika (D3)|72|823
+Perbankan dan Keuangan Digital (D4)|35|309
+Teknik Sipil (D3)|70|573
+Akuntansi (D3)|101|677
+Teknik Mesin (D4)|41|296
+Budidaya Tanaman Perkebunan (D4)|46|188
+Teknik Mesin (D3)|43|260
+Teknik Listrik (D3)|38|178
+Manajemen Perkebunan (D4)|47|190
+Akuntansi Sektor Publik (D4)|96|385
+Teknologi Rekayasa Sistem Elektronika (D4)|37|141
+Arsitektur (D3)|62|221
+Arsitektur Bangunan Gedung (D4)|61|159
+Administrasi Bisnis Otomotif (D4)|43|118
+Perencanaan Perumahan dan Pemukiman (D4)|70|180
+Teknologi Rekayasa Konstruksi Jalan dan Jembatan (D4)|48|67
+Budidaya Perikanan (D3)|42|79
+Pengelolaan Usaha Rekreasi (D4)|30|57
+Pengolahan Hasil Perkebunan Terpadu (D4)|59|99
+Desain Kawasan Binaan (D4)|39|30
+Pengelolaan Hasil Perkebunan (Sanggau) (D3)|30|27
+Pengolahan dan Penyimpanan Hasil Perikanan (D4)|33|22
+Teknologi Penangkapan Ikan (D3)|32|20
+Teknologi Pengolahan Hasil Perkebunan (Kapuas Hulu) (D3)|41|19
+Akuntansi (Sanggau) (D3)|44|21
+Teknologi Mesin (Sanggau) (D3)|19|7
+Teknologi Informasi (Sukamara) (D3)|24|8
+Teknik Sipil (Kapuas Hulu) (D3)|60|11
+Teknologi Budidaya Perikanan (Kapuas Hulu) (D3)|17|6
+Budi Daya Ikan (Sukamara) (D3)|16|2
+Akuntansi Sektor Publik (Sukamara) (D4)|39|2`};
 // RERATA: rata-rata skor UTBK peserta diterima, skala rata-rata 7 subtes. Rerata SNPMB 2024 digeser +8 (beda rata-rata 7 kampus ke survei 2026),
 // dirata-rata dengan median survei @TakanashiKim 2026, lalu +20 karena surveinya memakai cara dibagi 8. ITS dan Undip hanya dari SNPMB, Unhas hanya dari survei, UNS hanya dari SNPMB, Unesa dari rerata 2026 per prodi (impresiupdate.id).
 const RERATA={ITB:748,UI:727,UGM:719,ITS:702,Unair:684,Undip:681,Unpad:677,UB:662,UPNYK:655,Unhas:620,UNS:654,UPNVJ:650,Unnes:621,UNJ:620,Unesa:590};
@@ -2142,7 +2176,41 @@ Unesa: Teknologi Pangan dan Hasil Pertanian|11.07|
 Unesa: Teknologi Pendidikan|27.24|
 Unesa: Teknologi Pendidikan (Magetan)|41.33|
 Unesa: Teknologi Rekayasa Otomotif (D4)|45.35|
-Unesa: Transportasi (D4)|30.61|`;
+Unesa: Transportasi (D4)|30.61|
+Polnep: Akuntansi Perpajakan (D4)|19.35|
+Polnep: Administrasi Negara (D4)|15.31|
+Polnep: Administrasi Bisnis (D3)|18.6|
+Polnep: Teknik Informatika (D3)|22.98|
+Polnep: Perbankan dan Keuangan Digital (D4)|38.3|
+Polnep: Teknik Sipil (D3)|37.62|
+Polnep: Akuntansi (D3)|37.41|
+Polnep: Teknik Mesin (D4)|20.18|
+Polnep: Budidaya Tanaman Perkebunan (D4)|55.81|
+Polnep: Teknik Mesin (D3)|41.07|
+Polnep: Teknik Listrik (D3)|26.25|
+Polnep: Manajemen Perkebunan (D4)|39.34|
+Polnep: Akuntansi Sektor Publik (D4)|41.04|
+Polnep: Teknologi Rekayasa Sistem Elektronika (D4)|41.18|
+Polnep: Arsitektur (D3)|71.43|
+Polnep: Arsitektur Bangunan Gedung (D4)|99|
+Polnep: Administrasi Bisnis Otomotif (D4)|56.1|
+Polnep: Perencanaan Perumahan dan Pemukiman (D4)|46.67|
+Polnep: Teknologi Rekayasa Konstruksi Jalan dan Jembatan (D4)|99|
+Polnep: Budidaya Perikanan (D3)|99|
+Polnep: Pengelolaan Usaha Rekreasi (D4)|99|
+Polnep: Pengolahan Hasil Perkebunan Terpadu (D4)|88.24|
+Polnep: Desain Kawasan Binaan (D4)|99|
+Polnep: Pengelolaan Hasil Perkebunan (Sanggau) (D3)|99|
+Polnep: Pengolahan dan Penyimpanan Hasil Perikanan (D4)|99|
+Polnep: Teknologi Penangkapan Ikan (D3)|99|
+Polnep: Teknologi Pengolahan Hasil Perkebunan (Kapuas Hulu) (D3)|99|
+Polnep: Akuntansi (Sanggau) (D3)|99|
+Polnep: Teknologi Mesin (Sanggau) (D3)|99|
+Polnep: Teknologi Informasi (Sukamara) (D3)|99|
+Polnep: Teknik Sipil (Kapuas Hulu) (D3)|99|
+Polnep: Teknologi Budidaya Perikanan (Kapuas Hulu) (D3)|99|
+Polnep: Budi Daya Ikan (Sukamara) (D3)|99|
+Polnep: Akuntansi Sektor Publik (Sukamara) (D4)|99|`;
 // MAPEL_ITS: mapel pendukung resmi ITS 2026 (its.ac.id/admission). Kunci = indeks MP di index.html, koma = keduanya
 const MAPEL_ITS={"9": "Fisika|Teknik Material|Rekayasa Keselamatan Proses|Teknik Geofisika|Teknik Pertambangan|Teknologi Kedokteran", "12": "Matematika|Statistika|Sains Aktuaria|Sains Data|Teknik Industri|Teknik Geomatika|Teknik Komputer|Teknik Informatika|Teknologi Informasi|Rekayasa Perangkat Lunak|Rekayasa Kecerdasan Artifisial", "10,3": "Kimia|Sains Analitik dan Instrumentasi Kimia|Teknik Kimia", "11": "Biologi|Bioteknologi|Teknik Lingkungan", "9,3": "Teknik Mesin|Teknik Fisika|Teknik Sipil|Teknik Perkapalan|Teknik Sistem Perkapalan|Teknik Sistem Perkapalan (gelar ganda ITS–Jerman)|Teknik Kelautan|Teknik Transportasi Laut|Teknik Lepas Pantai|Teknik Elektro|Teknik Telekomunikasi|Teknik Sipil (D4)|Teknologi Rekayasa Konstruksi Bangunan Air (D4)|Teknologi Rekayasa Manufaktur (D4)|Teknologi Rekayasa Konversi Energi (D4)|Teknologi Rekayasa Otomasi (D4)|Teknologi Rekayasa Instrumentasi (D4)", "10,11": "Teknik Pangan", "3": "Arsitektur|Perencanaan Wilayah dan Kota|Manajemen Bisnis|Studi Pembangunan|Bisnis Digital|Statistika Bisnis (D4)|Analitika Logistik Terapan (D4)", "9,11": "Teknik Biomedik", "12,4": "Sistem Informasi|Inovasi Digital", "11,10": "Kedokteran", "3,2": "Desain Produk Industri|Desain Interior|Desain Komunikasi Visual|Sains Komunikasi", "9,10": "Teknologi Rekayasa Kimia Industri (D4)"};
 // KAMPUS: singkatan|nama|provinsi|kursi SNBP 2026|keketatan SNBP 2025 % (SNPMB lewat halokampus.net)
@@ -2207,6 +2275,7 @@ Undiksha|Universitas Pendidikan Ganesha|Bali|3342|36.38
 Unram|Universitas Mataram|Nusa Tenggara Barat|1349|7.00
 Undana|Universitas Nusa Cendana|Nusa Tenggara Timur|2097|11.47
 Untan|Universitas Tanjungpura|Kalimantan Barat|2040|10.60
+Polnep|Politeknik Negeri Pontianak|Kalimantan Barat|805|40.86
 UPR|Universitas Palangka Raya|Kalimantan Tengah|1382|16.45
 ULM|Universitas Lambung Mangkurat|Kalimantan Selatan|1924|13.05
 Unmul|Universitas Mulawarman|Kalimantan Timur|1694|10.03
@@ -2226,4 +2295,24 @@ Uncen|Universitas Cenderawasih|Papua|1294|46.18
 Unmus|Universitas Musamus Merauke|Papua Selatan|510|70.27
 Unipa|Universitas Papua|Papua Barat|918|159.70`;
 // LOGO: berkas logo tiap kampus, milik masing-masing kampus
-const LOGO={'USK':'logo/usk.png','Unimal':'logo/unimal.png','Unsam':'logo/unsam.png','UTU':'logo/utu.png','USU':'logo/usu.png','Unimed':'logo/unimed.png','Polmed':'logo/polmed.png','Unand':'logo/unand.png','UNP':'logo/unp.png','PNP':'logo/pnp.png','Unri':'logo/unri.png','UMRAH':'logo/umrah.png','Polibatam':'logo/polibatam.png','Unja':'logo/unja.png','Unsri':'logo/unsri.png','Polsri':'logo/polsri.png','Unib':'logo/unib.png','UBB':'logo/ubb.png','Unila':'logo/unila.png','Itera':'logo/itera.png','Untirta':'logo/untirta.png','UIN JKT':'logo/uin-jkt.png','UI':'logo/ui.png','UNJ':'logo/unj.png','UPNVJ':'logo/upnvj.png','ITB':'logo/itb.png','Unpad':'logo/unpad.png','UPI':'logo/upi.png','IPB':'logo/ipb.png','Unsika':'logo/unsika.png','Unsil':'logo/unsil.png','Polban':'logo/polban.png','PNJ':'logo/pnj.png','Undip':'logo/undip.png','UNS':'logo/uns.png','Unnes':'logo/unnes.png','Unsoed':'logo/unsoed.png','Untidar':'logo/untidar.png','Polines':'logo/polines.png','UGM':'logo/ugm.png','UNY':'logo/uny.png','UPNYK':'logo/upnyk.png','ISI YK':'logo/isi-yk.png','ITS':'logo/its.png','Unair':'logo/unair.png','UB':'logo/ub.png','Unesa':'logo/unesa.png','UM':'logo/um.png','Unej':'logo/unej.png','UPNVJT':'logo/upnvjt.png','UTM':'logo/utm.png','UIN MLG':'logo/uin-mlg.png','UINSA':'logo/uinsa.png','PENS':'logo/pens.png','PPNS':'logo/ppns.png','Polinema':'logo/polinema.png','Unud':'logo/unud.png','Undiksha':'logo/undiksha.png','Unram':'logo/unram.png','Undana':'logo/undana.png','Untan':'logo/untan.png','UPR':'logo/upr.png','ULM':'logo/ulm.png','Unmul':'logo/unmul.png','ITK':'logo/itk.png','UBT':'logo/ubt.png','Unhas':'logo/unhas.png','UNM':'logo/unm.png','Unsulbar':'logo/unsulbar.png','Untad':'logo/untad.png','UHO':'logo/uho.png','Unsrat':'logo/unsrat.png','Unima':'logo/unima.png','UNG':'logo/ung.png','Unpatti':'logo/unpatti.png','Unkhair':'logo/unkhair.png','Uncen':'logo/uncen.png','Unmus':'logo/unmus.png','Unipa':'logo/unipa.png'};
+const LOGO={'Polnep':'logo/polnep.png','IAIN Pontianak':'logo/iain-ptk.png','USK':'logo/usk.png','Unimal':'logo/unimal.png','Unsam':'logo/unsam.png','UTU':'logo/utu.png','USU':'logo/usu.png','Unimed':'logo/unimed.png','Polmed':'logo/polmed.png','Unand':'logo/unand.png','UNP':'logo/unp.png','PNP':'logo/pnp.png','Unri':'logo/unri.png','UMRAH':'logo/umrah.png','Polibatam':'logo/polibatam.png','Unja':'logo/unja.png','Unsri':'logo/unsri.png','Polsri':'logo/polsri.png','Unib':'logo/unib.png','UBB':'logo/ubb.png','Unila':'logo/unila.png','Itera':'logo/itera.png','Untirta':'logo/untirta.png','UIN JKT':'logo/uin-jkt.png','UI':'logo/ui.png','UNJ':'logo/unj.png','UPNVJ':'logo/upnvj.png','ITB':'logo/itb.png','Unpad':'logo/unpad.png','UPI':'logo/upi.png','IPB':'logo/ipb.png','Unsika':'logo/unsika.png','Unsil':'logo/unsil.png','Polban':'logo/polban.png','PNJ':'logo/pnj.png','Undip':'logo/undip.png','UNS':'logo/uns.png','Unnes':'logo/unnes.png','Unsoed':'logo/unsoed.png','Untidar':'logo/untidar.png','Polines':'logo/polines.png','UGM':'logo/ugm.png','UNY':'logo/uny.png','UPNYK':'logo/upnyk.png','ISI YK':'logo/isi-yk.png','ITS':'logo/its.png','Unair':'logo/unair.png','UB':'logo/ub.png','Unesa':'logo/unesa.png','UM':'logo/um.png','Unej':'logo/unej.png','UPNVJT':'logo/upnvjt.png','UTM':'logo/utm.png','UIN MLG':'logo/uin-mlg.png','UINSA':'logo/uinsa.png','PENS':'logo/pens.png','PPNS':'logo/ppns.png','Polinema':'logo/polinema.png','Unud':'logo/unud.png','Undiksha':'logo/undiksha.png','Unram':'logo/unram.png','Undana':'logo/undana.png','Untan':'logo/untan.png','UPR':'logo/upr.png','ULM':'logo/ulm.png','Unmul':'logo/unmul.png','ITK':'logo/itk.png','UBT':'logo/ubt.png','Unhas':'logo/unhas.png','UNM':'logo/unm.png','Unsulbar':'logo/unsulbar.png','Untad':'logo/untad.png','UHO':'logo/uho.png','Unsrat':'logo/unsrat.png','Unima':'logo/unima.png','UNG':'logo/ung.png','Unpatti':'logo/unpatti.png','Unkhair':'logo/unkhair.png','Uncen':'logo/uncen.png','Unmus':'logo/unmus.png','Unipa':'logo/unipa.png'};
+// PTKIN: kampus Kemenag yang tidak ikut SNBP dan SNBT. d = prodi|kursi SPAN-PTKIN 2027 (span.ptkin.ac.id/program-studi)
+const PTKIN=[{u:'IAIN Pontianak',n:'Institut Agama Islam Negeri Pontianak',p:'Kalimantan Barat',s:'https://pmb.iainptk.ac.id/',d:`Tadris Matematika|18
+Pendidikan Agama Islam|54
+Pendidikan Bahasa Arab|18
+Ekonomi Syariah|42
+Hukum Ekonomi Syariah (Muamalah)|36
+Komunikasi dan Penyiaran Islam|27
+Bimbingan dan Konseling Islam|18
+Perbankan Syariah|42
+Manajemen Dakwah|18
+Ilmu Al-Quran dan Tafsir|36
+Pendidikan Guru Madrasah Ibtidaiyah|45
+Pendidikan Islam Anak Usia Dini|18
+Hukum Keluarga Islam (Ahwal Syakhshiyyah)|48
+Studi Agama-Agama|9
+Psikologi Islam|45
+Manajemen Bisnis Syariah|63
+Akuntansi Syariah|53
+Tadris Bahasa Inggris|18
+Hukum Tata Negara (Siyasah Syariyyah)|48`}];

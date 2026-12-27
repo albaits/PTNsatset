@@ -10,7 +10,7 @@ Website untuk melihat target nilai dan peluang masuk PTN 2027 lewat SNBP, SNBT, 
 - `cek-snbp.js`: uji rumus persentase SNBP (`node cek-snbp.js`)
 - `cek-jadwal.js`: uji pita pengumuman otomatis (`node cek-jadwal.js`)
 - `musik.js`: daftar lagu tambahan di pemutar musik, cara menambahnya ada di dalam file
-- `logo/`: logo 79 kampus
+- `logo/`: logo 81 kampus
 
 Tidak perlu instalasi. Buka `index.html` di browser untuk mencobanya.
 
@@ -20,6 +20,8 @@ Tidak perlu instalasi. Buka `index.html` di browser untuk mencobanya.
 - Kursi SNBT 2026 dan peminat 2025 per prodi: Pintarly, mengutip SNPMB
 - Data 6 kampus tambahan (UNS, UPNVJ, UNJ, UPI, Unnes, Unesa) dan keketatan SNBP 2025 per prodi: Kampus Impian, mengutip SNPMB
 - Kursi SNBP 2026 dan keketatan 2025 per PTN: Halokampus, mengutip SNPMB
+- Politeknik Negeri Pontianak (34 prodi, termasuk D3): Analitica, Sainsin, dan Biayakuliah
+- IAIN Pontianak: laman SPAN-PTKIN 2027
 - Keketatan SNBP 2025–2026 untuk 12 prodi: Katadata, mengutip SNPMB
 - Keketatan per prodi: SIMAK UI (2026), Unair (2025), Undip (kursi 2026, pendaftar 2025)
 - Mapel pendukung: ITS Admisi, PMB ITB, dan Kepmendikdasmen 102/M/2025
