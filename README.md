@@ -25,6 +25,7 @@ Tidak perlu instalasi. Buka `index.html` di browser untuk mencobanya.
 - Kursi SNBP 2026 dan keketatan 2025 per PTN: Halokampus, mengutip SNPMB
 - Politeknik Negeri Pontianak (34 prodi, termasuk D3): Analitica, Sainsin, dan Biayakuliah
 - 62 kampus lainnya (2.887 prodi, kursi 2026 dan peminat SNBT/SNBP): Analitica
+- Kursi SNBP 2026 per prodi untuk semua kampus: Analitica
 - IAIN Pontianak: laman SPAN-PTKIN 2027
 - Keketatan SNBP 2025–2026 untuk 12 prodi: Katadata, mengutip SNPMB
 - Keketatan per prodi: SIMAK UI (2026), Unair (2025), Undip (kursi 2026, pendaftar 2025)
