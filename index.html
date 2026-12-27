@@ -32,7 +32,7 @@ button{font:600 16px 'Plus Jakarta Sans',system-ui,sans-serif;color:inherit;curs
 </style></head><body>
 
 <style>
-#musik,#unduh{flex:none;display:grid;place-items:center;width:44px;height:44px;margin-right:-13px;padding:0;border:0;background:none;color:var(--dim);cursor:pointer}#musik svg,#unduh svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}#musik[aria-pressed=true] .mati{display:none}#unduh{margin-right:-8px}.teks{padding:0;border:0;background:none;color:inherit;font:inherit;text-decoration:underline;text-underline-offset:3px;cursor:pointer}#pasang{height:fit-content;margin:auto;width:min(400px,calc(100vw - 32px));padding:22px;border:1px solid var(--line);border-radius:20px;background:var(--bg);color:var(--ink)}#pasang p{margin:10px 0 18px}#pasang::backdrop{background:#071226b8}
+#musik,#unduh{flex:none;display:grid;place-items:center;width:44px;height:44px;margin-right:-13px;padding:0;border:0;background:none;color:var(--dim);cursor:pointer}#musik svg,#unduh svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}#musik[aria-pressed=true] .mati{display:none}#unduh{margin-right:-8px}.teks{padding:0;border:0;background:none;color:inherit;font:inherit;text-decoration:underline;text-underline-offset:3px;cursor:pointer}
 @media(max-width:760px){#unduh{margin-left:auto}}
 @media(display-mode:standalone){.unduh{display:none!important}}
 #putar{position:absolute;top:calc(100% + 8px);right:max(5vw,16px);width:min(360px,calc(100vw - 32px));padding:8px 16px 16px;border:1px solid var(--line);border-radius:16px;background:var(--bg);box-shadow:0 14px 36px #0b1a3340}#putar[hidden],#putar #putar-n[hidden]{display:none}
@@ -267,11 +267,17 @@ footer{background:var(--teal);color:#fff;border-top:1px solid #264065;padding:36
 
 <style>
 dialog{width:min(620px,calc(100% - 24px));height:min(680px,calc(100% - 32px));padding:0;border:0;border-radius:24px;background:var(--bg);color:var(--ink);overflow:hidden}dialog[open]{display:flex;flex-direction:column;animation:masuk .3s cubic-bezier(.2,.8,.2,1)}dialog::backdrop{background:#071226cc}
+html:has(dialog[open]){overflow:hidden}
+#pop{width:min(480px,calc(100% - 32px));height:fit-content;max-height:min(680px,calc(100dvh - 32px));margin:auto;border:1px solid var(--line)}.ph{display:flex;align-items:center;gap:12px;padding:14px 10px 6px 22px}.ph h3{flex:1;outline:none}.ph button{display:grid;place-items:center;flex:none;width:44px;height:44px;border:0;background:none;color:inherit}.ph svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round}
+.pb{padding:0 22px 22px;overflow-y:auto;overscroll-behavior:contain}.pb p+p,.pb .pts+p,.pb .full{margin-top:12px}.pb label{display:block;font-weight:600}.pb select{margin-top:6px}.pb .pts{margin-top:14px}.ak{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}.ak .btn{flex:1 1 auto}.btn.dua{background:var(--soft);color:var(--ink)}
+.saran{list-style:none;padding:0;margin-top:14px}.saran li{display:flex;align-items:center;gap:12px;padding:11px 0;border-top:1px solid var(--line);line-height:1.3}.saran li>span:nth-of-type(2){flex:1}.saran small{display:block;color:var(--dim)}.kecil{min-height:44px;padding:0 14px;border:0;border-radius:999px;background:var(--soft);color:inherit;font-weight:700;font-size:15px;line-height:1.2;cursor:pointer}.pb .kecil{flex:none;max-width:112px}.tbl{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}.out .kecil{background:var(--bg)}.tahu{border-left:4px solid var(--mid);padding-left:14px}.tahu .kecil{margin-top:10px}[data-pop]{cursor:pointer}
+.jl{display:flex;gap:6px;margin-top:6px}.jl label{flex:1;position:relative}.jl input{position:absolute;opacity:0;width:100%;height:100%;margin:0;cursor:pointer}.jl span{display:grid;place-items:center;min-height:48px;border:1px solid var(--line);border-radius:12px}.jl :checked+span{background:var(--pilih);border-color:var(--pilih);color:#fff}.jl :focus-visible+span{outline:3px solid var(--main);outline-offset:2px}
+@media(max-width:600px){#pop{width:100%;max-width:100%;max-height:88dvh;margin:auto 0 0;border-width:1px 0 0;border-radius:24px 24px 0 0}.pb{padding-bottom:calc(22px + env(safe-area-inset-bottom))}}
 .dh{padding:18px 18px 12px;border-bottom:1px solid var(--line)}.dh .rw{margin:0 0 4px}.dh .rw button{border:0;background:var(--soft);border-radius:999px;min-height:44px;padding:0 16px}
 .chips{display:flex;gap:6px;overflow-x:auto;margin-top:12px;scrollbar-width:none}.chips button{flex:none;min-height:44px;padding:0 15px;border:0;border-radius:999px;background:var(--soft)}.chips [aria-pressed=true]{background:var(--pilih);color:#fff}
 .dl{flex:1;overflow-y:auto;padding:4px 18px 18px;overscroll-behavior:contain}.dl button{display:flex;align-items:center;gap:13px;width:100%;padding:11px 0;border:0;border-bottom:1px solid var(--line);background:none;text-align:left;line-height:1.3}.dl button:hover{color:var(--main)}.dl small{font-weight:400;color:var(--dim)}
 </style>
-<dialog id="pasang" aria-labelledby="pasang-j"><h3 id="pasang-j">Pasang PTN Satset</h3><p id="pasang-c"></p><form method="dialog"><button class="btn">Tutup</button></form></dialog>
+<dialog id="pop" aria-labelledby="pop-j"><div class="ph"><h3 id="pop-j" tabindex="-1"></h3><button type="button" id="pop-x" aria-label="Tutup"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg></button></div><div class="pb" id="pop-i"></div></dialog>
 <dialog id="dlg" aria-labelledby="d-t"><div class="dh"><div class="rw"><h3 id="d-t"></h3><button type="button" id="d-x">Tutup</button></div><input id="d-q" type="search" aria-label="Cari" autocomplete="off"><div class="chips" id="d-c"></div></div><div class="dl" id="d-l"></div></dialog>
 
 <!-- naikkan angka v setiap data.js berubah, supaya browser tidak memakai versi lama -->
@@ -289,6 +295,8 @@ const odds=p=>p.k>=100?'Kursi melebihi peminat':'1 dari '+nf(100/p.k);
 /* isi pilihan */
 const provs=[...new Set(PTN.map(p=>p.p))].sort();
 $('p-prov').innerHTML=provs.map(p=>`<option>${p}</option>`).join('');$('p-prov').value='Jawa Timur';$('k-prov').innerHTML+=$('p-prov').innerHTML;
+// tiga provinsi ini belum punya PTN di data kami, tapi sekolahnya ada
+$('p-prov').innerHTML+=['Papua Barat Daya','Papua Pegunungan','Papua Tengah'].map(p=>`<option>${p}</option>`).join('');$('p-prov').value='Jawa Timur';
 $('c-ptn').innerHTML+=Object.keys(PRODI).map(u=>`<option>${u}</option>`).join('');
 const SUB=[['Penalaran umum',610],['Pengetahuan & pemahaman umum',600],['Bacaan & menulis',615],['Pengetahuan kuantitatif',640],['Literasi ilmu pengetahuan',605],['Literasi Bahasa Inggris',620],['Penalaran matematika',650]];
 $('t-sub').innerHTML=SUB.map(([n,v],i)=>`<label for="s-${i}">${n}<input id="s-${i}" type="number" min="0" max="1200" value="${v}" inputmode="numeric"></label>`).join('');
@@ -320,7 +328,7 @@ namaMapel=s=>s?s.split(',').map(c=>idx(c).map(i=>MP[i]).join(c.includes('+')?' +
 const pilihMP=()=>$('p-mp').value.split(',').filter(i=>i!==''&&MP[i]).map(Number);
 
 /* keadaan: isian + pilihan, disimpan di browser */
-const KEY='petakursi-v1',els=$$('main input,main select'),P={'hero-prodi':'ITB: Teknik Mesin dan Dirgantara, FTMD','t-1':'UGM: Teknik Industri','t-2':'ITB: Teknik Mesin dan Dirgantara, FTMD','t-3':'ITS: Teknik Mesin','t-4':'','g-prodi':'ITB: Teknik Mesin dan Dirgantara, FTMD','p-a':'ITB: Teknik Mesin dan Dirgantara, FTMD','p-b':'ITS: Teknik Mesin'},OPT=['t-2','t-3','t-4','p-b'];
+const KEY='petakursi-v1',els=$$('main input,main select'),P={'hero-prodi':'ITB: Teknik Mesin dan Dirgantara, FTMD','t-1':'ITB: Teknik Mesin dan Dirgantara, FTMD','t-2':'ITS: Teknik Mesin','t-3':'','t-4':'','g-prodi':'ITB: Teknik Mesin dan Dirgantara, FTMD','p-a':'ITB: Teknik Mesin dan Dirgantara, FTMD','p-b':'ITS: Teknik Mesin'},OPT=['t-2','t-3','t-4','p-b'];
 let mode='all';
 const tuju=(k,v)=>by[v]||(k[0]==='p'?pt[v]:undefined);
 const state=()=>({...Object.fromEntries(els.map(e=>[e.id,e.value])),...P,mode});
@@ -361,13 +369,17 @@ const f1=v=>v.toFixed(1).replace('.',','),SD=[71.52,100,100,100,100,100,100],SDm
 /* pembagian target subtes menurut rumpun prodi: asumsi kami, tiap baris berjumlah 0 supaya rata-ratanya tetap sama dengan target UTBK */
 const CIRI=[[/sastra|bahasa|kebudayaan/i,[-2,3,8,-9,5,9,-14]],[/^(teknik|rekayasa)/i,[2,-9,-6,8,-4,-3,12]],[/dokter|farmasi|gizi|perawat|kebidanan|kesehatan|fisioterapi|higiene|biolog|bioteknologi|bioproses|psikologi|hewan|ternak|perikan|tani|agro|agri|hutan|tanah|tanaman|kelautan|akuak|perairan|pangan|SITH/i,[3,2,-6,4,5,-7,-1]],[/teknik|teknologi|rekayasa|informatika|komput|sistem informasi|sains data|statistik|matematika|fisika|kimia|geo|aktuaria|arsitektur|STEI|FT|FMIPA|oseanografi|instrumentasi|metalurgi|inovasi digital|perencanaan wilayah|kartografi|analitika/i,[2,-9,-6,8,-4,-3,12]],[/ekonomi|manajemen|akuntansi|bisnis|niaga|fiskal|perpajakan|kewirausahaan/i,[1,-4,-5,11,-3,-2,2]],[/./,[1,9,6,-6,5,-2,-13]]];
 const KW=/^(ilmu|teknik|sastra|bahasa|pendidikan|dan|teknologi|sekolah|manajemen|sains|kebudayaan|rekayasa|studi)$/;
+const kataN=n=>n.toLowerCase().split(/[ ,()]+/).filter(z=>z.length>3),didik=o=>/^(Pendidikan|PGSD)/.test(o.n);
+// serumpun = berbagi kata inti di nama prodi. Prodi yang namanya cuma kata umum (misalnya Manajemen) dicocokkan utuh
+const serumpun=d=>{const s=kataN(d.n),w=s.filter(z=>!KW.test(z));return D.filter(o=>{if(o===d||didik(o)!==didik(d))return false;const t=kataN(o.n);return w.length?w.some(z=>t.includes(z)):s.length>0&&s.every(z=>t.includes(z))})};
+const subT=(d,u)=>{const q=(u-500)/SDm,ciri=CIRI.find(z=>z[0].test(d.n))[1];return SUB.map((_,i)=>500+q*SD[i]+Math.max(1,Math.abs(q))*ciri[i])};
 function target(){const d=by[P['hero-prodi']],k=kSnbp(d),r=tR(k),t=tT(k),u=cut(d)+25,x=avg(),m=num('p-tka',200,800);
 count($('tg-r'),r,f1);count($('tg-t'),t);count($('tg-u'),u);
 const beda=(v,g)=>v===null?'Isi skormu di bawah':Math.round(v)>=Math.round(g)?'Isianmu sudah mencapai':`Isianmu ${nf(v)}, kurang ${nf(Math.round(g)-Math.round(v))}`;
 const km=kMan(d);$('ket').innerHTML=[['SNBP',k,ASLI[d.id]?'data asli':'taksiran'],['SNBT',d.s/d.a*100,'kursi dan peminat'],['Mandiri',km[0],km[1]]].map(([n,v,t])=>`<li><span>${n} <small>${t}</small></span><b>${v===null?'–':f1(v)+'%'}</b></li>`).join('');
 $('tg-m').textContent='Mapel: '+namaMapel(mapel(d));$('tg-tk').textContent=`Kategori ${katT(t)}`;$('tg-uk').textContent=beda(x,u);
-const q=(u-500)/SDm,ciri=CIRI.find(z=>z[0].test(d.n))[1];$('tg-s').innerHTML=SUB.map(([n],i)=>{const v=500+q*SD[i]+Math.max(1,Math.abs(q))*ciri[i];return`<div><span>${n}</span><b>${f1(v)}</b><i><u ${mv('s'+i,`width:${Math.min(100,Math.max(4,(v-300)/5))}%`,'width:0')}></u></i></div>`}).join('');anim($('tg-s'));
-const w=d.n.toLowerCase().replace(/[(),]/g,'').split(' ').filter(z=>z.length>3&&!KW.test(z)),c0=cut(d),A=D.filter(o=>o!==d&&w.some(z=>o.n.toLowerCase().split(/[ ,()]+/).includes(z))).map(o=>({o,c:cut(o)})).filter(z=>z.c<c0-4).sort((a,b)=>b.c-a.c).slice(0,3);
+const V=subT(d,u);$('tg-s').innerHTML=SUB.map(([n],i)=>{const v=V[i];return`<div><span>${n}</span><b>${f1(v)}</b><i><u ${mv('s'+i,`width:${Math.min(100,Math.max(4,(v-300)/5))}%`,'width:0')}></u></i></div>`}).join('');anim($('tg-s'));
+const c0=cut(d),A=serumpun(d).map(o=>({o,c:cut(o)})).filter(z=>z.c<c0-4).sort((a,b)=>b.c-a.c).slice(0,3);
 $('alt-w').hidden=!A.length;$('alt').innerHTML=A.map(({o,c})=>`<button type="button" data-go="${o.id}">${bdg(o.u)}<span>${o.n}<small>${o.u}, target UTBK ${nf(c+25)}</small></span></button>`).join('');
 $('tg-src').textContent=(RERATA[d.u]?`Target UTBK disesuaikan dengan skor peserta yang diterima di ${d.u} (rata-rata sekitar ${RERATA[d.u]}). `:`Skor peserta diterima di ${d.u} belum ada datanya, jadi target UTBK-nya lebih kasar. `)+(ASLI[d.id]?`Target SNBP memakai keketatan asli prodi ini (${fm(ASLI[d.id])}%).`:'Target SNBP memakai taksiran keketatan prodi.')}
 function buka(id){P['hero-prodi']=id;paint();hall();target();save();$('target').scrollIntoView()}
@@ -417,29 +429,40 @@ const mp=o=>{const L=kode(o).split(',').map(c=>{const V=idx(c).filter(i=>R[i].le
 $('p-isi').textContent=[all&&rp!==null?`${R.flat().length} nilai terisi, rata-rata rapor ${f1(rp)}.`:'','Mapel yang tidak kamu ambil biarkan kosong. Kalau semua mapel pendukungnya kosong, kami memakai rata-rata rapormu.'].filter(Boolean).join(' ');
 return[rp,mp]}
 
-function snbp(){const n=num('p-n',1,2000),r=num('p-rank',1,2000),[rp,mp]=rapor(),tk=num('p-tka',200,800),O=$('p-out');if([n,r,rp,tk].includes(null)){O.innerHTML='<div>Lengkapi nilai rapor, TKA, dan data sekolah untuk melihat hasil.</div>';return}
+// H menyimpan hitungan SNBP terakhir untuk dipakai pop-up
+let H=null;const ppS=v=>v<.01?'di bawah 1%':v>.8?'di atas 80%':`±${nf(v*100)}%`,stS=v=>v>=.5?['Peluang baik','good']:v>=.2?['Bersaing','mid']:['Berat','hard'];
+// shortcut: ditebak dari nama prodi, ganti kalau SNPMB sudah memuat daftar prodi wajib portofolio 2027
+const porto=o=>/\bSeni\b|Musik|Tari\b|[Oo]lahraga|Jasmani|^Desain|Film|Fotografi|Kepelatihan|Masase|Kriya|Teater/.test(o.n)&&!/Kuliner/.test(o.n)?'<p style="margin-top:8px">Prodi ini kemungkinan wajib portofolio. Cek lagi di <a href="https://snpmb.id" target="_blank" rel="noopener">snpmb.id</a>.</p>':'';
+const tahu=(j,t,p,b)=>`<div class="tahu"><h3>${j}</h3><p>${t}</p><button type="button" class="kecil" data-pop="${p}">${b}</button></div>`;
+function snbp(){H=null;const n=num('p-n',1,2000),r=num('p-rank',1,2000),[rp,mp]=rapor(),tk=num('p-tka',200,800),O=$('p-out');if([n,r,rp,tk].includes(null)){O.innerHTML='<div>Lengkapi nilai rapor, TKA, dan data sekolah untuk melihat hasil.</div>';return}
 const pc=+$('p-akr').value+ +$('p-er').value,q=Math.floor(n*pc/100);let h='';const kuota=`<div><h3>Kuota eligible: ${nf(q)} siswa</h3><p>Perkiraan ${pc}% dari ${nf(n)} siswa. Peringkatmu ${nf(r)}.</p></div>`;
 if(r>n){O.innerHTML=kuota+'<div>Peringkat tidak bisa lebih besar dari jumlah siswa. Periksa lagi isianmu.</div>';return}
 if(r>q){O.innerHTML=kuota+`<div><h3 class="hard">Di luar perkiraan kuota</h3><p>Peringkat ${nf(r)} terpaut ${nf(r-q)} dari batas. Kamu bisa naik bila siswa di atasmu mengundurkan diri atau TKA-nya tidak lengkap.</p></div><div><a class="btn" href="#snbt">Siapkan SNBT</a></div>`;return}
 const top=Math.max(...[1,2,3].map(poin)),zn=v=>jepit((v-89)/2.6,3),tks=num('p-tks',200,800),utbk=+$('p-utbk').value,pv=$('p-prov').value,
 z=[(zn(rp)+inv(1-Math.min(.99,Math.max(.01,(r-.5)/q))))/2,0,jepit((tk-540)/75,3),prestasi()],
 C=['p-a','p-b'].map(k=>{const o=tuju(k,P[k]);return o&&{k,o,p:PTN.find(p=>p.u===o.u)}}).filter(Boolean),
-pp=v=>v<.01?'di bawah 1%':v>.8?'di atas 80%':`±${nf(v*100)}%`,sel=v=>Math.abs(v)<.0005?'0%':(v>0?'+':'−')+f1(Math.abs(v)*100)+'%';
+sel=v=>Math.abs(v)<.0005?'0%':(v>0?'+':'−')+f1(Math.abs(v)*100)+'%';
+// g = nilai pengganti untuk mencoba "kalau naik sekian"
+const hit=(o,al,g={})=>{const kt=o.id?kSnbp(o):o.k,B=BOBOT[o.u]||UMUM,R=g.rp??rp,nm=g.nm??mp(o),Z=[(zn(R)+z[0]*2-zn(rp))/2,zn(nm??R),jepit(((g.tk??tk)-540)/75,3),z[3]],S=[{40:0,30:-.4,20:-.8}[$('p-akr').value],utbk,tks===null?0:jepit((tks-500)/250,.5),al];return{kt,B,nm,Z,S,v:kt>=100?1:peluang(kt,B,Z,S)}},al=k=>+$('p-al-'+k[2]).value;
+H={hit,al,C,rp,tk,pv,salah:C.length===2&&C.every(c=>c.p.p!==pv)};
+if(H.salah)h+=tahu('Kombinasi pilihan belum sah',`Kalau memilih dua prodi, salah satunya harus di PTN yang satu provinsi dengan sekolahmu (${pv}).`,'aturanS','Perbaiki pilihan');
+else if(C.length===2){const [a,b]=C.map(c=>hit(c.o,0).kt);if(b<a*.9)h+=tahu('Urutan pilihanmu terbalik?',`Pilihan 2 lebih ketat (${f1(b)}%) daripada pilihan 1 (${f1(a)}%).`,'tukar','Lihat risikonya')}
 for(const {k,o,p} of C){const kt=o.id?kSnbp(o):p.k,nama=o.id?`${o.n} ${o.u}`:o.n;if(kt>=100){h+=`<div><div class="rw">${bdg(o.u)}<h3>${nama}</h3></div><p>Kursi 2025 lebih banyak daripada peminatnya.</p></div>`;continue}
-const B=BOBOT[o.u]||UMUM,nm=mp(o);z[1]=zn(nm??rp);const sek=[{40:0,30:-.4,20:-.8}[$('p-akr').value],utbk,tks===null?0:jepit((tks-500)/250,.5),+$('p-al-'+k[2]).value],v=peluang(kt,B,z,sek),
-tanpa=i=>peluang(kt,B,z.map((x,j)=>j===i?0:x),sek),s=v>=.5?['Peluang baik','good']:v>=.2?['Bersaing','mid']:['Berat','hard'],
+const {B,nm,Z,S:sek,v}=hit(o,al(k)),
+tanpa=i=>peluang(kt,B,Z.map((x,j)=>j===i?0:x),sek),s=stS(v),
 L=[...['Rapor dan peringkat','Mapel pendukung','TKA','Prestasi'].map((t,i)=>[t,B.w[i]?sel(v-tanpa(i)):'tidak dibobot']),['Indeks sekolah',sel(v-peluang(kt,B,z,[0,0,0,0]))]];
-h+=`<div><div class="rw">${bdg(o.u)}<h3>${nama}</h3><span class="st ${s[1]}">${s[0]}</span></div><div class="big">${pp(v)}</div><p>perkiraan peluang lolosmu. Keketatan${o.id?' prodi':''} ${f1(kt)}%${o.id&&!ASLI[o.id]?' (taksiran)':''}.</p><div class="meter" aria-hidden="true"><i ${mv('pl'+k,`left:0;width:${v*100}%`,'left:0;width:0')}></i></div><p>Nilai mapel pendukungmu: ${nm===null?'belum diisi, memakai rata-rata rapor':f1(nm)}.</p><p style="margin-top:8px">Pengaruh tiap faktor ke peluangmu:</p><ul class="pts">${L.map(x=>`<li><span>${x[0]}</span><b>${x[1]}</b></li>`).join('')}</ul><p style="margin-top:12px"><b>Target aman: rapor ${f1(tR(kt))}${B.w[2]?`, TKA ${nf(tT(kt))}`:''}</b></p>${o.u==='ITS'&&k==='p-a'&&r<=3&&utbk===.7?'<p style="margin-top:8px">Pada SNBP 2023, ITS memprioritaskan peringkat 1–3 dari sekolah dengan peringkat UTBK 1–500 yang memilih ITS di pilihan pertama. Peluangmu bisa lebih besar dari angka ini.</p>':''}${o.u==='ITS'&&k==='p-a'&&top>=3.5?'<p style="margin-top:8px">ITS membuka Golden Ticket 2027 untuk prestasi tertentu, dan hanya berlaku di pilihan 1 SNBP. <a href="https://belajaritumemangasyik.com/2026/12/golden-ticket-its-2027-masuk-its-tanpa-tes.html" target="_blank" rel="noopener">Cek syaratnya</a></p>':''}${o.u==='ITB'&&top>=5.5?'<p style="margin-top:8px">Punya medali OSN? Unggah sertifikatnya saat mendaftar, karena ITB memberi pertimbangan khusus. Peluangmu bisa lebih besar dari angka ini. <a href="https://admission.itb.ac.id/sarjana/snbp" target="_blank" rel="noopener">Sumber</a></p>':''}</div>`}
-if(C.length===2&&C.every(c=>c.p.p!==pv))h+=`<div><h3 class="hard">Kombinasi pilihan belum sah</h3><p>Kalau memilih dua prodi, salah satunya harus di PTN yang satu provinsi dengan sekolahmu (${pv}).</p></div>`;
+h+=`<div><div class="rw">${bdg(o.u)}<h3>${nama}</h3><span class="st ${s[1]}" data-pop="bedahS:${k}">${s[0]}</span></div><div class="big" data-pop="bedahS:${k}">${ppS(v)}</div><p>perkiraan peluang lolosmu. Keketatan${o.id?' prodi':''} ${f1(kt)}%${o.id&&!ASLI[o.id]?' (taksiran)':''}.</p><div class="meter" aria-hidden="true"><i ${mv('pl'+k,`left:0;width:${v*100}%`,'left:0;width:0')}></i></div><p>Nilai mapel pendukungmu: ${nm===null?'belum diisi, memakai rata-rata rapor':f1(nm)}.</p><p style="margin-top:8px">Pengaruh tiap faktor ke peluangmu:</p><ul class="pts">${L.map(x=>`<li><span>${x[0]}</span><b>${x[1]}</b></li>`).join('')}</ul><p style="margin-top:12px"><b>Target aman: rapor ${f1(tR(kt))}${B.w[2]?`, TKA ${nf(tT(kt))}`:''}</b></p><div class="tbl"><button type="button" class="kecil" data-pop="bedahS:${k}">Kurang berapa?</button>${v<.5&&o.id?`<button type="button" class="kecil" data-pop="amanS:${k}">Cari opsi aman</button>`:''}</div>${o.id?porto(o):''}${o.u==='ITS'&&k==='p-a'&&r<=3&&utbk===.7?'<p style="margin-top:8px">Pada SNBP 2023, ITS memprioritaskan peringkat 1–3 dari sekolah dengan peringkat UTBK 1–500 yang memilih ITS di pilihan pertama. Peluangmu bisa lebih besar dari angka ini.</p>':''}${o.u==='ITS'&&k==='p-a'&&top>=3.5?'<p style="margin-top:8px">ITS membuka Golden Ticket 2027 untuk prestasi tertentu, dan hanya berlaku di pilihan 1 SNBP. <a href="https://belajaritumemangasyik.com/2026/12/golden-ticket-its-2027-masuk-its-tanpa-tes.html" target="_blank" rel="noopener">Cek syaratnya</a></p>':''}${o.u==='ITB'&&top>=5.5?'<p style="margin-top:8px">Punya medali OSN? Unggah sertifikatnya saat mendaftar, karena ITB memberi pertimbangan khusus. Peluangmu bisa lebih besar dari angka ini. <a href="https://admission.itb.ac.id/sarjana/snbp" target="_blank" rel="noopener">Sumber</a></p>':''}</div>`}
 O.innerHTML=h+kuota+'<div><small>Ini simulasi, bukan rumus resmi. Kampus tidak mengumumkan bobot dan indeks tiap sekolah, jadi pakai angkanya untuk membandingkan pilihan.</small></div>';anim(O)}
 
-let ring='';
+let ring='',salahT='';
 function snbt(){const x=avg();$('mode-all').setAttribute('aria-pressed',mode==='all');$('mode-one').setAttribute('aria-pressed',mode==='one');$('t-sub').hidden=mode!=='all';$('t-one').hidden=mode!=='one';
-if(x===null){cancelAnimationFrame($('t-avg')._r);$('t-avg').textContent='–';ring='';$('t-out').innerHTML='Lengkapi skor untuk melihat hasil.';return}count($('t-avg'),x);
+if(x===null){cancelAnimationFrame($('t-avg')._r);$('t-avg').textContent='–';ring='';salahT='';$('t-out').innerHTML='Lengkapi skor untuk melihat hasil.';return}count($('t-avg'),x);
 const L=[1,2,3,4].map(i=>by[P['t-'+i]]).filter(Boolean),s=num('t-ms',1,1e5),a=num('t-mp',1,1e6);if(s&&a)L.push({n:'Prodi isian sendiri',u:'',s,a});
 const pos=v=>Math.min(100,Math.max(0,(v-400)/4)),R=L.map(d=>{const c=cut(d);return{d,c,st:stat(x,c)}});
 ring=`Hasil PTN Satset, rata-rata skor ${nf(x)}\n`+R.map(({d,c,st})=>`- ${d.n} ${d.u}: ${st[0]} (perkiraan batas ${nf(c-25)}–${nf(c+25)})`).join('\n')+'\nPerkiraan, bukan jaminan kelulusan.';
-$('t-out').innerHTML=R.map(({d,c,st},i)=>`<div style="padding-top:18px"><div class="rw">${d.u?bdg(d.u):''}<h3>${d.n} ${d.u}</h3><span class="st ${st[1]}">${st[0]}</span></div><div class="meter" aria-hidden="true"><i ${mv('b'+i,`left:${pos(c-25)}%;width:${pos(c+25)-pos(c-25)}%`,'left:0;width:0')}></i><u ${mv('u'+i,`left:${pos(x)}%`,'left:0')}></u></div><p>Perkiraan batas ${nf(c-25)}–${nf(c+25)}. Keketatan ${f1(Math.min(100,d.s/d.a*100))}%: ${nf(d.s)} kursi untuk ${nf(d.a)} peminat.</p></div>`).join('');anim($('t-out'))}
+// jenjang: data kami hanya punya S1 dan D4, belum ada D3
+const pil=[1,2,3,4].map(i=>by[P['t-'+i]]).filter(Boolean),V=pil.filter(d=>/\(D4\)/.test(d.n)).length,salah=pil.length===4?'Empat pilihan wajib memuat paling banyak dua S1 dan minimal satu D3. Data D3 belum ada di sini, jadi kombinasi ini belum sah.':pil.length===3&&(!V||V===3)?(V?'Tiga pilihan vokasi wajib memuat minimal satu D3.':'Tiga pilihan wajib memuat minimal satu prodi vokasi (D4 atau D3).'):'';salahT=salah;
+$('t-out').innerHTML=(salah?tahu('Kombinasi pilihan belum sah',salah,'aturanT','Perbaiki pilihan'):'')+R.map(({d,c,st},i)=>`<div style="padding-top:18px"><div class="rw">${d.u?bdg(d.u):''}<h3>${d.n} ${d.u}</h3><span class="st ${st[1]}"${d.id?` data-pop="bedahT:${d.id}"`:''}>${st[0]}</span></div><div class="meter" aria-hidden="true"><i ${mv('b'+i,`left:${pos(c-25)}%;width:${pos(c+25)-pos(c-25)}%`,'left:0;width:0')}></i><u ${mv('u'+i,`left:${pos(x)}%`,'left:0')}></u></div><p>Perkiraan batas ${nf(c-25)}–${nf(c+25)}. Keketatan ${f1(Math.min(100,d.s/d.a*100))}%: ${nf(d.s)} kursi untuk ${nf(d.a)} peminat.</p>${d.id?`<div class="tbl"><button type="button" class="kecil" data-pop="bedahT:${d.id}">Kurang berapa?</button>${st[1]==='good'?'':`<button type="button" class="kecil" data-pop="amanT:${d.id}">Cari opsi aman</button>`}</div>${porto(d)}`:''}</div>`).join('');anim($('t-out'))}
 
 let lim=12,klim=12;
 function cari(from=0){const x=avg(),q=$('c-q').value.trim().toLowerCase(),u=$('c-ptn').value,s=$('c-st').value;$('c-skor').textContent=x===null?'belum lengkap':nf(x);if(x===null){$('c-out').innerHTML='';$('c-info').textContent='Lengkapi dulu skormu di tab SNBT.';$('c-more').hidden=true;return}
@@ -485,8 +508,8 @@ jadwal();setInterval(jadwal,3e4);
 // pasang sebagai aplikasi: Chrome dan Edge punya dialog sendiri, browser lain diberi langkahnya
 let ajak;addEventListener('beforeinstallprompt',e=>{e.preventDefault();ajak=e});addEventListener('appinstalled',()=>document.querySelectorAll('.unduh').forEach(b=>b.hidden=true));
 document.querySelectorAll('.unduh').forEach(b=>b.addEventListener('click',()=>{if(ajak){ajak.prompt();ajak=null;return}const u=navigator.userAgent,ios=/iPhone|iPad|iPod/.test(u)||/Macintosh/.test(u)&&navigator.maxTouchPoints>1;
-$('pasang-c').textContent=ios?'Buka website ini di Safari, tekan tombol Bagikan, lalu pilih Tambahkan ke Layar Utama.':/Android/.test(u)?'Buka menu titik tiga di browser, lalu pilih Instal aplikasi atau Tambahkan ke layar utama.':'Di Chrome atau Edge, klik ikon pasang di ujung kanan kolom alamat, atau buka menu browser lalu pilih Instal. Kalau sudah terpasang, buka dari daftar aplikasimu.';$('pasang').showModal()}));
-$('pasang').addEventListener('click',e=>{if(e.target===$('pasang'))$('pasang').close()});
+popup('Pasang PTN Satset','<p>'+(ios?'Buka website ini di Safari, tekan tombol Bagikan, lalu pilih Tambahkan ke Layar Utama.':/Android/.test(u)?'Buka menu titik tiga di browser, lalu pilih Instal aplikasi atau Tambahkan ke layar utama.':'Di Chrome atau Edge, klik ikon pasang di ujung kanan kolom alamat, atau buka menu browser lalu pilih Instal. Kalau sudah terpasang, buka dari daftar aplikasimu.')+'</p>'+aksi(['salinLink','Salin link website']))}));
+
 // musik orisinal, disusun di browser: piano jarang-jarang, lapisan hangat tipis, dan hujan; 8 birama, hening 2 birama, 8 birama, hening lagi
 const KETUK=.42,
 // tiap birama: [nada akor dari bawah], lalu melodi [nada, mulai di ketukan ke-0 sampai 7]
@@ -530,7 +553,51 @@ $('d-l').innerHTML=(OPT.includes(dk)&&P[dk]?'<button type="button" data-id="">Ko
 document.addEventListener('click',e=>{const b=e.target.closest('.pick');if(!b)return;dk=b.dataset.k;dc='';$('d-q').value='';$('d-t').textContent=isPtn()?'Pilih prodi atau kampus':'Pilih prodi';$('d-q').placeholder=isPtn()?'Nama prodi atau kampus':'Nama prodi, misalnya pertambangan';dlist();dlg.showModal();$('d-l').scrollTop=0});
 $('d-q').addEventListener('input',dlist);$('d-x').addEventListener('click',()=>dlg.close());dlg.addEventListener('click',e=>{if(e.target===dlg)dlg.close()});
 $('d-c').addEventListener('click',e=>{const b=e.target.closest('button');if(b){dc=b.dataset.u;const x=$('d-c').scrollLeft;dlist();$('d-c').scrollLeft=x}});
-$('d-l').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;P[dk]=b.dataset.id;if(dk==='g-prodi')isiHidup();dlg.close();paint();dk==='hero-prodi'?(hall(),target()):all();save()});
+$('d-l').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;P[dk]=b.dataset.id;if(dk==='g-prodi')isiHidup();dlg.close();paint();dk==='hero-prodi'?(hall(),target()):all();save();periksa(dk)});
+
+/* pop-up: satu wadah, satu yang terbuka. Tombol membawa data-pop="buka:argumen" atau data-ak="aksi:argumen" */
+const pop=$('pop'),aksi=(...L)=>`<div class="ak">${L.filter(Boolean).map(([a,t],i)=>`<button type="button" class="btn${i?' dua':''}" data-ak="${a}">${t}</button>`).join('')}</div>`;
+let asal='';
+function popup(j,isi){if(document.querySelector('dialog[open]'))return;$('pop-j').textContent=j;$('pop-i').innerHTML=isi;pop.showModal();$('pop-i').scrollTop=0;$('pop-j').focus({preventScroll:true})}
+const saran=(L,k,no)=>`<ul class="saran">${L.map(([o,t])=>`<li>${bdg(o.u)}<span>${o.n}<small>${t}</small></span><button type="button" class="kecil" data-ak="ganti:${k}|${o.id||o.n}">Pasang ke Pilihan ${no}</button></li>`).join('')}</ul>`;
+// pelanggaran aturan SNPMB langsung ditampilkan setelah pilihan atau provinsi diubah, sekali untuk tiap kombinasi
+const sudah=new Set(),periksa=k=>{const s=k[0]==='p',c=(s?['p-a','p-b']:['t-1','t-2','t-3','t-4']).map(i=>P[i]).join('|')+(s?$('p-prov').value:'');if(!(s?H?.salah:k[0]==='t'&&salahT)||sudah.has(c))return;sudah.add(c);asal=s?'aturanS':'aturanT';POP[asal]()};
+const provU=u=>PTN.find(p=>p.u===u).p,segar=()=>{paint();all();save()};
+const POP={
+aturanS(){if(!H)return;const {C,pv,hit}=H,pakai=C.map(c=>c.o),L=[...new Set(pakai.filter(o=>o.id).flatMap(serumpun))].filter(o=>provU(o.u)===pv&&!pakai.includes(o)).map(o=>[o,hit(o,0).v]).sort((a,b)=>b[1]-a[1]).slice(0,4).map(([o,v])=>[o,`${o.u}, perkiraan peluang ${ppS(v)}`]);
+if(!L.length)L.push(...PTN.filter(p=>p.p===pv).sort((a,b)=>b.s-a.s).slice(0,4).map(p=>[p,`${nf(p.s)} kursi SNBP`]));
+popup('Salah satu harus di '+pv,`<p>SNBP mewajibkan satu dari dua pilihanmu ada di provinsi sekolah. Kalau hanya memilih satu prodi, provinsinya bebas.</p>${L.length?`<p><b>Pengganti yang sesuai aturan:</b></p>${saran(L,'p-b',2)}`:`<p>Data kami belum punya PTN di ${pv}, jadi penggantinya belum bisa kami sarankan.</p>`}`+aksi(['hapusS:p-b','Hapus pilihan 2'],['hapusS:p-a','Hapus pilihan 1'],['ke:p-prov','Ganti provinsi sekolah']))},
+tukar(){if(!H||H.C.length<2)return;const [a,b]=H.C.map(c=>c.o),nm=o=>o.id?`${o.n} ${o.u}`:o.n;popup('Urutan pilihanmu terbalik?',`<p>Pilihan 2 baru diproses kalau kamu gagal di pilihan 1. Kalau lolos di <b>${nm(a)}</b>, kamu tidak akan dipertimbangkan di <b>${nm(b)}</b> yang lebih ketat.</p><p>Biarkan saja kalau pilihan 1 memang yang paling kamu mau.</p>`+aksi(['tukar','Tukar urutan'],['tutup','Biarkan']))},
+amanS(k){if(!H)return;const c=H.C.find(c=>c.k===k);if(!c)return;const v0=H.hit(c.o,H.al(k)).v,a=tuju('p-a',P['p-a']),dipakai=[P['p-a'],P['p-b']],sah=o=>[o.u,a.u].some(u=>provU(u)===H.pv);
+const L=serumpun(c.o).filter(o=>!dipakai.includes(o.id)&&sah(o)).map(o=>[o,H.hit(o,0).v]).filter(x=>x[1]>v0*1.2).sort((x,y)=>y[1]-x[1]).slice(0,5);
+popup('Opsi yang lebih aman',L.length?`<p>Serumpun dengan ${c.o.n} ${c.o.u} (${ppS(v0)}), dihitung dari nilaimu, dan sesuai aturan provinsi.</p>${saran(L.map(([o,v])=>[o,`${o.u}, perkiraan peluang ${ppS(v)}`]),'p-b',2)}`:`<p>Belum ada prodi serumpun yang lebih aman dan sesuai aturan provinsi di data kami.</p>`+aksi(['pilih:p-b','Cari sendiri untuk pilihan 2']))},
+bedahS(k){if(!H)return;const c=H.C.find(c=>c.k===k);if(!c)return;const {o}=c,al=H.al(k),x=H.hit(o,al),g=q=>H.hit(o,al,q).v,th=x.v<.2?.2:x.v<.5?.5:0,
+cari1=(f,a,z,s)=>{for(let v=a;v<=z+1e-9;v+=s)if(g(f(v))>=th)return v;return null},
+B=[['Rata-rata rapor',cari1(v=>({rp:v}),H.rp,100,.1),H.rp,f1],x.nm!==null&&['Nilai mapel pendukung',cari1(v=>({nm:v}),x.nm,100,.1),x.nm,f1],x.B.w[2]&&['Rata-rata TKA',cari1(v=>({tk:v}),H.tk,800,5),H.tk,nf]].filter(Boolean),
+E=[['Rapor naik 1 poin',g({rp:Math.min(100,H.rp+1)})-x.v],x.nm!==null&&['Mapel pendukung naik 1 poin',g({nm:Math.min(100,x.nm+1)})-x.v],x.B.w[2]&&['TKA naik 25 poin',g({tk:Math.min(800,H.tk+25)})-x.v]].filter(Boolean).sort((a,b)=>b[1]-a[1]);
+popup(`${o.id?o.n:''} ${o.u}`.trim(),`<p>Peluangmu sekarang <b>${ppS(x.v)}</b>, kategori ${stS(x.v)[0]}.</p>${th?`<p>Untuk naik ke <b>${th===.2?'Bersaing (20%)':'Peluang baik (50%)'}</b>${B.length>1?', pilih salah satu':', kamu butuh'}:</p><ul class="pts">${B.map(([n,v,a,f])=>`<li><span>${n}</span><b>${v===null?'belum cukup sendirian':`${f(a)} → ${f(v)}`}</b></li>`).join('')}</ul>`:''}<p style="margin-top:16px"><b>Paling berpengaruh:</b></p><ul class="pts" style="margin-top:4px">${E.map(([n,v])=>`<li><span>${n}</span><b>+${f1(Math.max(0,v*100))}%</b></li>`).join('')}</ul>${o.id&&mapel(o)?`<p>Mapel pendukungnya ${namaMapel(mapel(o))}.</p>`:''}<p><small class="dim">Dihitung dari rumus simulasi kami, bukan rumus kampus.</small></p>`+aksi(['ke:p-mode','Ubah nilaiku'],x.v<.5&&o.id&&['amanS:'+k,'Cari opsi aman']))},
+aturanT(){const J=[1,2,3,4].map(i=>[i,by[P['t-'+i]]]).filter(x=>x[1]),x=avg()??0,V=J.some(j=>/\(D4\)/.test(j[1].n)),L=J.length===3&&!V?[...new Set(J.flatMap(j=>serumpun(j[1])))].filter(o=>/\(D4\)/.test(o.n)).sort((a,b)=>Math.abs(cut(a)-x)-Math.abs(cut(b)-x)).slice(0,3):[];
+popup('Perbaiki pilihan SNBT',`<p>Satu atau dua pilihan bebas. Tiga pilihan wajib memuat vokasi, dan empat pilihan wajib memuat minimal satu D3.</p>${L.length?`<p><b>Ganti pilihan 3 dengan D4 serumpun:</b></p>${saran(L.map(o=>[o,`${o.u}, target UTBK ${nf(cut(o)+25)}`]),'t-3',3)}`:''}<p><b>Atau hapus satu pilihan:</b></p><ul class="saran">${J.map(([i,o])=>`<li>${bdg(o.u)}<span>${o.n}<small>${o.u}</small></span><button type="button" class="kecil" data-ak="hapusT:${i}">Hapus</button></li>`).join('')}</ul>`+(J.length===3&&!V?aksi(['cariD4','Cari prodi D4 lain']):''))},
+amanT(id){const d=by[id],x=avg(),i=[1,2,3,4].find(i=>P['t-'+i]===id);if(!d||x===null||!i)return;const no=Math.max(2,i),pakai=[1,2,3,4].map(i=>P['t-'+i]),U={good:0,mid:1,hard:2},L=serumpun(d).filter(o=>!pakai.includes(o.id)&&cut(o)<cut(d)-4).map(o=>[o,stat(x,cut(o))]).sort((a,b)=>U[a[1][1]]-U[b[1][1]]||cut(b[0])-cut(a[0])).slice(0,5);
+popup('Opsi yang lebih aman',L.length?`<p>Serumpun dengan ${d.n} ${d.u}, dibanding rata-rata skormu ${nf(x)}.</p>${saran(L.map(([o,s])=>[o,`${o.u}, target UTBK ${nf(cut(o)+25)}, ${s[0].toLowerCase()}`]),'t-'+no,no)}`:`<p>Belum ada prodi serumpun dengan batas skor lebih rendah di data kami.</p>`+aksi(['pilih:t-'+no,'Cari sendiri untuk pilihan '+no]))},
+bedahT(id){const d=by[id],x=avg();if(!d||x===null)return;const c=cut(d),T=subT(d,c+25),kr=c+25-x,S=mode==='all'?SUB.map(([n],i)=>[n,num('s-'+i,0,1200),T[i]]).filter(s=>s[2]-s[1]>=1).sort((a,b)=>(b[2]-b[1])-(a[2]-a[1])).slice(0,3):[];
+popup(`${d.n} ${d.u}`,`<p>Rata-rata skormu <b>${nf(x)}</b>, perkiraan batasnya ${nf(c-25)}–${nf(c+25)}.</p>${kr>0?`<ul class="pts">${x<c-25?`<li><span>Supaya Bersaing</span><b>kurang ${nf(Math.ceil(c-25-x))} poin</b></li>`:''}<li><span>Supaya Peluang baik</span><b>kurang ${nf(Math.ceil(kr))} poin</b></li></ul>`:'<p>Skormu sudah di atas batas atasnya. Pertahankan.</p>'}${S.length?`<p style="margin-top:16px"><b>Subtes yang paling tertinggal:</b></p><ul class="pts" style="margin-top:4px">${S.map(([n,a,t])=>`<li><span>${n}</span><b>${nf(a)} → ${nf(t)}</b></li>`).join('')}</ul>`:''}<p><small class="dim">Pembagian target per subtes adalah asumsi kami.</small></p>`+aksi(['ke:'+(mode==='all'?'s-0':'s-one'),'Ubah skorku'],x<c+25&&['amanT:'+id,'Cari opsi aman']))},
+awal(){popup('Selamat datang di PTN Satset',`<p>Angka peluang di sini hanya simulasi untuk menyusun strategi, bukan penentu lolos. 100% gratis, tanpa iklan dan tanpa akun.</p><p><b>Kamu mau lewat jalur apa?</b></p><div class="jl" role="radiogroup" aria-label="Jalur target">${[['snbp','SNBP'],['snbt','SNBT'],['jalur','Mandiri']].map(([v,t],i)=>`<label><input type="radio" name="aw-j" value="${v}"${i?'':' checked'}><span>${t}</span></label>`).join('')}</div><label class="full" for="aw-p">Provinsi sekolahmu<select id="aw-p"><option value="">Pilih provinsi</option>${[...$('p-prov').options].map(o=>o.value).sort().map(p=>`<option>${p}</option>`).join('')}</select></label>`+aksi(['mulai','Simpan dan mulai'],['tutup','Lewati dulu']))}
+};
+// aksi menutup pop-up dulu, lalu bekerja. Nama yang sama dengan POP berarti pindah ke pop-up itu
+const AK={tutup(){},mulai(){const t=AK.jalur,p=AK.prov;if(p){$('p-prov').value=p}segar();show(t);$('alat').scrollIntoView()},
+ganti(a){const [k,id]=a.split('|');P[k]=id;segar()},hapusS(k){if(k==='p-a'){P['p-a']=P['p-b'];$('p-al-a').value=$('p-al-b').value}P['p-b']='';segar()},
+tukar(){[P['p-a'],P['p-b']]=[P['p-b'],P['p-a']];const a=$('p-al-a').value;$('p-al-a').value=$('p-al-b').value;$('p-al-b').value=a;segar()},
+hapusT(i){const L=[1,2,3,4].filter(j=>j!==+i).map(j=>P['t-'+j]).filter(Boolean);[1,2,3,4].forEach((j,n)=>P['t-'+j]=L[n]||'');segar()},
+ke(id){const e=$(id);e.scrollIntoView({block:'center'});e.focus({preventScroll:true});asal=''},pilih(k){$$(`.pick[data-k="${k}"]`)[0].click();asal=''},cariD4(){AK.pilih('t-3');$('d-q').value='(D4)';dlist()},
+async salinLink(){try{await navigator.clipboard.writeText('https://ptnsatset.vercel.app/')}catch{}}};
+pop.addEventListener('click',e=>{if(e.target===pop)return pop.close();const b=e.target.closest('[data-ak]');if(!b)return;const s=b.dataset.ak,i=s.indexOf(':'),n=i<0?s:s.slice(0,i),a=i<0?'':s.slice(i+1);
+if(n==='mulai'){AK.jalur=document.querySelector('[name=aw-j]:checked').value;AK.prov=$('aw-p').value}
+pop.close();(AK[n]||POP[n])(a)});
+$('pop-x').addEventListener('click',()=>pop.close());
+document.addEventListener('click',e=>{const b=e.target.closest('[data-pop]');if(!b)return;asal=b.dataset.pop;const i=asal.indexOf(':');POP[i<0?asal:asal.slice(0,i)](i<0?'':asal.slice(i+1))});
+// hasil digambar ulang setelah aksi, jadi fokus dikembalikan ke tombol yang setara kalau tombol asalnya sudah hilang
+pop.addEventListener('close',()=>setTimeout(()=>{if(document.activeElement===document.body&&asal)(document.querySelector(`button[data-pop="${asal}"]`)||$$('.panel:not([hidden]) .pick')[0])?.focus({preventScroll:true})}));
 
 /* salju, menu bawah, tombol hasil */
 $('salju').innerHTML=Array.from({length:44},(_,i)=>{const z=3+i*7%6;return`<i style="left:${(i*37.7)%100}%;width:${z}px;height:${z}px;opacity:${.45+i%5*.12};animation-duration:${7+i*13%9}s;animation-delay:-${i*17%16}s"></i>`}).join('');
@@ -548,15 +615,17 @@ document.addEventListener('click',e=>{const a=e.target.closest('a[href^="#"]');i
 addEventListener('hashchange',route);
 
 const all=()=>{target();jalur();snbp();snbt();lim=12;cari();gap()};
-document.querySelector('main').addEventListener('input',e=>{const i=e.target.id;if(i.startsWith('c-')){lim=12;cari()}else if(i.startsWith('k-')){klim=12;kampus()}else if(i[0]==='j')jalur();else if(i.startsWith('p-'))snbp();else if(i.startsWith('g-'))gap();else{target();snbt();lim=12;cari();gap()}save()});
+document.querySelector('main').addEventListener('input',e=>{const i=e.target.id;if(i.startsWith('c-')){lim=12;cari()}else if(i.startsWith('k-')){klim=12;kampus()}else if(i[0]==='j')jalur();else if(i.startsWith('p-')){snbp();if(i==='p-prov')periksa(i)}else if(i.startsWith('g-'))gap();else{target();snbt();lim=12;cari();gap()}save()});
 $('p-mpc').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const i=+b.dataset.i,M=pilihMP();$('p-mp').value=(M.includes(i)?M.filter(x=>x!==i):[...M,i]).join();snbp();save()});
 $('c-more').addEventListener('click',()=>{lim+=12;cari(lim-12)});$('k-more').addEventListener('click',()=>{klim+=12;kampus(klim-12)});
-$('k-out').addEventListener('click',e=>{const b=e.target.closest('[data-n]');if(!b)return;P['p-a']=b.dataset.n;if(P['p-b']===P['p-a'])P['p-b']='';paint();snbp();save();show('snbp');$('alat').scrollIntoView()});
+$('k-out').addEventListener('click',e=>{const b=e.target.closest('[data-n]');if(!b)return;P['p-a']=b.dataset.n;if(P['p-b']===P['p-a'])P['p-b']='';paint();snbp();save();show('snbp');$('alat').scrollIntoView();periksa('p-a')});
 [['mode-all','all'],['mode-one','one']].forEach(([i,m])=>$(i).addEventListener('click',()=>{mode=m;all();save()}));
 $('salin').addEventListener('click',async()=>{const b=$('salin');try{if(!ring)throw 0;await navigator.clipboard.writeText(ring);b.textContent='Tersalin'}catch{b.textContent=ring?'Gagal menyalin':'Skor belum lengkap'}setTimeout(()=>b.textContent='Salin hasil',1800)});
 const draw=()=>{if(!$('g-us').value)isiHidup();uang.forEach(tulisRp);paint();all();kampus();hall()};
 try{restore(JSON.parse(localStorage.getItem(KEY)||'{}'))}catch{}
 show('jalur');draw();route();
+// sapaan hanya untuk kunjungan pertama; pengunjung lama sudah punya isian tersimpan
+try{if(!localStorage.getItem('ptnsatset-awal')){localStorage.setItem('ptnsatset-awal','1');if(!localStorage.getItem(KEY))POP.awal()}}catch{}
 const hallRO=new ResizeObserver(hall);hallRO.observe($('hall'));
 const hot=window.claude?.hot;hot?.snapshot?.(()=>({f:state()}));hot?.ready?.(d=>{if(d?.f){restore(d.f);draw()}});
 }
