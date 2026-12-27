@@ -6,6 +6,7 @@ Website untuk melihat target nilai dan peluang masuk PTN 2027 lewat SNBP, SNBT, 
 
 - `index.html`: tampilan dan rumus perhitungan
 - `data.js`: data prodi, kampus, dan daftar logo
+- `sekolah.js`: Top 1000 Sekolah berdasarkan UTBK 2022 (LTMPT), dimuat saat bagian Sekolah dibuka
 - `kalibrasi.py`: uji rumus target UTBK ke 57 prodi dan rerata 50 prodi Unesa
 - `cek-snbp.js`: uji rumus persentase SNBP (`node cek-snbp.js`)
 - `cek-jadwal.js`: uji pita pengumuman otomatis (`node cek-jadwal.js`)
