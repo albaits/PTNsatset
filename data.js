@@ -1,5 +1,5 @@
 // PTN Satset: data persaingan. Sumber lengkap ada di bagian Sumber data pada index.html
-// PRODI: prodi|kursi SNBT 2026|peminat SNBT 2025 (SNPMB lewat pintarly.id; UNS, UPNVJ, UNJ, UPI, Unnes, Unesa lewat kampusimpian.com; Polnep lewat analitica.id)
+// PRODI: prodi|kursi SNBT 2026|peminat SNBT 2025|keketatan SNBP % (kalau tidak ada di KETAT) (SNPMB lewat pintarly.id; UNS, UPNVJ, UNJ, UPI, Unnes, Unesa lewat kampusimpian.com; Polnep sampai Unipa lewat analitica.id)
 const PRODI={
 "UI":`Ilmu Hubungan Internasional|18|1281
 Kriminologi|23|1583
@@ -1106,10 +1106,2897 @@ Teknologi Informasi (Sukamara) (D3)|24|8
 Teknik Sipil (Kapuas Hulu) (D3)|60|11
 Teknologi Budidaya Perikanan (Kapuas Hulu) (D3)|17|6
 Budi Daya Ikan (Sukamara) (D3)|16|2
-Akuntansi Sektor Publik (Sukamara) (D4)|39|2`};
+Akuntansi Sektor Publik (Sukamara) (D4)|39|2`,
+"USK":`Akuntansi Perpajakan (D4)|33|1648|27.59
+Manajemen Perusahaan (D3)|23|991|60
+Farmasi|32|1406|2.06
+Manajemen Informatika (D3)|38|1539|99
+Keuangan dan Perbankan (D3)|31|1194|50
+Informatika|42|1295|3.75
+Kesehatan Hewan (D3)|13|446|64.29
+Pendidikan Dokter Gigi|35|969|4.52
+Psikologi|29|700|4.41
+Teknik Pertambangan|42|966|5.44
+Sekretari (D3)|19|402|63.16
+Akuntansi (D3)|44|981|99
+Pendidikan Dokter|88|1882|6.54
+Teknik Mesin (D3)|17|368|80
+Bimbingan Konseling|56|1071|4.09
+Teknik Sipil (D3)|43|848|99
+Manajemen|70|1306|6.47
+Teknik Komputer|60|891|6.74
+Teknik Listrik (D3)|24|304|66.67
+Manajemen Agribisnis (D3)|57|826|99
+Teknik Industri|44|566|7.91
+Pendidikan Guru Sekolah Dasar|89|1066|6.41
+Akuntansi|71|863|8.38
+Ilmu Komunikasi|67|780|10.17
+Budidaya Peternakan (D3)|33|416|99
+Perencanaan Wilayah dan Kota|43|415|14.29
+Ilmu Keperawatan|136|1299|8.04
+Teknik Geologi|28|264|11.65
+Ilmu Hukum|203|1826|17.16
+Pendidikan Pancasila dan Kewarganegaraan|50|400|8.25
+Pendidikan Bahasa Inggris|58|471|11.16
+Pendidikan Bahasa Indonesia|59|453|9.43
+Teknik Sipil|100|736|16.31
+Ekonomi Pembangunan|56|397|15.14
+Teknik Mesin|44|311|12.77
+Ilmu Pemerintahan|71|450|16.72
+Agribisnis|58|379|13.79
+Statistika|42|262|13.33
+Pendidikan Kesejahteraan Keluarga|61|362|11.74
+Teknik Elektro|58|349|16.05
+Ekonomi Islam|62|321|18.97
+Pendidikan Guru PAUD|53|309|13.25
+Agroteknologi|43|248|14.29
+Pendidikan Dokter Hewan|89|488|21.56
+Pendidikan Biologi|44|224|13.28
+Pendidikan Sejarah|46|241|8.41
+Arsitektur|59|282|18.53
+Kehutanan|46|218|21.18
+Teknik Pertanian|55|268|17.57
+Pendidikan Matematika|43|186|12.12
+Teknik Geofisika|29|116|27.27
+Pendidikan Jasmani Kesehatan dan Rekreasi|76|312|20.27
+Teknologi Industri Hasil Perikanan|20|74|34.88
+Sosiologi|52|186|18.3
+Pendidikan Ekonomi|56|190|20.78
+Teknik Kimia|63|208|24
+Ilmu Politik|69|197|31.36
+Biologi|28|142|14.46
+Teknologi Pangan dan Hasil Pertanian|62|175|26.67
+Pendidikan Geografi|57|184|17.02
+Matematika|30|79|26.37
+Kimia|29|80|20
+Pendidikan Seni Drama Tari dan Musik|43|111|19.35
+Peternakan|58|141|35.2
+Ilmu Kelautan|62|153|31.58
+Ilmu Tanah|44|87|53.73
+Proteksi Tanaman|30|55|38.71
+Pemanfaatan Sumberdaya Perikanan|59|79|72
+Pendidikan Kimia|45|70|27.27
+Budidaya Perairan|70|100|63.16
+Fisika|33|45|82.76
+Pendidikan Fisika|47|53|37.89
+Agroteknologi (PSDKU Gayo Lues)|23|15|80
+Kehutanan (PSDKU Gayo Lues)|36|19|99
+Pendidikan Biologi (Pdsku Gayo Lues)|17|9|99
+Manajemen (PSDKU Gayo Lues)|44|10|99`,
+"Unimal":`Keperawatan (D3)|65|953|36.71
+Kedokteran|56|1230|5.94
+Psikologi|88|382|23.75
+Teknik Informatika|142|562|23.12
+Teknik Industri|110|379|34.06
+Pendidikan Bahasa Indonesia|102|258|25.52
+Administrasi Bisnis|77|210|28.41
+Sistem Informasi|84|203|37.88
+Manajemen|193|379|35.43
+Agribisnis|127|207|48.54
+Akuntansi|149|236|42.23
+Teknik Sipil|148|262|62.26
+Agroekoteknologi|144|229|54.3
+Teknik Elektro|98|151|60.98
+Pendidikan Matematika|59|89|38.71
+Ilmu Komunikasi|139|266|47.28
+Teknik Mesin|147|221|61.73
+Hukum|243|385|65.62
+Administrasi Publik|123|220|48.21
+Kewirausahaan|79|72|69.39
+Sosiologi|101|101|52.08
+Ekonomi Syariah|116|105|67.9
+Teknik Kimia|133|126|99
+Teknik Logistik|54|46|99
+Teknik Arsitektur|84|73|92.59
+Ilmu Kelautan|82|47|99
+Pendidikan Vokasional Teknik Mesin|52|21|99
+Teknik Material|82|44|99
+Antropologi|67|30|84.75
+Pendidikan Kimia|70|34|90.91
+Ilmu Ekonomi dan Studi Pembangunan|153|76|89.74
+Akuakultur|87|26|99
+Pendidikan Fisika|88|33|99
+Ilmu Politik|154|54|99`,
+"Unsam":`Pendidikan Pancasila dan Kewarganegaraan|12|134|7.32
+Informatika|73|358|19.15
+Pendidikan Guru Sekolah Dasar|143|578|15.83
+Pendidikan Bahasa Indonesia|51|164|21.24
+Teknik Industri|49|147|29.81
+Akuntansi|49|137|27.91
+Agroteknologi|52|136|31.58
+Biologi|12|33|30.77
+Agribisnis|68|167|34.29
+Pendidikan Matematika|12|25|18.18
+Pendidikan Jasmani|48|110|30.38
+Pendidikan Ilmu Pengetahuan Alam|12|29|31.58
+Ekonomi Manajemen|101|259|24.18
+Pendidikan Sejarah|37|66|22.54
+Pendidikan Bahasa Inggris|33|69|28.32
+Pendidikan Vokasional Seni Kuliner|12|30|25
+Hukum|109|205|43.44
+Ekonomi Pembangunan|41|62|60.38
+Teknik Sipil|66|116|55.56
+Teknik Mesin|49|83|61.11
+Pendidikan Biologi|38|49|33.03
+Kimia|14|15|48
+Pendidikan Geografi|51|63|43.24
+Pendidikan Fisika|19|13|44.44
+Pendidikan Kimia|15|13|54.55
+Akuakultur|25|29|64
+Fisika|23|9|99
+Geofisika|17|8|99
+Matematika|16|4|48`,
+"UTU":`Keselamatan dan Kesehatan Kerja|48|304|24.36
+Gizi|65|405|16.15
+Kesehatan Masyarakat|80|329|20
+Bisnis Digital|53|118|43.68
+Teknologi Informasi|63|179|32.21
+Teknik Industri|56|135|35.77
+Manajemen|84|191|33.68
+Sosiologi|67|112|48.48
+Agribisnis|67|104|60.76
+Ilmu Administrasi Negara|79|148|56.07
+Teknik Mesin|59|131|42.72
+Teknik Sipil|65|118|52
+Perikanan|41|50|75
+Akuntansi|79|125|47.24
+Ilmu Hukum|90|131|60.95
+Agroteknologi|64|60|68.66
+Ilmu Komunikasi|77|102|64.37
+Bahasa dan Kebudayaan Inggris|31|31|96
+Sumber Daya Akuatik|45|26|99
+Ilmu Kelautan|31|17|62.86
+Teknologi Hasil Pertanian|81|55|75
+Ekonomi Pembangunan|62|34|85
+Peternakan|44|29|85.71
+Akuakultur|49|17|99`,
+"USU":`Analis Farmasi dan Makanan (D3)|27|3220|8.76
+Administrasi Perpajakan (D3)|42|3950|11.87
+Teknik Informatika (D3)|46|3142|9.52
+Perbankan dan Keuangan (D4)|47|2589|13.18
+Administrasi Perkantoran Digital (D4)|34|1889|11.94
+Manajemen Bisnis Pariwisata (D4)|44|1727|9.66
+Ilmu Komunikasi|39|1359|2.44
+Ilmu Komputer|50|1654|2.09
+Gizi|33|1045|2.41
+Teknik Lingkungan|27|707|3.99
+Akuntansi Sektor Publik (D4)|45|1411|27.67
+Ilmu Administrasi Niaga|39|1208|2.69
+Teknik Industri|53|1570|2.84
+Bahasa Jepang (D3)|23|648|30.77
+Bahasa Inggris (D3)|50|1267|45.98
+Statistika (D4)|42|1117|17.39
+Teknologi Informasi|48|1253|3.18
+Farmasi|58|1662|2.28
+Kewirausahaan|24|441|4.69
+Ilmu Administrasi Negara|38|871|3.58
+Pendidikan Dokter Gigi|48|1098|4.09
+Teknik Sipil|49|1106|4.55
+Manajemen|80|1815|3.16
+Psikologi|84|1716|4.91
+Akuntansi|83|1754|3.7
+Teknik Elektro|46|874|5.5
+Teknik Mesin|49|1011|4.91
+Pendidikan Dokter|81|1633|4.35
+Ilmu dan Teknologi Pangan|33|666|4.11
+Kimia Terapan (D4)|35|616|78.05
+Keteknikan Pertanian|34|635|4.85
+Agribisnis|65|1153|4.79
+Sastra Jepang|18|293|7.27
+Ilmu Hukum|201|3123|7.64
+Ilmu Kesehatan Masyarakat|136|1966|5.79
+Arsitektur|32|467|5.71
+Ilmu Keperawatan|85|1064|4.88
+Teknik Kimia|39|521|4.9
+Kehutanan|69|816|10.38
+Metrologi dan Instrumentasi (D3)|48|518|99
+Ilmu Politik|41|469|9.17
+Ilmu Perpustakaan|32|396|8.37
+Ekonomi Pembangunan|58|670|8.33
+Agroekoteknologi|98|1147|6.37
+Sastra Cina|18|190|14.39
+Ilmu Kesejahteraan Sosial|39|420|8.52
+Manajemen Sumber Daya Perairan|34|305|10.78
+Sastra Inggris|79|702|10.92
+Teknologi Rekayasa Instrumentasi (D4)|42|412|88.89
+Antropologi Sosial|43|321|9.4
+Biologi|39|256|12.86
+Sosiologi|41|317|11.2
+Matematika|32|242|10.61
+Peternakan|58|450|13.41
+Kimia|33|211|13.25
+Sastra Indonesia|58|287|17.07
+Ilmu Sejarah|50|218|23.3
+Fisika|33|125|30.77
+Sastra Arab|57|97|43.48
+Etnomusikologi|34|53|90.91
+Sastra Daerah untuk Sastra Batak|43|28|99
+Sastra Daerah untuk Sastra Melayu|55|14|99`,
+"Unimed":`Teknik Mesin (D3)|85|1266|18.98
+Manajemen Konstruksi (D4)|107|1152|36.69
+Akuntansi|90|969|5.02
+Ilmu Komputer|100|1002|4.13
+Manajemen|102|1008|3.76
+Gizi|106|1048|5.09
+Hukum Bisnis|30|291|9.32
+Pendidikan Guru Sekolah Dasar|295|2528|4.94
+Bisnis Digital|80|607|9.42
+Pendidikan Bimbingan dan Konseling|148|1059|6.28
+Teknik Sipil|102|612|8.51
+Pendidikan Bahasa dan Sastra Indonesia|168|966|8.12
+Pendidikan Administrasi Perkantoran|79|406|6.43
+Pendidikan Teknologi Informatika dan Komputer|103|524|7.63
+Ilmu Ekonomi|79|378|8.65
+Pendidikan Tata Boga|92|461|8.58
+Teknik Elektro|94|457|9.18
+Pendidikan Tata Busana|92|413|7.9
+Kewirausahaan|79|340|9.85
+Pendidikan Tata Rias|106|440|9.36
+Pendidikan Ekonomi|78|295|9.49
+Pendidikan Pancasila dan Kewarganegaraan|126|485|10.86
+Pendidikan Bahasa Inggris|170|659|10.8
+Sastra Inggris|105|378|13.32
+Pendidikan Matematika|134|467|10.32
+Pendidikan Biologi|147|491|11.94
+Statistika|82|260|12.42
+Pendidikan Akuntansi|78|249|13.36
+Pendidikan Sejarah|125|362|12.63
+Pendidikan Jasmani, Kesehatan dan Rekreasi|235|677|19.02
+Arsitektur|82|208|12.5
+Biologi|122|294|18.73
+Pendidikan Kepelatihan Olahraga (Pko)|238|560|26.71
+Pendidikan Guru Anak Usia Dini|150|340|15.16
+Pendidikan Bisnis|81|179|13.18
+Pendidikan Geografi|123|285|13.96
+Pendidikan IPA|86|184|13.35
+Kimia|86|186|17.13
+Sastra Indonesia|104|220|18.68
+Pendidikan Antropologi|126|266|17.61
+Pendidikan Teknik Mesin|107|227|22.47
+Sains Informasi Geografi|30|66|17.86
+Matematika|92|183|16.55
+Pendidikan Teknik Elektro|92|162|30.46
+Fisika|67|104|32.67
+Pendidikan Bahasa Jerman|97|151|40.52
+Pendidikan Teknik Otomotif|104|147|26.98
+Pendidikan Musik|119|160|29.21
+Pendidikan Luar Sekolah (Pls)|87|103|33.33
+Pendidikan Fisika|139|166|25.94
+Pendidikan Kimia|180|217|23.87
+Ilmu Keolahragaan|156|185|41.85
+Pendidikan Tari|113|126|26.07
+Pendidikan Seni Rupa|79|86|32.26
+Pendidikan Teknik Bangunan|99|67|52.22
+Seni Pertunjukan|51|24|91.67
+Pendidikan Bahasa Perancis|109|39|99`,
+"Polmed":`Manajemen Bisnis (D4)|69|2518|8.86
+Teknik Komputer (D3)|71|2000|16.67
+Administrasi Bisnis (D3)|112|3079|17.74
+Teknik Sipil (D3)|72|1823|16.48
+Keuangan dan Perbankan (D3)|103|2459|25.35
+Akuntansi Keuangan Publik (D4)|58|1400|11.32
+Akuntansi (D3)|99|1860|26.95
+Teknologi Rekayasa Kimia Industri (D4)|25|457|23.33
+Manajemen Informatika (D3)|75|1232|25.66
+Teknik Mesin (D3)|94|1578|14.66
+Teknik Listrik (D3)|48|709|18.03
+Keuangan dan Perbankan Syariah (D4)|39|527|21.52
+Teknik Rekayasa Perangkat Lunak (D4)|60|716|17.44
+Teknik Telekomunikasi (D3)|53|580|36.59
+Teknik Perancangan Jalan dan Jembatan (D4)|51|531|23.12
+Teknologi Rekayasa Energi Terbarukan (D4)|25|236|32.86
+Meeting, Incentive, Convention, Exhibition (D4)|42|365|31.25
+Teknik Konversi Energi (D3)|52|461|67.16
+Teknologi Rekayasa Instalasi Listrik (D4)|24|229|25.3
+Teknologi Rekayasa Jaringan Telekomunikasi (D4)|50|413|21.33
+Elektronika (D3)|48|476|29.37
+Teknologi Rekayasa Otomasi (D4)|20|121|31.37
+Teknik Rekayasa Multimedia Grafis (D4)|60|497|21.58
+Manajemen Rekayasa Konstruksi Gedung (D4)|48|318|37.5
+Teknologi Rekayasa Manufaktur (D4)|26|155|69.7
+Teknologi Rekayasa Pengelasan dan Fabrikasi (D4)|26|125|27.06`,
+"Unand":`Administrasi Perkantoran (D3)|25|2252|9.43
+Perbankan dan Keuangan (D3)|47|1801|23.08
+Manajemen Pemasaran (D3)|35|1214|26.32
+Akuntansi (D3)|48|1703|21.77
+Farmasi|70|2024|2.84
+Kedokteran Gigi|30|1065|3.66
+Teknik Industri|51|1372|5.06
+Informatika|39|819|4.4
+Ilmu Biomedis|20|535|2.51
+Kedokteran|88|2074|4.77
+Administrasi Publik|47|866|6.64
+Kesehatan Masyarakat|75|1445|4.97
+Sistem Informasi|48|989|5.26
+Gizi|53|1027|4.24
+Keperawatan|66|1183|4.59
+Psikologi|52|888|6.16
+Arsitektur|14|252|6.5
+Teknik Sipil|71|1045|7.89
+Ilmu Komunikasi|62|963|8.01
+Kebidanan|35|551|3.75
+Manajemen|90|1329|7.12
+Teknik Mesin|60|884|10.8
+Kewirausahaan|20|290|12.62
+Teknik Lingkungan|64|899|7.38
+Teknik Komputer|50|662|5.99
+Akuntansi|91|1168|6.23
+Teknik Elektro|70|815|8
+Statistika dan Sains Data|21|204|8.15
+Hukum|227|2248|15.82
+Hubungan Internasional|46|453|10
+Teknologi Pangan dan Hasil Pertanian|50|463|13.86
+Agribisnis|83|668|17.7
+Ilmu Politik|47|266|22.84
+Ekonomi|65|489|14.47
+Teknologi Industri Pertanian|40|263|17.39
+Ekonomi Islam|21|128|27.27
+Agroteknologi|104|625|23.92
+Penyuluhan Pertanian|22|132|16.13
+Teknik Pertanian dan Biosistem|60|341|24.67
+Sosiologi|46|262|26.32
+Sastra Inggris|63|326|21.35
+Sastra Jepang|50|229|30.05
+Antropologi Sosial|43|199|23.39
+Manajemen (2 Payakumbuh)|48|225|23.67
+Kimia|50|226|16.33
+Biologi|51|204|19.61
+Ilmu Tanah|57|215|39.88
+Ekonomi Pembangunan (Payakumbuh)|41|160|28.57
+Peternakan|172|522|46.92
+Sastra Indonesia|49|137|40
+Matematika|50|126|24.24
+Agroekoteknologi|67|179|50.68
+Sejarah|66|129|63.16
+Peternakan ( Kampus II Payakumbuh)|60|131|57.97
+Proteksi Tanaman|79|175|38.96
+Fisika|50|80|51.55
+Sastra Minangkabau|59|65|89.74`,
+"UNP":`Teknik Pertambangan (D3)|32|3309|7.63
+Teknik Pertambangan (NK)|33|1950|2.48
+Informasi, Perpustakaan dan Kearsipan (D3)|38|2076|17.39
+Kedokteran|15|803|1.85
+Manajemen Pajak (D3)|51|2135|17.14
+Akuntansi (D3)|52|1798|24.49
+Teknik Sipil Bangunan Gedung (D3)|28|740|44.68
+Informatika|39|1271|3
+Tata Boga (D3)|54|1314|11.88
+Statistika (D3)|26|683|64
+Teknologi Kosmetik (D4)|13|325|29.03
+PGSD (Pendidikan Guru Sekolah Dasar)|140|3260|4.38
+Akuntansi (NK)|63|1019|6.04
+Manajemen (NK)|61|1408|3.99
+Manajemen Perdagangan (D3)|53|1226|30
+Teknik Mesin (D3)|42|827|27
+Keperawatan|40|1010|3.5
+Teknik Elektro Industri (NK) (D4)|41|852|22.73
+Teknik Elektro|25|556|6.43
+Teknik Geologi|24|632|4.58
+Keperawatan PSDKU Pariaman (D3)|98|1799|27.17
+Pariwisata|35|611|4.79
+Teknik Sipil|52|947|7.09
+Tata Busana (D3)|37|567|15.58
+Teknik Mesin (NK)|37|657|7.42
+Ilmu Hukum|45|906|4.82
+Bisnis Digital|42|843|6.01
+Ilmu Komunikasi|43|899|4.31
+Manajemen Perhotelan (NK) (D4)|81|1478|17.19
+Teknik Otomotif (D3)|36|503|18.6
+Psikologi|86|1215|7.53
+Penginderaan Jauh dan Sistem Informasi Geografis (D4)|33|506|32.88
+Animasi (D4)|22|382|15.46
+Teknik Pertambangan (Kabupaten Sawahlunto) (D3)|30|383|32.79
+Pendidikan Tata Rias dan Kecantikan (D4)|76|1079|18.09
+Teknik Listrik (D3)|33|413|42.11
+Kedokteran Hewan|24|318|8.43
+Teknologi Rekayasa Sistem Elektronika (D4)|33|358|55.81
+Ilmu Administrasi Negara (NK)|77|1181|6.6
+Bimbingan dan Konseling|78|1002|6.83
+Pendidikan Teknik Informatika|41|436|8.55
+Pendidikan Agama Islam|58|542|7.29
+Perpustakaan dan Ilmu Informasi|44|426|10.34
+Pendidikan Pancasila dan Kewarganegaraan|58|465|8.7
+Pendidikan Bahasa dan Sastra Indonesia|93|801|8.76
+Ekonomi Pembangunan (NK)|56|447|12.5
+Pendidikan Guru Sekolah Dasar - PSDKU Sawahlunto|33|192|9.22
+Manajemen Bisnis Syariah|39|265|12.74
+Ilmu Lingkungan|34|209|24.74
+Pendidikan Biologi|61|369|9.93
+Pendidikan Bahasa Inggris|72|464|9.67
+Statistika (NK)|36|194|10.84
+Sastra Inggris|49|269|16.22
+Pendidikan Sosiologi|81|459|12.27
+Pendidikan Matematika|66|318|11.09
+Pendidikan Vokasional Desain Fashion|33|178|12.97
+Pendidikan Ilmu Pengetahuan Sosial (Pips)|65|307|19.4
+Desain Komunikasi Visual|57|304|15.69
+Administrasi Pendidikan|103|525|14.57
+Pendidikan Vokasional Seni Kuliner|32|171|17.91
+Pendidikan Sejarah|63|275|14.63
+Pendidikan Guru Anak Usia Dini|83|412|15.2
+Tata Boga PSDKU Payakumbuh (D3)|19|88|85.71
+Pendidikan Ekonomi|76|352|14.21
+Pendidikan Jasmani, Kesehatan, dan Rekreasi|169|739|22.35
+Pendidikan Ilmu Pengetahuan Alam|61|268|16.25
+Pendidikan Kepelatihan Olahraga|134|550|34.91
+Ekonomi dan Keuangan Islam|28|120|22.83
+Pendidikan Geografi|48|207|12.5
+Geografi (NK)|51|195|20.69
+Pendidikan Teknik Otomotif|45|189|21.71
+Antropologi|29|113|29.58
+Pendidikan Kesejahteraan Keluarga|50|177|15.93
+Ilmu Aktuaria|28|96|21.65
+Pendidikan Bahasa Jepang|41|140|25.23
+Teknologi Pendidikan|54|182|23.46
+Pendidikan Teknik Mesin|45|144|34.88
+Pendidikan Luar Biasa|92|282|22.76
+Agribisnis (Kabupaten Sijunjung)|45|139|22.73
+Pendidikan Tari|31|88|18.55
+Biologi (NK)|60|179|24.46
+Pendidikan Teknik Elektro|48|113|44.59
+Manajemen Perhotelan PSDKU Payakumbuh (D4)|36|95|94.74
+Pendidikan Kimia|47|161|14.05
+Kimia (NK)|56|154|20.21
+Sastra Indonesia|52|137|31.86
+Agroteknologi (Kabupaten Sijunjung)|44|112|34.88
+Pendidikan Sendratasik|60|136|34.09
+Peternakan (Kabupaten Sijunjung)|28|52|42.86
+Matematika (NK)|44|86|25
+Pendidikan Teknik Elektronika|32|67|53.33
+Pendidikan Musik|29|52|40.38
+Pendidikan Fisika|59|122|26.42
+Ilmu Keolahragaan (NK)|77|153|65.85
+Pendidikan Teknik Bangunan|30|56|45.65
+Teknik Otomotif (Kabupaten Sawahlunto) (D3)|26|55|99
+Fisika (NK)|44|72|54.55
+Pendidikan Seni Rupa|53|59|72.22
+Pendidikan Guru Anak Usia Dini (2)|23|28|62.5
+Pendidikan Non Formal|77|70|78.95`,
+"PNP":`Teknik Alat Berat (D3)|32|1752|8.19
+Teknik Sipil (D3)|45|1490|15.53
+Teknik Komputer (D3)|24|991|14.41
+Bisnis Digital (D4)|24|955|11.54
+Akuntansi (D4)|48|1200|10.56
+Administrasi Bisnis (D3)|76|1869|17.7
+Akuntansi (D3)|49|852|27.48
+Manajemen Informatika (D3)|39|856|17.45
+Teknik Elektronika Industri (D4)|34|630|14.44
+Logistik Perdagangan Internasional (D4)|25|420|18.37
+Teknik Mesin (D3)|71|1165|16.35
+Teknik Manufaktur (D4)|24|340|18.48
+Perancangan Jalan dan Jembatan (D4)|23|364|20
+Teknik Telekomunikasi (D4)|34|463|21.67
+Manajemen Rekayasa Konstruksi (D4)|23|279|18.48
+Bahasa Inggris untuk Komunikasi Bisnis dan Profesional (D4)|36|332|40.91
+Destinasi Pariwisata (D4)|26|335|20
+Teknik Elektronika (D3)|46|552|30.63
+Teknologi Rekayasa Perangkat Lunak (D4)|47|533|21.38
+Teknik Listrik (D3)|47|508|24.82
+Teknik Telekomunikasi (D3)|54|402|51.52
+Bahasa Inggris (D3)|49|372|96.43
+Teknik Perencanaan Irigasi dan Rawa (D4)|26|164|36.96
+Teknologi Rekayasa Instalasi Listrik (D4)|35|218|25.74
+Rekayasa Perancangan Mekanik (D4)|23|146|42.5
+Usaha Perjalanan Wisata (D4)|38|268|31.03
+Animasi (D4)|24|125|40.48
+Sistem Informasi (Tanah Datar) (D3)|27|174|99
+Akuntansi (Kab Solok Selatan) (D3)|16|52|99
+Teknologi Sipil (Tanah Datar) (D3)|17|38|99
+Teknik Komputer (Kab Solok Selatan) (D3)|14|33|99
+Manajemen Informatika (Kab Pelalawan) (D3)|16|22|99
+Teknik Listrik (Kab Pelalawan) (D3)|19|21|99`,
+"Unri":`Teknologi Pulp dan Kertas (D3)|24|1072|11.18
+Manajemen Informatika (D3)|37|1454|30.38
+Perpajakan (D3)|51|1897|22.5
+Pendidikan Guru Sekolah Dasar|58|1589|1.98
+Teknik Sipil (D3)|38|1156|47.37
+Akuntansi (D3)|53|1553|46.75
+Teknik Informatika|51|1422|2.4
+Teknik Elektro (D3)|25|673|37.5
+Kedokteran|64|1695|3.35
+Bimbingan Konseling|33|719|2.66
+Teknik Kimia (D3)|37|774|56.25
+Teknik Lingkungan|36|770|3.91
+Ilmu Administrasi Bisnis|74|1327|3.83
+Teknik Mesin (D3)|25|661|25.71
+Teknik Mesin|47|697|4.9
+Usaha Perjalanan Wisata (D4)|61|924|18.18
+Teknik Sipil|49|802|4.39
+Sistem Informasi|67|936|5.03
+Ilmu Keperawatan|87|1333|3.6
+Ilmu Komunikasi|87|1165|5.33
+Agribisnis|51|670|4.85
+Teknik Kimia|44|479|5.24
+Teknik Elektro|49|586|6
+Pendidikan Bahasa dan Sastra Indonesia|50|588|4.27
+Ilmu Administrasi Publik|69|712|6.21
+Pendidikan Pancasila dan Kewarganegaraan|33|361|4.53
+Pendidikan Bahasa Inggris|50|510|5.53
+Pendidikan Biologi|32|328|5.02
+Akuntansi|127|1252|6.36
+Teknologi Industri Pertanian|34|350|6.12
+Manajemen|150|1467|5.96
+Kehutanan|50|438|9.07
+Agroteknologi|85|749|6.91
+Arsitektur|42|277|8.46
+Pendidikan Sejarah|32|270|5.8
+Kedokteran Hewan|21|272|6.05
+Ilmu Hukum|176|1312|10.73
+Pendidikan Jasmani Kesehatan dan Rekreasi|33|244|7.45
+Teknologi Hasil Pertanian|33|236|7.45
+Ilmu Pemerintahan|85|606|10.38
+Hubungan Internasional|80|459|12.93
+Penyuluhan Pertanian|17|99|14.46
+Pendidikan Ekonomi|49|285|9.21
+Statistika|36|201|10.67
+Pendidikan Kepelatihan Olahraga|32|177|11.65
+Pendidikan Matematika|32|261|5.24
+Ekonomi Pembangunan|67|322|12.44
+Ilmu Tanah|18|84|15.19
+Pendidikan Anak Usia Dini|35|155|9.8
+Pendidikan Kimia|32|138|10.81
+Sosiologi|79|323|12.72
+Pendidikan Bahasa Jepang|33|128|14.91
+Biologi|51|190|14.88
+Kimia|50|172|13.58
+Proteksi Tanaman|16|66|23.08
+Agrobisnis Perikanan|53|119|32.69
+Ilmu Kelautan|67|156|28.22
+Pendidikan Fisika|32|83|14.46
+Matematika|38|83|16.07
+Pendidikan Masyarakat|34|73|35.29
+Manajemen Sumberdaya Perairan|64|113|34.13
+Teknologi Hasil Perikanan|62|98|43
+Pemanfaatan Sumberdaya Perikanan|59|75|41.11
+Budidaya Perairan|75|103|40.62
+Fisika|51|65|33.03`,
+"UMRAH":`Kedokteran|20|353|8.65
+Teknik Industri|37|137|24.54
+Teknik Perkapalan|40|128|43.48
+Teknik Informatika|66|248|28.52
+Teknik Elektro|59|125|71.58
+Kewirausahaan|28|47|32.89
+Ilmu Hubungan Internasional|58|84|58.59
+Manajemen|69|243|17.69
+Ilmu Hukum|22|201|9.96
+Ilmu Administrasi Negara|90|158|24.27
+Ilmu Pemerintahan|71|116|39.68
+Bisnis Digital|69|108|58.14
+Akuntansi|63|183|23.01
+Sosiologi|50|60|51.55
+Ilmu Kelautan|57|50|94.12
+Pendidikan Biologi|49|52|76.92
+Kajian Film, Televisi, dan Media|68|48|99
+Pendidikan Bahasa Indonesia|73|101|59.06
+Pendidikan Bahasa Inggris|75|77|67.57
+Pendidikan Matematika|54|30|56.18
+Pendidikan Kimia|64|15|99
+Manajemen Sumberdaya Perairan|71|28|99
+Kimia|55|16|99
+Budi Daya Perairan|79|22|99
+Teknologi Hasil Perikanan|71|20|99
+Sosial Ekonomi Perikanan|85|15|99`,
+"Polibatam":`Teknologi Rekayasa Metalurgi (D4)|27|300|11.11
+Administrasi Bisnis Terapan (D4)|55|1046|3.35
+Teknik Informatika (D3)|54|845|10.91
+Logistik Perdagangan Internasional (D4)|56|837|4.74
+Akuntansi (D3)|43|650|13.29
+Teknik Mesin (D3)|43|613|9.35
+Rekayasa Keamanan Siber (D4)|27|331|8.2
+Teknik Elektronika Manufaktur (D3)|29|292|17.44
+Akuntansi Manajerial (D4)|55|587|5.85
+Teknologi Rekayasa Elektronika (D4)|28|272|7.32
+Teknologi Rekayasa Konstruksi Perkapalan (D4)|41|437|8.24
+Teknologi Rekayasa Pengelasan dan Fabrikasi (D4)|30|265|8.98
+Teknik Perawatan Pesawat Udara (D3)|44|370|29.63
+Teknik Mekatronika (D4)|41|324|7.69
+Teknologi Rekayasa Perangkat Lunak (D4)|42|251|10.65
+Teknologi Rekayasa Pembangkit Energi (D4)|27|159|11.36
+Teknik Instrumentasi (D3)|28|163|31.25
+Teknologi Geomatika (D3)|44|213|40.35
+Teknologi Rekayasa Multimedia (D4)|54|234|12.35
+Animasi (D4)|27|94|14.85
+Teknologi Rekayasa Robotika (D4)|41|136|25.84
+Teknologi Permainan (D4)|27|29|46.88`,
+"Unja":`Perpajakan (D3)|36|1047|43.48
+Agrobisnis (D3)|18|629|90.91
+Manajemen Pemerintahan (D4)|39|1009|37.74
+Kedokteran|67|1544|4.47
+Teknik Pertambangan|42|827|3.89
+Sistem Informasi|41|753|3.44
+Farmasi|40|867|2.63
+Akuntansi (D3)|38|797|71.43
+Keuangan Daerah (D4)|36|442|66.67
+Manajemen Pemasaran (D3)|41|633|64.52
+Informatika|37|438|4.81
+Teknologi Hasil Perikanan (D3)|20|217|99
+Kimia Industri (D3)|18|257|83.33
+Analis Kimia (D3)|20|222|71.43
+Pendidikan Guru Sekolah Dasar|89|831|4.28
+Psikologi|56|586|6.46
+Manajemen|96|828|5.27
+Bimbingan dan Konseling|61|446|7.54
+Teknik Geologi|42|259|14.62
+Kesehatan Hewan (D3)|56|446|99
+Bisnis Digital|48|299|11.89
+Teknik Elektro|30|174|12.06
+Teknik Pertanian|42|251|9.26
+Akuntansi|81|651|5.94
+Teknik Sipil|54|322|11.11
+Teknik Lingkungan|46|270|14.04
+Pendidikan Bahasa Inggris|61|304|11.44
+Ilmu Keperawatan|94|475|8.83
+Pendidikan Bahasa, Sastra Indonesia dan Daerah|75|345|11.51
+Ilmu Kesehatan Masyarakat|84|714|5.85
+Pendidikan Pancasila dan Kewarganegaraan|56|231|11.39
+Ilmu Hukum|246|1061|17.71
+Kehutanan|76|289|18.69
+Ilmu Pemerintahan|67|291|13.52
+Teknik Geofisika|27|83|27.27
+Kewirausahaan|49|157|18.12
+Agribisnis|130|422|18.96
+Pendidikan Olahraga dan Kesehatan|87|261|20.83
+Ilmu Ekonomi Pembangunan|90|322|15.77
+Administrasi Pendidikan|52|144|20.98
+Pendidikan Sejarah|56|144|15.31
+Pendidikan Biologi|70|192|20.41
+Pendidikan Ekonomi|61|157|16.51
+Pendidikan Kepelatihan Olahraga|44|99|32.05
+Teknik Kimia|53|130|24.6
+Pendidikan Guru PAUD|56|126|14.56
+Arkeologi|37|74|35.09
+Agroekoteknologi|139|339|28.52
+Pendidikan Matematika|69|157|17.78
+Teknologi Hasil Pertanian|58|125|25
+Pendidikan Kimia|40|71|32.84
+Teknologi Industri Pertanian|38|78|18.87
+Sastra Indonesia|43|73|29.41
+Pendidikan Fisika|38|63|27.16
+Ilmu Politik|62|114|32.04
+Biologi|47|88|32.89
+Ekonomi Islam|69|165|25.5
+Ilmu Sejarah|46|68|36.23
+Peternakan|140|196|40.11
+Seni Drama Tari dan Musik|29|34|37.78
+Pendidikan Bahasa Arab|49|51|44.64
+Matematika|47|63|33.75
+Kimia|46|51|43.1
+Pemanfaatan Sumberdaya Perikanan|89|60|99
+Fisika|37|12|90.91
+Seni Karawitan|14|1|99`,
+"Polsri":`Teknik Elektro (D4)|50|1492|4.7
+Manajemen Bisnis (D4)|66|1620|6.53
+Administrasi Bisnis (D3)|86|1707|16.45
+Teknologi Pangan (D3)|36|568|45.16
+Pemeliharaan Alat Berat (D3)|13|293|31.58
+Teknik Sipil (D3)|110|1591|14.1
+Teknik Mesin (D3)|86|1411|17.56
+Bisnis Digital (D4)|43|461|23.7
+Teknik Kimia (D3)|58|835|21.11
+Akuntansi Sektor Publik (D4)|73|865|23
+Manajemen Informatika (D4)|80|879|16.5
+Teknik Komputer (D3)|90|1051|24.62
+Teknologi Kimia Industri (D4)|63|689|17.98
+Bahasa Inggris untuk Komunikasi Bisnis dan Profesional (D4)|33|230|61.76
+Akuntansi (D3)|118|1101|28.77
+Teknik Elektronika (D3)|65|649|28.79
+Arsitektur Bangunan Gedung (D4)|27|214|45.28
+Teknik Mesin Produksi dan Perawatan (D4)|64|626|24.1
+Teknologi Informatika Multimedia Digital (D4)|51|504|21.05
+Teknik Listrik (D3)|66|540|20.88
+Manajemen Informatika (D3)|104|842|43.64
+Manajemen Agribisnis (D4)|31|245|71.79
+Bahasa Inggris (D3)|55|382|82.76
+Perancangan Jalan dan Jembatan (D4)|73|531|30
+Teknik Telekomunikasi (D4)|41|331|20
+Usaha Perjalanan Wisata (D4)|48|256|26.23
+Agribisnis Pangan (D4)|30|203|80
+Teknik Energi (D4)|62|385|28.87
+Teknik Telekomunikasi (D3)|68|374|52.05
+Teknologi Produksi Tanaman Perkebunan (D4)|41|157|95.56
+Teknologi Rekayasa Instalasi Listrik (D4)|30|73|51.22
+Teknik Mesin Produksi dan Perawatan PSDKU Siak (D4)|19|19|99
+Teknologi Akuakultur (D4)|20|20
+Teknik Kimia (Kab Siak) (D3)|24|21|99
+Akuntansi Sektor Publik PSDKU Siak (D4)|22|9|99`,
+"Unib":`Farmasi (D3)|47|1761|7.47
+Keperawatan (D3)|68|1623|4.04
+Akuntansi (D3)|59|1324|45.65
+Farmasi|40|780|2.9
+Kedokteran|40|893|3.37
+Laboratorium Sains (D3)|42|731|20
+Kebidanan (D3)|62|982|5.87
+Pendidikan Guru Sekolah Dasar|83|1061|3.13
+Bimbingan dan Konseling|41|502|3.7
+Informatika|61|639|4.75
+Ilmu Komunikasi|60|617|5.52
+Administrasi Publik|51|557|4.05
+Sistem Informasi|47|363|5.66
+Manajemen|104|852|4.86
+Teknik Sipil|60|461|7.55
+Pendidikan Bahasa Indonesia|37|424|3.18
+Pendidikan Jasmani|50|297|9.39
+Arsitektur|28|118|11.34
+Akuntansi|104|612|6.19
+Hukum|227|1166|11.7
+Agribisnis|67|303|9.74
+Pendidikan Guru Anak Usia Dini|45|193|8.14
+Teknik Mesin|53|220|12.58
+Perpustakaan dan Sains Informasi|38|156|10.95
+Teknik Elektro|51|206|13.25
+Pendidikan Biologi|41|161|8.25
+Agroekoteknologi|60|232|12.12
+Teknologi Industri Pertanian|62|234|10.3
+Pendidikan Bahasa Inggris|68|264|8.54
+Kehutanan|60|188|14.84
+Ilmu Lingkungan|33|78|20.31
+Statistika|40|126|11.03
+Kesejahteraan Sosial|45|128|13.39
+Ekonomi Pembangunan|61|204|10.91
+Ilmu Tanah|25|64|18.18
+Sosiologi|53|168|9.43
+Pendidikan IPA|40|123|10.53
+Pendidikan Matematika|50|148|10
+Ilmu Kelautan|43|115|21.33
+Jurnalistik|41|108|17.58
+Geofisika|41|89|16.49
+Biologi|49|84|19
+Peternakan|85|127|27.83
+Proteksi Tanaman|26|38|22.22
+Pendidikan Kimia|42|48|15.84
+Pendidikan Fisika|45|47|26.09
+Matematika|42|45|22.86
+Pendidikan Nonformal|41|47|34.78
+Kimia|50|37|35.85
+Fisika|42|29|42.11`,
+"UBB":`Kedokteran|20|433|4.35
+Keperawatan (D3)|42|578|10.94
+Teknik Pertambangan|33|280|10.34
+Teknologi Informasi|45|267|5.84
+Bisnis Digital|56|285|11.15
+Perencanaan Wilayah dan Kota|32|127|17.73
+Teknik Sipil|32|138|15.43
+Agroteknologi|42|155|17.88
+Manajemen|119|370|12.26
+Teknik Elektro|33|96|28.72
+Hukum|124|319|25.36
+Teknik Mesin|33|90|32.53
+Ekonomi|59|144|19.11
+Agribisnis|55|185|19.09
+Akuntansi|114|270|18
+Arsitektur|29|61|35.82
+Biologi|41|62|23.85
+Ilmu Kelautan|42|62|43.48
+Sosiologi|70|100|37.5
+Sastra Inggris|55|76|44.83
+Ilmu Politik|52|63|46.67
+Perikanan Tangkap|21|22|50
+Kimia|25|28|51.11
+Matematika|34|40|53.33
+Akuakultur|49|41|60.81
+Manajemen Sumberdaya Perairan|40|35|74.47
+Fisika|15|8|56.52`,
+"Unila":`Teknik Sipil (D3)|30|1135|54.55
+Administrasi Perkantoran (D3)|28|1476|16.48
+Hubungan Masyarakat (D3)|27|1145|45.45
+Manajemen Informatika (D3)|37|1095|20.83
+Perpustakaan (D3)|24|536|31.58
+Perpajakan (D3)|53|1519|20.83
+Farmasi|60|1348|2.56
+Gizi|20|745
+Keuangan dan Perbankan (D3)|57|1227|27.47
+Akuntansi (D3)|51|1269|31.25
+Teknik Mesin (D3)|28|564|57.14
+Pendidikan Kedokteran|101|1717|5.46
+Manajemen Pemasaran (D3)|56|1001|33.33
+Bimbingan dan Konseling|72|846|3.8
+Manajemen|111|1349|4.37
+Ilmu Komunikasi|100|1184|6.41
+Bisnis Digital|72|748|12.2
+Ilmu Komputer|60|707|4.64
+Teknologi Rekayasa Otomotif (D4)|20|227|69.23
+Teknik Survey dan Pemetaan (D3)|36|347|99
+Ilmu Administrasi Niaga|102|1009|7.06
+Akuntansi|110|1074|4.98
+Sistem Informasi|52|440|4.7
+Pendidikan Bahasa Indonesia|72|590|3.95
+Teknik Informatika|100|745|7.49
+Hukum|293|2448|16.48
+Pendidikan Bahasa Inggris|77|564|4.12
+PGSD|136|1257|7.92
+Pendidikan Pancasila dan Kewarganegaraan|65|421|5.27
+Teknik Lingkungan|55|372|12.74
+Agribisnis|80|511|6.76
+Ilmu Pemerintahan|101|644|15.79
+Pendidikan Biologi|54|356|7.74
+Ilmu Administrasi Negara|105|580|12
+Teknik Pertanian|77|339|16.39
+Teknik Geologi|51|235|14.12
+Teknik Sipil|110|590|12.22
+Pendidikan Ekonomi|53|321|9.82
+Teknologi Industri Pertanian|43|191|15.89
+Pendidikan Jasmani|67|334|11.64
+Pendidikan Bahasa Lampung|65|245|11.86
+Pendidikan Teknologi Informasi|52|219|11.27
+Pendidikan Matematika|50|277|8.16
+Peternakan|70|280|12.82
+Sosiologi|103|443|14.63
+Hubungan Internasional|105|422|20.41
+Pendidikan Sejarah|73|272|8.39
+Agroteknologi|79|318|11.41
+Teknologi Hasil Pertanian|50|186|20.27
+Ekonomi Pembangunan|101|366|14.71
+Pendidikan Geografi|61|207|8.87
+Teknik Mesin|88|316|18.26
+Kehutanan|99|354|17.14
+Teknik Elektro|110|382|20.77
+Arsitektur|62|179|16.76
+Pendidikan Kimia|60|136|10.96
+Budidaya Perairan|49|132|36.14
+Penyuluhan Pertanian|58|139|18.6
+Biologi|77|189|15.62
+Agronomi|56|132|22.06
+Teknik Geofisika|75|169|29.75
+Pendidikan Tari|42|102|20.13
+Ilmu Kelautan|59|106|15.38
+Ilmu Tanah|56|130|30.49
+Teknik Geodesi|62|133|37.97
+Teknik Kimia|83|172|27.61
+Biologi Terapan|53|108|25.21
+Pendidikan Anak Usia Dini|65|148|21.82
+Kimia|91|156|34.16
+Perbankan dan Keuangan PSDKU Lampung Tengah (D3)|94|144|99
+Sumberdaya Akuatik|32|56|58.14
+Proteksi Tanaman|71|109|25.42
+Nutrisi dan Teknologi Pakan Ternak|57|84|33.33
+Pendidikan Fisika|51|89|21.88
+Matematika|94|121|30.39
+Fisika|65|75|62.5
+Pendidikan Musik|50|39|79.55
+Ilmu Komputer PSDKU Way Kanan|36|27|99
+Akuntansi PSDKU Way Kanan (D3)|94|70|99
+Bahasa Perancis|36|37|56.25`,
+"Itera":`Teknik Pertambangan|125|1724|7.83
+Farmasi|119|1437|5.07
+Teknik Industri|114|1081|8.56
+Teknik Geologi|87|745|12.87
+Teknik Informatika|145|1195|8.06
+Teknik Perkeretaapian|55|447|15.31
+Rekayasa Minyak dan Gas|63|466|12.41
+Teknik Mesin|79|511|15.5
+Teknik Lingkungan|102|625|16.45
+Rekayasa Kosmetik|67|421|13.55
+Pariwisata|61|314|15.09
+Teknik Biomedis|89|531|12.94
+Teknologi Pangan|92|552|11.21
+Teknik Sipil|136|750|16.04
+Teknik Elektro|121|567|17.8
+Arsitektur|97|486|18.15
+Teknologi Industri Pertanian|94|315|25.76
+Teknik Telekomunikasi|66|219|21.02
+Perencanaan Wilayah dan Kota|140|436|27.92
+Teknik Kimia|101|319|21.95
+Teknik Geofisika|138|410|39.33
+Teknik Sistem Energi|69|191|37.23
+Teknik Material|83|233|37.93
+Sains Data|92|236|23.12
+Teknik Kelautan|67|170|29.73
+Desain Komunikasi Visual|79|213|26.83
+Biologi|71|159|25.93
+Kimia|61|128|35.35
+Sains Aktuaria|82|152|37.7
+Rekayasa Kehutanan|91|149|38.02
+Rekayasa Keolahragaan|46|79|56.52
+Teknik Biosistem|85|122|59.46
+Rekayasa Tata Kelola Air Terpadu|69|99|86.49
+Rekayasa Instrumentasi dan Automasi|73|111|82.22
+Teknik Geomatika|99|157|62.35
+Matematika|71|98|34.65
+Arsitektur Lanskap|65|98|48.61
+Sains Lingkungan Kelautan|48|57|68.42
+Teknik Fisika|66|68|62.26
+Sains Atmosfir dan Keplanetan|81|65|99
+Fisika|62|42|81.25`,
+"Untirta":`Kedokteran|28|818|2.54
+Keperawatan|54|787|2.11
+Manajemen Pemasaran (D3)|87|1447|25.68
+Gizi|47|619|3.34
+Administrasi Pajak (D3)|85|1295|23.46
+Perbankan dan Keuangan (D3)|87|1275|24.05
+Akuntansi (D3)|89|1115|30.4
+Teknik Industri|122|1192|4.83
+Informatika|97|852|3.74
+Teknik Metalurgi|70|770|5.46
+Teknologi Pangan|115|696|9.15
+Ilmu Komunikasi|201|1206|5.82
+Bimbingan dan Konseling|95|590|5.87
+Manajemen|186|1069|4.58
+Pendidikan Guru Sekolah Dasar|104|602|4.63
+Administrasi Publik|163|879|6.96
+Akuntansi|184|950|6.51
+Teknik Sipil|121|592|8.89
+Teknik Elektro|125|559|9.8
+Teknik Mesin|127|553|11.6
+Teknik Kimia|121|505|11.58
+Ilmu Pemerintahan|136|532|13.72
+Statistika|44|177|13.61
+Ekonomi Pembangunan|142|536|13.79
+Agribisnis|182|590|15.24
+Hukum|388|1144|17.01
+Pendidikan Bahasa Inggris|145|431|12.38
+Pendidikan Sosiologi|86|227|11.28
+Ilmu Kelautan|101|226|21.26
+Agroekoteknologi|200|502|18.83
+Ekonomi Syariah|142|331|18.42
+Ilmu Keolahragaan|45|96|12.99
+Pendidikan Sejarah|86|179|13.38
+Pendidikan Biologi|111|232|14.84
+Pendidikan Bahasa Indonesia|168|331|14.82
+Pendidikan Pancasila dan Kewarganegaraan|86|161|18.54
+Peternakan|99|177|25.73
+Pendidikan Vokasional Teknik Elektro|68|115|29.7
+Ilmu Perikanan|142|207|35.63
+Pendidikan Khusus|72|101|33.67
+Pendidikan Fisika|70|95|22.7
+Pendidikan Matematika|157|211|22.57
+Pendidikan Guru Anak Usia Dini|130|161|28.65
+Pendidikan Vokasional Teknik Mesin|69|93|39.51
+Pendidikan IPA|79|99|22.01
+Pendidikan Non Formal|86|91|38.38
+Pendidikan Kimia|104|100|24.86
+Pendidikan Seni Pertunjukan|67|43|37.97`,
+"UIN JKT":`Pendidikan Dokter|78|1080|4.61
+Farmasi|77|869|3.48
+Teknik Informatika|78|842|4.18
+Kesehatan Masyarakat|94|883|6.48
+Teknik Pertambangan|68|596|7.58
+Ilmu Keperawatan|80|707|3.77
+Sistem Informasi|93|817|5.75
+Manajemen|136|969|4.94
+Akuntansi|103|746|5.86
+Psikologi|186|1343|7.37
+Ilmu Ekonomi dan Studi Pembangunan|83|501|8.21
+Ilmu Hukum|103|592|9.76
+Ilmu Hubungan Internasional|91|527|9.47
+Bahasa dan Sastra Inggris|98|510|9.41
+Kesejahteraan Sosial|94|503|12.95
+Sosial Ekonomi Pertanian (Agribisnis)|78|409|12.02
+Jurnalistik|98|494|11.11
+Sosiologi|101|494|12.27
+Ilmu Perpustakaan|94|353|14.8
+Ilmu Politik|103|330|17.78
+Biologi|79|220|17.13
+Kimia|63|121|29.84
+Matematika|79|129|29.25
+Fisika|51|71|42.42
+Pendidikan Matematika|82|110|35.71
+Pendidikan Kimia|84|67|96.15`,
+"IPB":`Manajemen Industri Jasa Makanan dan Gizi (D4)|42|2456|8.76
+Komunikasi Digital dan Media (D4)|63|4727|6.1
+Teknik dan Manajemen Lingkungan (D4)|42|2360|9.52
+Kedokteran|15|826|1.4
+Manajemen Industri (D4)|42|2278|9.89
+Teknologi dan Manajemen Ternak (D4)|21|995|10.53
+Ekowisata (D4)|30|1360|9.52
+Kecerdasan Buatan|21|930|4.52
+Smart Agriculture|12|527|5.39
+Analisis Kimia (D4)|42|1784|11.45
+Teknologi Produksi dan Pengembangan Masyarakat Pertanian (D4)|21|889|10.57
+Ilmu Gizi|30|1229|3.42
+Teknik Sipil dan Lingkungan|30|1204|5.38
+Teknologi Pangan|39|1538|4.07
+Teknologi Rekayasa Perangkat Lunak (D4)|42|1638|8.82
+Akuntansi (D4)|84|3230|9.43
+Paramedik Veteriner (D4)|26|806|16.11
+Manajemen Agribisnis (D4)|84|3135|13.15
+Supervisor Jaminan Mutu Pangan (D4)|42|1511|9.74
+Sains Biomedis|15|499|4.5
+Teknologi Rekayasa Komputer (D4)|42|1366|10.28
+Ilmu Komputer|51|1532|4.99
+Teknologi dan Manajemen Produksi Perkebunan (D4)|32|961|14.43
+Komunikasi dan Pengembangan Masyarakat|53|1558|6.65
+Manajemen|39|1301|3.72
+Bisnis|72|1991|8.42
+Teknologi dan Manajemen Pembenihan Ikan (D4)|21|604|19.05
+Teknik Industri Pertanian|39|1038|5.9
+Statistika dan Sains Data|36|858|4.86
+Komunikasi Digital dan Media (Sukabumi) (D4)|41|858|17.48
+Manajemen Agribisnis (Sukabumi) (D4)|27|739|14.52
+Agribisnis|45|1171|6.73
+Aktuaria|29|501|6.43
+Ilmu Keluarga dan Konsumen|36|747|10.13
+Ekowisata (Sukabumi) (D4)|27|524|19.05
+Bioinformatika|15|284|10.99
+Ekonomi Sumberdaya dan Lingkungan|39|727|9.56
+Ekonomi Pembangunan|39|724|7.54
+Teknik Pertanian dan Biosistem|36|663|8.94
+Arsitektur Lanskap|30|537|9.62
+Teknologi dan Manajemen Ternak (Sukabumi) (D4)|21|372|25.69
+Konservasi Sumberdaya Hutan dan Ekowisata|42|705|11.72
+Ilmu Ekonomi Syariah|39|639|9.79
+Manajemen Sumberdaya Lahan|27|439|8.96
+Teknologi Hasil Ternak|30|477|13.11
+Biokimia|33|497|9.76
+Kedokteran Hewan|66|966|12.74
+Nutrisi dan Teknologi Pakan|48|681|12.67
+Silvikultur|33|445|13.02
+Manajemen Hutan|42|555|10.81
+Ilmu dan Teknologi Kelautan|39|511|12.94
+Meteorologi Terapan|30|393|11.73
+Teknologi Produksi Ternak|36|460|15.05
+Teknologi dan Manajemen Perikanan Tangkap|36|432|20.96
+Agronomi dan Hortikultura|68|809|10.9
+Manajemen Sumberdaya Perairan|30|348|15.15
+Teknologi dan Manajemen Pembenihan Ikan (Sukabumi) (D4)|21|242|35.44
+Teknologi Hasil Hutan|33|370|13.71
+Biologi|33|354|10.45
+Proteksi Tanaman|30|303|11.17
+Kimia|36|360|9.86
+Matematika|33|276|11.28
+Teknologi dan Manajemen Perikanan Budidaya|36|324|18.53
+Teknologi Hasil Perairan|30|260|17.65
+Fisika|36|211|18.18`,
+"Unsika":`Akuntansi (D3)|61|1155|30.38
+Teknik Mesin (D3)|35|712|26.67
+Informatika|40|573|5.85
+Kebidanan (D3)|32|721|9.93
+Farmasi|42|553|4.97
+Sistem Informasi|36|387|7.16
+Administrasi Rumah Sakit|44|399|9.37
+Teknik Industri|71|640|8.83
+Teknik Lingkungan|30|264|11.72
+Ilmu Komunikasi|80|664|9.21
+Gizi|40|370|8.2
+Teknik Sipil|32|227|13.22
+Teknik Mesin|50|326|11.42
+Manajemen|111|713|9.48
+Akuntansi|102|640|11.31
+Teknik Elektro|51|356|13.71
+Hubungan Internasional|42|203|14.62
+Teknik Kimia|30|146|16.13
+Agribisnis|65|295|20
+Ilmu Pemerintahan|73|314|18.57
+Pendidikan Masyarakat|44|178|20.1
+Agroteknologi|87|338|24.92
+Ilmu Hukum|135|516|20.49
+Pendidikan Bahasa dan Sastra Indonesia|77|266|17.99
+Pendidikan Bahasa Inggris|78|262|19.67
+Fisika|21|62|48.78
+Pendidikan Jasmani, Kesehatan dan Rekreasi|75|140|40.23
+Ilmu Keolahragaan|47|84|46.51
+Pendidikan Matematika|78|149|29.27`,
+"Unsil":`Perbankan dan Keuangan Digital (D4)|32|1355|16.55
+Perbankan dan Keuangan (D3)|114|1932|25.16
+Teknologi Pangan dan Hasil Pertanian|31|312|7.69
+Gizi|76|737|6.83
+Sistem Informasi|56|492|7.89
+Kesehatan Masyarakat|91|856|7.61
+Informatika|99|774|8.24
+Teknik Sipil|72|555|11.23
+Pendidikan Bahasa Indonesia|83|561|8.08
+Manajemen|174|1233|9.72
+Agroteknologi|74|466|13.55
+Teknik Elektro|54|299|15.51
+Agribisnis|98|530|14.02
+Akuntansi|148|715|12.21
+Pendidikan Bahasa Inggris|97|464|13.63
+Manajemen Mutu Halal|35|143|16.9
+Pendidikan Biologi|79|321|13.52
+Pendidikan Sejarah|95|356|15.47
+Ekonomi Pembangunan|144|558|18.26
+Pendidikan Geografi|79|270|16.28
+Ilmu Politik|106|358|20.33
+Pendidikan Masyarakat|79|261|18.35
+Pendidikan Ekonomi|79|260|17.26
+Pendidikan Matematika|83|271|14.29
+Pendidikan Jasmani|154|482|24.35
+Ekonomi Syariah|109|295|20.35
+Pendidikan Fisika|53|101|20.42`,
+"Polban":`Administrasi Bisnis (D3)|32|3208|4.47
+Teknik Informatika (D3)|32|2984|3.88
+Administrasi Bisnis (D4)|32|2187|1.68
+Manajemen Pemasaran (D3)|32|2117|6.95
+Keuangan dan Perbankan (D3)|40|1683|6.93
+Teknik Informatika (D4)|64|3092|2.08
+Akuntansi (D4)|32|1534|2.11
+Destinasi Pariwisata (D4)|33|1439|3.09
+Teknik Mesin (D3)|48|2165|3.38
+Analis Kimia (D3)|32|1434|4.39
+Usaha Perjalanan Wisata (D3)|32|1438|6.25
+Teknik Konstruksi Sipil (D3)|48|2051|4.82
+Akuntansi (D3)|48|2090|6.13
+Bahasa Inggris (D3)|49|1928|9.57
+Teknik Elektronika (D3)|33|1214|7.98
+Manajemen Pemasaran (D4)|33|999|3.24
+Akuntansi Managemen Pemerintahan (D4)|41|934|4.37
+Teknik Konversi Energi (D3)|32|927|7.93
+Teknik Perancangan dan Konstruksi Mesin (D4)|32|876|4.76
+Teknik Kimia (D3)|64|1781|6.37
+Teknik Perancangan Jalan dan Jembatan (D4)|32|861|4.76
+Teknik Konservasi Energi (D4)|32|797|5.6
+Teknik Telekomunikasi (D3)|32|796|8.18
+Teknik Elektronika (D4)|48|1186|3.24
+Teknik Aeronautika (D3)|38|905|8.67
+Manajemen Aset (D4)|48|1047|4.69
+Teknik Listrik (D3)|32|690|7.74
+Teknik Kimia Produksi Bersih (D4)|48|949|5.15
+Teknik Perawatan dan Perbaikan Gedung (D4)|32|548|5.99
+Keuangan Syariah (D4)|48|801|8.93
+Proses Manufaktur (D4)|32|501|5.8
+Teknik Otomasi Industri (D4)|48|687|6.8
+Teknik Konstruksi Gedung (D3)|48|665|12.82
+Teknik Pendingin dan Tata Udara (D3)|32|437|15.66
+Teknik Telekomunikasi Nirkabel (D4)|48|588|7.04
+Teknologi Pembangkit Tenaga Listrik (D4)|48|526|9.22
+Teknik Pendingin dan Tata Udara (D4)|32|297|9.63`,
+"PNJ":`Akuntansi (D3)|30|1917|4.27
+Teknik Informatika (D4)|45|2961|1.79
+Administrasi Bisnis (D3)|62|3487|4.8
+Akuntansi Keuangan (D4)|30|1421|1.94
+Keuangan dan Perbankan (D3)|30|1345|5.04
+Administrasi Bisnis Terapan (D4)|46|1968|1.98
+Keuangan dan Perbankan (D4)|30|994|3.08
+Manajemen Keuangan (D4)|30|953|3.08
+Konstruksi Sipil (D3)|45|1414|10.59
+Bahasa Inggris untuk Komunikasi Bisnis dan Profesional (D4)|45|1309|5.07
+Desain Grafis (D4)|41|1156|3.04
+Teknik Otomasi Listrik Industri (D4)|24|559|3.08
+Telekomunikasi (D3)|48|1141|12.05
+Keuangan dan Perbankan Syariah (D4)|30|665|5.41
+Teknik Mesin (D3)|60|1981|4.63
+Teknik Multimedia Digital (D4)|45|933|4.19
+Konstruksi Gedung (D3)|30|607|15
+Teknik Listrik (D3)|48|1002|8.4
+Elektronika Industri (D3)|50|963|11.05
+Teknologi Rekayasa Manufaktur (D4)|30|553|6.19
+Teknologi Rekayasa Pemeliharaan Alat Berat (D4)|36|682|5.05
+Teknik Konstruksi Gedung (D4)|45|810|5.75
+Teknologi Rekayasa Pembangkit Energi (D4)|30|513|7.45
+Teknologi Rekayasa Konversi Energi (D4)|36|590|6.73
+Usaha Jasa Konvensi, Perjalanan Insentif dan Pameran (D4)|55|748|7.22
+Teknik Perancangan Jalan dan Jembatan (D4)|30|464|7.5
+Broadband Multimedia (D4)|24|373|6.85
+Penerbitan (D3)|50|956|10.53
+Instrumentasi dan Kontrol Industri (D4)|24|333|5.52
+Teknik Multimedia dan Jaringan (D4)|45|610|4.26
+Teknologi Industri Cetak Kemasan (D4)|41|347|12.59
+Teknologi Rekayasa Cetak dan Grafis 3 Dimensi (D4)|29|160|18.75
+Teknik Mesin (Demak) (D3)|15|81|99
+Teknologi Rekayasa Manufaktur (Kota Pekalongan) (D4)|15|51|99
+Usaha Jasa Konvensi, Perjalanan Insentif, dan Pameran (Demak) (D4)|16|34|50`,
+"Unsoed":`Administrasi Bisnis (D3)|48|2531|8.31
+Administrasi Perkantoran (D3)|50|2112|12.46
+Akuntansi (D3)|50|1636|15.32
+Agribisnis (D3)|50|1692|39.67
+Kedokteran Gigi|28|826|3.33
+Bisnis Internasional (D3)|49|1334|25.71
+Pendidikan Dokter|70|1531|5.77
+Bahasa Inggris (D3)|57|1262|41.48
+Manajemen|56|1069|3.99
+Akuntansi|56|916|4.63
+Perencanaan Sumber Daya Lahan (D3)|55|820|80
+Farmasi|88|1397|5.51
+Keperawatan|87|1201|4.78
+Kesehatan Masyarakat|88|1236|6.98
+Teknik Industri|64|906|7.38
+Ilmu Komunikasi|92|1158|7.92
+Informatika|81|966|6.91
+Ilmu Gizi|89|1127|7.63
+Teknik Mesin|32|415|7.04
+Administrasi Publik|89|1075|7.96
+Teknik Geologi|82|916|10.93
+Teknik Komputer|32|396|6.19
+Teknologi Pangan|82|850|9.16
+Hukum|128|1353|12.6
+Bahasa Mandarin (D3)|60|712|76.71
+Ekonomi Pembangunan|56|574|7.97
+Teknik Sipil|80|811|10.1
+Budi Daya Ternak (D3)|119|990|89.32
+Pendidikan Bahasa Indonesia|65|574|7.14
+Teknik Elektro|82|665|11.61
+Sastra Inggris|64|525|10.32
+Agribisnis|84|607|12
+Pendidikan Ekonomi|40|319|8.29
+Sastra Jepang|64|465|14.95
+Pendidikan Bahasa Inggris|65|448|10.04
+Agroteknologi|120|839|15.93
+Budi Daya Ikan (D3)|66|533|99
+Hubungan Internasional|76|512|14.04
+Sosiologi|88|583|14.6
+Ilmu Politik|73|455|17.76
+Statistik|48|278|13.9
+Teknik Pertanian|83|479|13.39
+Peternakan|126|693|20.52
+Sastra Indonesia|64|361|15.34
+Biologi Terapan|32|164|22.54
+Pendidikan Jasmani|88|431|16.62
+Mikrobiologi|32|153|18.93
+Proteksi Tanaman|28|156|22.95
+Ilmu Kelautan|90|312|29.82
+Manajemen Sumberdaya Perairan|81|289|27.52
+Pendidikan Bahasa Jepang|54|163|28.74
+Akuakultur|82|267|26.91
+Kimia|89|298|27.41
+Biologi|124|346|31.17
+Matematika|91|254|26.75
+Fisika|89|185|58.67`,
+"Untidar":`Farmasi (D3)|41|2155|6.5
+Akuntansi Perpajakan (D4)|61|1269|10.1
+Akuntansi (D3)|75|1647|26.32
+Teknologi Rekayasa Perancangan Manufaktur (D4)|35|494|19.35
+Gizi|56|669|5.59
+Teknik Industri|44|473|4.55
+Teknologi Informasi|45|437|4.22
+Teknologi Pangan|53|481|6.77
+Ilmu Komunikasi|130|772|6.2
+Agribisnis|51|398|8.88
+Pariwisata|72|535|7.78
+Manajemen|120|802|5.39
+Teknik Sipil|89|493|9.09
+Ilmu Administrasi Negara|139|591|7.9
+Hukum|143|552|8.61
+Teknik Mesin|92|442|9.82
+Agroteknologi|78|408|10.87
+Pendidikan Bahasa dan Sastra Indonesia|123|533|6.85
+Akuntansi|122|596|6.11
+Peternakan|80|365|15.1
+Teknik Elektro|67|270|11.01
+Ekonomi Pembangunan|120|537|8.6
+Pendidikan Bahasa Inggris|121|342|10.99
+Teknik Mekatronika|44|121|18.18
+Pendidikan Matematika|96|209|10.92
+Pendidikan Biologi|72|211|9.45
+Pendidikan Ilmu Pengetahuan Alam|98|191|13.28
+Akuakultur|81|169|27.61`,
+"Polines":`Administrasi Bisnis (D3)|48|2300|11.36
+Teknik Informatika (D3)|46|1873|10.09
+Konstruksi Sipil (D3)|43|1482|14.68
+Manajemen Pemasaran (D3)|54|1530|17.56
+Administrasi Bisnis Terapan (D4)|50|1286|8.78
+Akuntansi (D3)|74|1971|16.93
+Keuangan dan Perbankan (D3)|50|1263|17.14
+Perancangan Jalan dan Jembatan (D4)|21|453|12.03
+Teknik Elektronika (D3)|44|864|14.75
+Teknik Mesin Produksi dan Perawatan (D4)|30|600|10.33
+Teknologi Rekayasa Komputer (D4)|32|632|10.67
+Teknik Mesin (D3)|80|1584|10.88
+Analisis Keuangan (D4)|49|906|13.48
+Manajemen Bisnis Internasional (D4)|53|864|12.16
+Teknologi Rekayasa Pembangkit Energi (D4)|30|486|13.92
+Teknik Listrik (D3)|41|661|16.38
+Komputerisasi Akuntansi (D4)|51|792|13.69
+Teknik Perawatan dan Perbaikan Gedung (D4)|32|503|11.16
+Konstruksi Gedung (D3)|44|646|24.43
+Teknik Konversi Energi (D3)|50|727|30
+Akuntansi Manajerial (D4)|51|694|13.14
+Teknik Telekomunikasi (D3)|43|555|30.21
+Teknik Telekomunikasi (D4)|50|607|13.85
+Teknologi Rekayasa Elektronika (D4)|42|424|14.16
+Teknologi Rekayasa Instalasi Listrik (D4)|30|290|14.29
+Perbankan Syariah (D4)|52|449|20.57`,
+"UNY":`Teknik Sipil (D4)|12|2085|5
+Teknik Mesin (D4)|13|1265|2.88
+Kedokteran|15|1419|1.78
+Administrasi Perkantoran (D4)|36|3482|5.71
+Promosi Kesehatan (D4)|12|981|8.39
+Teknik Elektro (D4)|12|978|6.72
+Akuntansi (D4)|37|2636|7.48
+Tata Boga (D4)|34|2394|2.63
+Mesin Otomotif (D4)|12|806|5.52
+Manajemen Pemasaran (D4)|37|2407|6.9
+Pengelolaan Usaha Rekreasi (D4)|13|724|14.12
+Ilmu Hukum|36|1706|3.85
+Arsitektur|12|534|3.45
+Psikologi|71|2651|3.48
+Akuntansi|49|1662|2.6
+Manajemen|78|2624|2.84
+Ilmu Komunikasi|59|1968|3.66
+Pariwisata|36|1346|2.91
+Pendidikan Teknik Informatika|26|782|4.42
+Teknologi Informasi|36|1156|3.9
+Tata Busana (D4)|24|824|4.37
+Teknik Industri|43|1223|3.65
+Administrasi Publik|50|1483|3.5
+Teknik Sipil|41|1168|4
+Tata Rias dan Kecantikan (D4)|36|1135|6.61
+Pendidikan Teknik Boga|29|708|3.51
+Teknik Elektro|24|680|3.35
+Bimbingan dan Konseling|36|930|4.19
+Pendidikan Guru Sekolah Dasar|78|1686|3.68
+Pengobatan Tradisional Indonesia (D4)|14|374|18.75
+Sastra Inggris|36|725|5.52
+Teknik Elektronika (D4)|24|480|13.45
+Pendidikan Teknik Busana|25|446|3.29
+Desain Komunikasi Visual|24|385|11.11
+Pendidikan Sosiologi|24|367|6.5
+Pendidikan Matematika|24|346|5.37
+Pendidikan Jasmani Kesehatan dan Rekreasi|60|837|7.42
+Manajemen Pendidikan|24|321|7.66
+Ilmu Sejarah|24|318|10.53
+Ilmu Politik|24|317|15.84
+Pendidikan Administrasi Perkantoran|36|471|7.36
+Statistika|24|313|6.75
+Teknik Manufaktur|24|321|10.88
+Pendidikan Kewarganegaraan|24|289|8.08
+Pendidikan Bahasa dan Sastra Indonesia|73|779|8.02
+Pendidikan Teknik Mesin|25|282|10.19
+Sastra Indonesia|36|396|9.92
+Pendidikan Biologi|29|284|8.56
+Kebijakan Pendidikan|24|257|12.21
+Pendidikan Geografi|25|252|7.48
+Pendidikan Guru PAUD|25|260|10.6
+Pendidikan Teknik Otomotif|30|247|9.5
+Pendidikan Bahasa Inggris|79|726|8.21
+Pendidikan Teknik Sipil dan Perencanaan|24|233|15.84
+Ilmu Keolahragaan|36|353|13.64
+Kimia|24|238|8.94
+Teknologi Pendidikan|24|228|12.6
+Biologi|24|246|8.79
+Pendidikan Kepelatihan Olahraga|60|546|11.4
+Pendidikan Ekonomi|41|317|11.54
+Matematika|24|208|9.58
+Pendidikan Luar Biasa|37|303|15.58
+Pendidikan IPS|33|275|12.36
+Pendidikan Akuntansi|36|315|10.62
+Pendidikan Jasmani Sekolah Dasar|37|293|12.77
+Pendidikan Sejarah|36|290|17.56
+Pendidikan Teknik Elektronika|12|90|21.05
+Pendidikan Kimia|24|157|10.67
+Pendidikan Bahasa Jerman|24|155|31.58
+Pendidikan Luar Sekolah|24|167|21.92
+Pendidikan Teknik Elektro|24|152|16.49
+Pendidikan IPA|36|214|21.3
+Pendidikan Seni Tari|24|165|15.38
+Pendidikan Bahasa Jawa|55|321|23.79
+Pendidikan Seni Rupa|24|121|22.86
+Pendidikan Seni Musik|24|136|22.86
+Pendidikan Teknik Mekatronika|25|103|23.53
+Fisika|26|108|23.53
+Pendidikan Fisika|24|101|21.43
+Pendidikan Bahasa Prancis|24|104|43.64
+Pendidikan Kriya|24|58|34.78`,
+"ISI YK":`Desain Komunikasi Visual|48|1421|3.99
+Produksi Film dan Televisi (D4)|14|389|15.28
+Desain Media (D4)|30|489|48.94
+Animasi (D4)|48|619|15.93
+Televisi dan Film|40|519|8.13
+Penyajian Musik (D4)|18|208|28.57
+Desain Produk|32|189|23.3
+Desain Interior|58|329|18.41
+Seni Tari|32|181|12.57
+Seni Rupa Murni|48|263|19.57
+Penciptaan Musik|18|100|31.82
+Fotografi|50|228|20.34
+Tata Kelola Seni|30|140|28.75
+Pendidikan Musik|36|160|20.93
+Seni Musik|51|182|29.92
+Desain Mode Kriya Batik (D4)|30|96|42.59
+Pendidikan Seni Drama, Tari, dan Musik|18|51|23.33
+Seni Teater|28|66|37.5
+Seni Pedalangan|7|13|62.5
+Konservasi Seni|16|28|52.38
+Kriya Seni|49|76|54.55
+Seni Karawitan|20|26|42.86
+Teater Musikal (D4)|13|19|99
+Etnomusikologi|20|25|71.43`,
+"UM":`Akuntansi (D4)|51|2479|10.1
+Manajemen Pemasaran (D4)|52|2519|9.81
+Kedokteran|16|745|2.65
+Keperawatan|18|762|1.38
+Tata Boga (D4)|44|1428|9.62
+Teknik Informatika|43|1396|3.26
+Gizi|32|755|3.46
+Teknik Industri|44|1026|5
+Perpustakaan Digital (D4)|41|880|32.38
+Teknologi Rekayasa dan Pemeliharaan Bangunan Sipil (D4)|48|872|22.58
+Ilmu Komunikasi|62|1263|4.27
+Teknik Mesin|44|851|7.58
+Teknik Lingkungan|27|458|11.33
+Teknik Sipil|54|846|7.84
+Bioteknologi|27|393|7.19
+Teknik Elektro|43|633|9.97
+Psikologi|132|2172|7.01
+Pariwisata|46|837|7.62
+Manajemen|111|1770|4.83
+Kebidanan|18|272|3.67
+Bahasa dan Sastra Inggris|48|614|8
+Hukum|67|984|8.56
+Kesehatan Masyarakat|131|1797|7.69
+Akuntansi|94|1240|5.92
+Arsitektur|34|332|10.78
+Teknologi Rekayasa Manufaktur (D4)|40|483|27.19
+Desain Komunikasi Visual|72|700|8.71
+Pendidikan Tata Boga|44|439|9.66
+Ekonomi dan Studi Pembangunan|69|644|10.12
+Teknologi Rekayasa Pembangkit Energi (D4)|37|375|42.68
+Teknologi Rekayasa Sistem Elektronika (D4)|39|386|26.05
+Bimbingan dan Konseling|71|731|9.06
+Pendidikan Administrasi Perkantoran|57|542|10.68
+Pendidikan Bahasa Inggris|56|577|8.44
+Pendidikan Teknik Informatika|47|351|13.13
+Pendidikan Tata Busana|46|344|11.41
+Pendidikan Guru Sekolah Dasar|146|1417|7.92
+Pendidikan Biologi|50|373|12.99
+Teknologi Rekayasa Otomotif (D4)|39|318|25.81
+Animasi (D4)|60|318|27.16
+Sejarah|37|220|23.03
+Pendidikan Bahasa, Sastra Indonesia dan Daerah|65|481|9.67
+Pendidikan Bahasa Mandarin|38|236|28.57
+Bahasa dan Sastra Indonesia|60|407|12.36
+Pendidikan Jasmani, Kesehatan, dan Rekreasi|91|552|15.64
+Biologi|47|299|11.38
+Ilmu Perpustakaan|51|310|18.15
+Geografi|62|358|14.98
+Pendidikan Sosiologi|70|427|12.56
+Pendidikan Ilmu Pengetahuan Sosial|59|299|15.73
+Pendidikan Bisnis|45|199|23.46
+Manajemen Pendidikan|84|431|16.95
+Pendidikan Kepelatihan Olahraga|69|349|16.82
+Pendidikan Ekonomi|59|315|12.57
+Pendidikan Akuntansi|48|259|16.53
+Kimia|61|298|16.89
+Pendidikan Bahasa Arab|85|350|21.75
+Pendidikan Pancasila dan Kewarganegaraan|83|349|15.42
+Pendidikan Ilmu Pengetahuan Alam|86|351|19.84
+Pendidikan Geografi|77|283|21.66
+Teknologi Pendidikan|72|257|21.6
+Pendidikan Khusus|62|222|30.05
+Sains Aktuaria|40|158|37.84
+Pendidikan Matematika|87|332|16.99
+Pendidikan Sejarah|84|262|24
+Ilmu Keolahragaan|62|240|27.32
+Pendidikan Teknik Otomotif|62|181|44
+Desain Mode (D4)|45|127|41.24
+Pendidikan Bahasa Jerman|46|163|33.87
+Pendidikan Teknik Elektro|44|151|33.87
+Matematika|81|221|21.97
+Pendidikan Seni Rupa|57|157|24.77
+Pendidikan Kimia|68|192|24.91
+Pendidikan Teknik Mesin|68|178|43.65
+Pendidikan Guru Anak Usia Dini|75|225|29.02
+Pendidikan Teknik Bangunan|59|143|42.11
+Pendidikan Seni Pertunjukan|58|116|38.41
+Pendidikan Fisika|82|121|45.24
+Fisika|90|123|44.71
+Pendidikan Nonformal|111|128|58.91`,
+"Unej":`Manajemen Perusahaan (D3)|35|1087|35.29
+Perpajakan (D3)|38|951|28.3
+Administrasi Keuangan (D3)|34|842|31.91
+Pendidikan Dokter|76|1706|5.07
+Akuntansi (D3)|38|870|37.97
+Keperawatan Kampus Lumajang (D3)|81|1808|17.66
+Teknik Pertambangan|32|577|5.9
+Pendidikan Dokter Gigi|76|1506|7.01
+Farmasi|76|1327|5.25
+Teknik Perminyakan|27|303|10.67
+Teknologi Rekayasa Konstruksi Bangunan Gedung (D4)|31|335|49.18
+Usaha Perjalanan Wisata (D3)|41|565|48.61
+Kesekretariatan (D3)|42|424|85.71
+Keperawatan (Kota Pasuruan) (D3)|81|871|25.97
+Gizi (Bondowoso)|45|462|8.63
+Teknik Lingkungan|32|340|11.68
+Ilmu Administrasi Bisnis|66|746|7.55
+Pendidikan Guru Sekolah Dasar|68|769|5.45
+Ilmu Keperawatan|75|1021|6.67
+Kesehatan Masyarakat|100|1018|9.98
+Sistem Informasi|53|462|11.63
+Teknologi Rekayasa Elektronika (D4)|30|249|50.85
+Informatika|52|484|11.8
+Manajemen|114|964|8.74
+Teknik Sipil|68|601|13.3
+Rekayasa Perancangan Mekanik (D4)|40|192|73.17
+Teknik Mesin|56|452|14.05
+Ilmu Administrasi Negara|64|507|11.93
+Teknologi Informasi|52|354|14.08
+Akuntansi|78|761|8.17
+Pendidikan Bahasa dan Sastra Indonesia|68|457|11.46
+Perencanaan Wilayah dan Kota|46|274|17.76
+Teknik Kimia|32|184|11.96
+Agribisnis|57|462|11.97
+Teknik Elektro|56|360|15.44
+Ilmu Hukum|184|1036|18.52
+Sastra Inggris|48|264|13.43
+Hubungan Internasional|65|349|19.31
+Ilmu Kesejahteraan Sosial|64|342|23.81
+Ekonomi Syariah|49|254|16.03
+Sosiologi|65|321|21.57
+Televisi dan Film|50|253|15.93
+Pendidikan Bahasa Inggris|67|333|14.67
+Teknik Konstruksi Perkapalan|34|119|40.3
+Ekonomi Pembangunan|85|416|18.57
+Peternakan (Bondowoso)|50|193|22.15
+Pendidikan Geografi|49|206|17.17
+Pendidikan Ekonomi|67|280|16.23
+Agroteknologi|82|344|18.81
+Teknologi Hasil Pertanian|60|251|22.73
+Teknologi Industri Pertanian|58|229|28.41
+Pendidikan Biologi|67|261|18.52
+Pendidikan Sejarah|49|186|20.2
+Teknik Pertanian|62|254|30.67
+Ilmu Pertanian (Bondowoso)|52|177|39.13
+Pendidikan Guru Sekolah Dasar (Bondowoso)|51|198|20.1
+Ilmu Tanah|34|129|42.25
+Sastra Indonesia|48|187|22.6
+Biologi|55|186|21.32
+Agronomi|47|151|30.08
+Kimia|54|180|25.14
+Pendidikan IPA|68|205|22.27
+Ekonomi Syariah (Bondowoso)|24|89|31.58
+Penyuluhan Pertanian|35|99|27.78
+Ilmu Sejarah|53|123|41.28
+Pendidikan Matematika|76|247|17.01
+Pendidikan Guru Anak Usia Dini|71|136|37.74
+Pendidikan Luar Sekolah|52|92|58.44
+Proteksi Tanaman|39|62|46.67
+Matematika|54|91|31.58
+Pendidikan Fisika|67|106|56.64
+Fisika|66|55|68.49`,
+"UPNVJT":`Bahasa Inggris untuk Komunikasi Bisnis dan Profesional (D4)|25|915|13.04
+Kedokteran|41|590|7.58
+Bisnis Digital|32|646|5.37
+Teknologi Pangan|78|850|9.56
+Teknik Industri|120|1341|9.25
+Teknik Lingkungan|80|900|9.65
+Teknik Mesin|62|626|11.03
+Kewirausahaan|52|469|11.4
+Teknik Sipil|80|778|10.38
+Administrasi Bisnis|140|1269|9.2
+Ilmu Komunikasi|160|1302|12.58
+Pariwisata|61|478|9.47
+Administrasi Publik|140|1013|11.41
+Hukum|158|1038|18.03
+Sistem Informasi|120|769|14.15
+Akuntansi|178|1087|12.93
+Arsitektur|74|475|14.81
+Hubungan Internasional|72|417|17.03
+Manajemen|240|1243|12.37
+Sains Data|60|384|11.9
+Agribisnis|114|646|16.86
+Teknik Kimia|120|639|18.48
+Agroteknologi|116|622|15.85
+Ekonomi Pembangunan|120|610|15.93
+Linguistik Indonesia|27|128|19.57
+Desain Komunikasi Visual|74|372|18.73
+Informatika|142|742|17.56
+Desain Interior|36|127|24.77
+Fisika|41|41|41.38`,
+"UTM":`Akuntansi (D3)|38|451|99
+Enterpreneurship (D3)|36|309|99
+PGSD|108|480|19.26
+Psikologi|97|265|37.24
+Manajemen|150|411|32.53
+Teknik Informatika|110|242|42.96
+Pendidikan Bahasa dan Sastra Indonesia|94|194|36.23
+Ilmu Komunikasi|112|238|46.47
+Teknik Industri|111|227|50.4
+Teknik Mesin|26|100|28.04
+Teknik Elektro|83|108|75.76
+Pendidikan Ilmu Pengetahuan Alam|92|147|54.05
+Sistem Informasi|86|138|61.35
+Akuntansi|157|239|47.55
+Ilmu Hukum|225|300|69.69
+Agribisnis|92|129|65.79
+Agroekoteknologi|119|124|96.15
+Pendidikan Informatika|118|72|69.17
+Ekonomi Pembangunan|182|119|79.11
+Teknologi Industri Pertanian|140|100|89.29
+Sosiologi|171|103|99
+Teknik Mekatronika|71|44|99
+Pendidikan Guru Anak Usia Dini|135|73|99
+Ilmu Kelautan|157|76|99
+Sastra Inggris|123|79|81.3
+Ekonomi Syariah|273|121|99
+Manajemen Sumberdaya Perairan|116|64|99
+Hukum Bisnis Syariah|159|62|99`,
+"UIN MLG":`Pendidikan Dokter|50|862|5.27
+Farmasi|107|843|7.12
+Teknik Sipil|33|85|27.27
+Teknik Lingkungan|34|84|35.71
+Teknik Mesin|35|83|35.71
+Psikologi|215|488|23.43
+Manajemen|211|426|22.57
+Teknik Elektro|34|77|65.22
+Teknik Informatika|192|355|29.28
+Akuntansi|218|273|38.46
+Pendidikan IPS|170|157|40.66
+Perpustakaan dan Ilmu Informasi|118|86|59.76
+Biologi|135|103|55.36
+Teknik Arsitektur|149|102|79.01
+Bahasa dan Sastra Inggris|219|173|68.84
+Kimia|107|55|65.28
+Matematika|105|40|69.12
+Fisika|133|20|99`,
+"UINSA":`Gizi|85|315|18.18
+Manajemen|107|404|14.75
+Sistem Informasi|66|217|24.84
+Psikologi|137|488|18.22
+Pendidikan Ilmu Pengetahuan Alam|50|127|23.02
+Teknik Lingkungan|65|188|31.45
+Ilmu Komunikasi|115|322|21.32
+Teknik Sipil|66|160|33.33
+Akuntansi|99|257|21.07
+Pendidikan Bahasa Inggris|69|148|24.84
+Ilmu Ekonomi|83|185|22.75
+Hukum|112|246|31.1
+Arsitektur|68|111|60.94
+Biologi|67|94|35.14
+Ilmu Kelautan|78|79|70.91
+Sosiologi|115|179|40.88
+Sastra Indonesia|70|115|24.84
+Pendidikan Matematika|54|68|50.49
+Ilmu Politik|62|84|60.87
+Hubungan Internasional|90|106|48.62
+Sastra Inggris|84|99|43.48
+Matematika|53|35|72.41`,
+"PENS":`Teknik Informatika (D3)|26|1974|19.15
+Teknik Elektro Industri (D3)|31|1400|26.51
+Teknik Elektronika (D3)|25|940|28.57
+Teknologi Multimedia dan Broadcasting (D3)|24|801|23.38
+Teknik Informatika (D4)|49|1417|6.57
+Teknik Telekomunikasi (D3)|25|635|56.25
+Teknik Elektro Industri (D4)|48|876|7.47
+Sains Data Terapan (D4)|43|582|14.69
+Teknik Elektronika (D4)|60|808|10.32
+Teknik Komputer (D4)|48|593|11.88
+Sistem Pembangkit Energi (D4)|50|518|16.67
+Teknik Mekatronika (D4)|49|500|15.25
+Teknologi Rekayasa Internet (D4)|43|338|17.32
+Teknologi Rekayasa Multimedia (D4)|43|319|19.14
+Teknologi Game (D4)|48|409|22.36
+Teknik Telekomunikasi (D4)|50|375|19.67
+Teknik Informatika (Kab Lamongan) (D3)|29|192|64.29
+Teknologi Multimedia Broadcasting (Kab Lamongan) (D3)|21|93|99
+Teknik Informatika (Kab Sumenep) (D3)|14|69|99
+Teknologi Multimedia Broadcasting (Sumenep) (D3)|12|19|99`,
+"PPNS":`Teknik Keselamatan dan Kesehatan Kerja (D4)|127|3255|9.73
+Teknik Permesinan Kapal (D3)|50|799|47.37
+Teknik Perancangan dan Konstruksi Kapal (D3)|49|803|90
+Teknik Kelistrikan Kapal (D3)|46|504|79.41
+Manajemen Bisnis (D4)|103|1219|25.95
+Teknik Pengelasan (D4)|48|556|12.08
+Teknik Bangunan Kapal (D3)|47|452|77.14
+Teknik Permesinan Kapal (D4)|55|455|14.86
+Teknik Pengolahan Limbah (D4)|68|566|21.59
+Teknologi Rekayasa Energi Berkelanjutan (D4)|32|211|26.19
+Teknologi Rekayasa Konstruksi Perkapalan (D4)|31|191|46.81
+Teknik Perancangan dan Konstruksi Kapal (D4)|56|363|25.31
+Teknik Desain dan Manufaktur (D4)|49|278|24
+Teknik Perpipaan (D4)|70|321|32.89
+Teknik Otomasi (D4)|67|314|27.53
+Teknik Kelistrikan Kapal (D4)|55|256|20.6`,
+"Polinema":`Teknologi Pertambangan (D3)|38|2076|11.69
+Teknik Sipil (D3)|40|1591|13.51
+Administrasi Bisnis (D3)|79|2797|23.39
+Teknik Kimia (D3)|60|1106|29.86
+Akuntansi (D3)|70|1503|30.97
+Pengelolaan Arsip dan Rekaman Informasi (D4)|26|480|13.57
+Teknik Informatika (D4)|106|1761|11.71
+Bahasa Inggris untuk Komunikasi Bisnis dan Profesional (D4)|43|635|17.9
+Keuangan (D4)|39|638|15.59
+Teknologi Kimia Industri (D4)|67|950|18.66
+Teknik Mesin (D3)|92|1475|17.36
+Akuntansi Manajemen (D4)|100|1348|16.78
+Teknologi Konstruksi Jalan, Jembatan, dan Bangunan Air (D3)|43|496|50
+Teknik Mesin Produksi dan Perawatan (D4)|70|781|13.77
+Teknologi Rekayasa Konstruksi Jalan dan Jembatan (D4)|25|291|13.97
+Bahasa Inggris untuk Industri Pariwisata (D4)|29|342|18.81
+Teknik Elektronika (D3)|62|766|47.92
+Sistem Informasi Bisnis (D4)|83|886|21.02
+Manajemen Pemasaran (D4)|91|999|21.9
+Teknik Telekomunikasi (D3)|55|519|49.23
+Keuangan (PSDKU Kediri) (D4)|38|382|15.06
+Usaha Perjalanan Wisata (D4)|30|316|24.68
+Teknik Listrik (D3)|45|466|27.68
+Teknik Elektronika (D4)|74|727|13.58
+Manajemen Rekayasa Konstruksi (D4)|59|508|24.86
+Akuntansi, Kampus Kediri (D3)|64|586|28.71
+Manajemen Informatika, Kampus Kediri (D3)|65|534|33.52
+Sistem Kelistrikan (D4)|52|351|18.43
+Teknik Elektronika (PSDKU Kediri) (D4)|24|161|18.32
+Teknik Mesin, Kampus Kediri (D3)|62|341|44.07
+Teknik Jaringan Telekomunikasi Digital (D4)|62|375|19.09
+Manajemen Informatika (Kab Pamekasan) (D3)|18|74|90.91
+Teknik Otomotif Elektronik (D4)|57|237|27.22
+Teknik Mesin Produksi dan Perawatan (PSDKU Kediri) (D4)|42|200|23.53
+Akuntansi Manajemen (PSDKU Pamekasan) (D4)|14|62|83.33
+Akuntansi (Kab Lumajang) (D3)|58|164|75
+Teknologi Sipil (Kab Lumajang) (D3)|48|144|73.81
+Teknologi Informasi (Kab Lumajang) (D3)|62|151|63.16
+Teknologi Rekayasa Otomotif (PSDKU Lumajang) (D4)|36|44|66.67
+Teknik Otomotif Elektronik (PSDKU Pamekasan) (D4)|20|15|99`,
+"Unud":`Perpajakan (D3)|28|1104|33.98
+Akuntansi (D3)|36|775|72.92
+Farmasi|57|920|2.37
+Kedokteran Gigi|49|882|4.17
+Kedokteran|130|2092|3.54
+Psikologi|67|910|4.35
+Fisioterapi|33|459|9.09
+Perpustakaan (D3)|24|259|76.19
+Ilmu Komunikasi|50|689|6.53
+Keperawatan|53|592|5.04
+Pariwisata|96|1041|4.76
+Pengelolaan Perhotelan (D4)|76|811|36.95
+Ilmu Kesehatan Masyarakat|75|662|9.86
+Hubungan Internasional|49|517|11.58
+Informatika|78|615|9.8
+Teknik Industri|62|423|7.59
+Administrasi Publik|49|418|10.03
+Teknologi Informasi|99|599|8.4
+Manajemen|217|1389|5.98
+Teknologi Pangan|47|306|22
+Kedokteran Hewan|90|590|14.45
+Teknik Sipil|106|575|8.92
+Arsitektur|80|434|9.28
+Ilmu Hukum|304|1524|11.87
+Akuntansi|201|1041|7.33
+Teknik Lingkungan|62|295|13.79
+Sastra Inggris|105|451|11.02
+Teknik Elektro|69|279|40.61
+Teknik Pertanian dan Biosistem|41|131|46.51
+Antropologi Budaya|31|82|42.25
+Teknik Mesin|80|282|55.56
+Arsitektur Lanskap|22|63|40.54
+Industri Perjalanan Wisata|67|227|48.7
+Ilmu Politik|54|182|63.16
+Arkeologi|30|90|60
+Agribisnis|106|284|28.57
+Sastra Jepang|43|143|52.08
+Ekonomi|155|414|17
+Sosiologi|56|154|61.22
+Sastra Indonesia|36|71|56.45
+Teknologi Industri Pertanian|60|96|64.1
+Agroekoteknologi|100|214|47.37
+Biologi|32|72|61.4
+Ilmu Kelautan|69|134|64.52
+Ilmu Sejarah|31|50|78.95
+Kimia|30|77|50
+Sastra Jawa Kuno|17|20|99
+Peternakan|125|151|94.34
+Matematika|42|74|55.56
+Manajemen Sumber Daya Perairan|92|91|99
+Fisika|64|52|94.34
+Sastra Bali|31|10|76.92
+Akuakultur|50|16|99`,
+"Undiksha":`Kedokteran|76|975|4.95
+Keperawatan|29|276|3.54
+Kebidanan (D3)|51|305|99
+Akuntansi Sektor Publik (D4)|30|193|99
+Pengelolaan Perhotelan (D4)|30|157|48.61
+Kebidanan|28|93|11.11
+Bimbingan Konseling|73|207|33.47
+Desain Komunikasi Visual (D3)|75|188|99
+Pendidikan Guru Sekolah Dasar|230|704|16.54
+Sistem Informasi|83|215|38.78
+Teknologi Rekayasa Perangkat Lunak (D4)|34|99|99
+Manajemen|170|440|29.06
+Ilmu Hukum|156|390|54.17
+Akuntansi|150|343|31.71
+Ilmu Komputer|78|124|49.06
+Perpustakaan (D3)|70|154|99
+Bahasa Inggris untuk Komunikasi Bisnis dan Profesional (D4)|118|249|99
+Pendidikan Bahasa Inggris|148|282|34.99
+Pendidikan Teknik Informatika|88|111|53.12
+Teknologi Rekayasa Sistem Elektronika (D4)|35|40|99
+Bioteknologi Perikanan (D4)|51|83|99
+Pendidikan Bahasa dan Sastra Indonesia|84|104|59.6
+Pendidikan Ekonomi|90|83|73.45
+Pendidikan Biologi|52|64|72.29
+Kimia Terapan (D4)|53|59|99
+Pendidikan Jasmani Kesehatan dan Rekreasi|110|114|84.15
+Pendidikan Vokasional Seni Kuliner|71|56|99
+Pendidikan Pancasila dan Kewarganegaraan|124|77|77.14
+Kimia|44|31|99
+Pendidikan Matematika|82|62|67.12
+Pendidikan Teknik Mesin|60|39|99
+Pendidikan Bahasa Jepang|83|40|99
+Biologi|33|32|99
+Pendidikan Kesejahteraan Keluarga|67|29|99
+Teknologi Rekayasa Penginderaan Jauh (D4)|67|40|99
+Pendidikan IPA|85|31|99
+Pendidikan Kepelatihan Olahraga|56|30|91.84
+Pendidikan Kimia|36|15|68.18
+Pendidikan Sejarah|106|51|99
+Matematika|38|17|96.77
+Pendidikan Guru Anak Usia Dini|104|45|99
+Pendidikan Sosiologi|85|48|99
+Pendidikan Teknik Elektro|52|21|99
+Ilmu Keolahragaan|34|15|99
+Pendidikan Fisika|46|13|99
+Pendidikan Geografi|95|32|99
+Geografi|89|29|99
+Pendidikan Bahasa Bali|64|15|88.24
+Akuakultur|71|22|99
+Teknologi Pendidikan|133|29|99
+Fisika|48|9|99
+Pendidikan Seni Rupa|67|10|99`,
+"Unram":`Farmasi|46|1108|1.43
+Perpajakan (D3)|76|1850|18.29
+Teknik Informatika|77|1424|2.44
+Akuntansi (D3)|93|1723|51.47
+Agribisnis Peternakan (D3)|41|774|65.22
+Ilmu Komunikasi|56|984|3.42
+Pariwisata (D3)|79|1342|11.41
+Teknik Industri|38|542|4.25
+Manajemen|154|2084|3.6
+Pendidikan Dokter|113|1298|4.59
+Pendidikan Guru Sekolah Dasar|153|1729|3.28
+Akuntansi|115|1253|3.96
+Teknik Sipil|100|835|5.83
+Hubungan Internasional|76|550|7.87
+Statistika|30|207|6.03
+Ilmu Lingkungan|32|211|6.59
+Arsitektur|50|338|7.25
+Pendidikan Pancasila dan Kewarganegaraan|72|442|6.19
+Ilmu Hukum|229|1345|9.59
+Pendidikan Bahasa dan Sastra Indonesia|105|622|6.56
+Ekonomi Pembangunan|116|671|9.77
+Ilmu dan Teknologi Pangan|76|461|7.65
+Pendidikan Bahasa Inggris|128|700|8.16
+Biologi|31|163|7.19
+Agribisnis|147|720|10.46
+Teknik Elektro|75|377|10.83
+Teknik Mesin|64|295|11.47
+Pendidikan Biologi|66|284|9.03
+Pendidikan Sosiologi|73|307|10.18
+Pendidikan Anak Usia Dini|62|253|8.86
+Sosiologi|76|289|13.04
+Agroekoteknologi|80|280|15.76
+Kehutanan|66|234|13.98
+Pendidikan Matematika|76|257|9.4
+Matematika|31|106|9.52
+Keteknikan Pertanian|80|265|11.36
+Kimia|30|91|12.12
+Ilmu Tanah|61|155|19.83
+Peternakan|156|383|17.49
+Pendidikan Fisika|41|81|17.2
+Pendidikan Kimia|41|78|17.02
+Budidaya Perairan|56|87|29.17
+Ilmu Kelautan|53|92|27.27
+Fisika|33|43|26.67`,
+"Undana":`Farmasi|30|946|1.9
+Ilmu Komputer|46|1133|3.71
+Bimbingan Konseling|43|809|4.89
+Pendidikan Guru Sekolah Dasar|94|1549|4.74
+Ilmu Kesehatan Masyarakat|94|1363|4.53
+Pendidikan Dokter|51|780|4.25
+Pendidikan Pancasila dan Kewarganegaraan|55|719|7.03
+Teknik Sipil|53|538|9.41
+Akuntansi|93|871|7.09
+Teknik Pembuatan Tenun Ikat (D3)|24|188|63.16
+Psikologi|61|360|10.53
+Kedokteran Hewan|38|240|8.6
+Teknik Elektro|44|251|23.2
+Manajemen|140|795|10.55
+Ilmu Komunikasi|120|660|13.21
+Pendidikan Anak Usia Dini|43|203|14.29
+Ilmu Hukum|158|781|17.56
+Teknik Pertambangan|47|215|19.11
+Pendidikan Biologi|45|188|18.18
+Teknik Mesin|62|233|25.34
+Pendidikan Sejarah|54|190|18.62
+Pendidikan Matematika|51|193|17.46
+Pendidikan Bahasa Inggris|77|266|16.05
+Kehutanan|49|168|21.83
+Pendidikan Jasmani, Kesehatan, dan Rekreasi|56|190|30.51
+Pendidikan Geografi|68|223|20
+Pendidikan Bahasa dan Sastra Indonesia|77|248|19.12
+Teknik Arsitektur|60|174|31.97
+Pendidikan Teknik Mesin|39|111|40
+Ilmu Administrasi Negara|147|437|25.62
+Pendidikan Teknik Elektro|39|115|64.86
+Sosiologi|80|224|20.5
+Pendidikan Ekonomi|54|126|29.75
+Agribisnis|98|200|44.78
+Biologi|58|115|32.14
+Ekonomi Pembangunan|64|105|43.62
+Ilmu Administrasi Niaga|115|206|55.15
+Pendidikan Teknik Bangunan|44|63|96
+Pendidikan Kimia|54|77|36.84
+Matematika|54|84|31.03
+Pendidikan Fisika|52|77|42.31
+Budidaya Perikanan|49|72|48.39
+Agronomi|107|139|75.28
+Ilmu Politik|79|100|58.97
+Ilmu Peternakan|192|265|50
+Manajemen Sumber Daya Perairan|50|54|61.22
+Kimia|48|44|56.6
+Pendidikan Luar Sekolah|40|39|88.89
+Fisika|41|32|77.42`,
+"Untan":`Administrasi Perkantoran (D3)|48|1305|19.39
+Pendidikan Guru Sekolah Dasar|77|1232|2.71
+Budidaya Tanaman Perkebunan (D3)|27|426|55.56
+Kedokteran|53|766|3.53
+Administrasi Publik|60|804|5.05
+Ilmu Komunikasi|57|580|4.94
+Teknik Pertambangan|37|548|5.12
+Sistem Informasi|51|502|9.26
+Teknik Informatika|82|978|6.01
+Farmasi|98|1131|3.55
+Keperawatan|75|817|3.1
+Perpustakaan (D3)|21|215|33.33
+Manajemen|147|1518|4.56
+Teknik Industri|51|429|6.15
+Pendidikan Bahasa Inggris|54|539|5.94
+Kearsipan (D3)|48|405|45.45
+Akuntansi|145|1068|5.89
+Teknik Mesin|42|217|13.95
+Pendidikan Bahasa Indonesia|58|396|6.76
+Ilmu Pemerintahan|71|407|9.24
+Teknik Sipil|81|531|8.4
+Pendidikan Pancasila dan Kewarganegaraan|20|111|8.93
+Bimbingan dan Konseling|38|207|9.26
+Sistem Komputer|56|302|12.46
+Agribisnis|77|430|9.4
+Ilmu Hubungan Internasional|67|308|15.46
+Teknik Lingkungan|45|237|12.95
+Ilmu dan Teknologi Pangan|53|268|10.1
+Kesekretariatan (D3)|59|276|80
+Perencanaan Wilayah dan Kota|26|145|18.95
+Pendidikan Ilmu Pengetahuan Sosial|19|82|11.36
+Arsitektur|51|225|14.71
+Pendidikan Matematika|43|190|9.41
+Ilmu Hukum|289|1148|12.87
+Manajemen (Kelas Internasional)|25|102|12.2
+Pendidikan Biologi|46|176|12.24
+Pendidikan Guru Anak Usia Dini|32|111|9.2
+Teknik Elektro|60|230|20.83
+Pendidikan Geografi|18|71|10.87
+Pendidikan Sosiologi|38|141|10
+Statistik|51|117|28.23
+Teknik Kimia|32|91|23.08
+Pendidikan Bahasa Mandarin|38|113|15.38
+Agroteknologi|157|456|16
+Pendidikan Sejarah|40|112|10.93
+Akuntansi (Kelas Internasional)|26|81|21.28
+Ilmu Politik|60|147|27.66
+Pendidikan Ekonomi|51|117|19.55
+Ekonomi Islam|47|92|27.78
+Ekonomi Pembanguan|117|307|23.18
+Pendidikan Jasmani|66|110|25.38
+Biologi|44|73|43.48
+Peternakan|34|73|31.58
+Antropologi Sosial|57|87|28.95
+Kehutanan|232|483|36.97
+Sosiologi|59|117|26
+Ilmu Tanah|64|125|34.29
+Pendidikan Kimia|38|71|22.47
+Teknik Kelautan|34|59|63.64
+Ilmu Kelautan|47|74|50.91
+Kimia|54|84|51.06
+Pendidikan Kepelatihan Olahraga|33|50|46.15
+Pembangunan Sosial|62|89|42.37
+Manajemen Sumber Daya Perairan|31|45|37.5
+Geofisika|32|42|55.17
+Matematika|53|44|53.03
+Pendidikan Seni Pertunjukan|58|62|41.67
+Pendidikan Fisika|44|42|31.58
+Fisika|17|18|66.67`,
+"UPR":`Teknologi Laboratorium Medis (D4)|21|577|12.2
+Farmasi|28|360|4.51
+Kedokteran|47|594|6.94
+Teknik Pertambangan|44|504|7.43
+Teknik Informatika|43|470|5.43
+Ilmu Administrasi Negara|65|378|10.61
+Pendidikan Guru Sekolah Dasar|75|437|9.21
+Bimbingan dan Konseling|25|104|13.6
+Ilmu Pemerintahan|65|289|16.07
+Manajemen|135|578|11.87
+Teknik Sipil|68|278|18.9
+Teknologi Industri Pertanian|30|88|22.99
+Akuntansi|119|369|14.76
+Ilmu Hukum|156|439|23.44
+Ilmu Sosial Ekonomi Pertanian (Agribisnis)|73|182|27.12
+Agroteknologi|74|189|26.97
+Pendidikan Bahasa Inggris|57|133|23.43
+Pendidikan Pancasila dan Kewarganegaraan|34|65|33.82
+Pendidikan Bahasa dan Sastra Indonesia|34|82|16.67
+Kehutanan|72|152|33.1
+Pendidikan Ekonomi|32|59|36.51
+Arsitektur|41|75|35.8
+Pendidikan Teknik Mesin|27|54|32.14
+Manajemen Pendidikan|31|42|36.73
+Ekonomi Pembangunan|70|126|46.3
+Teknologi Pendidikan|24|44|34.09
+Pendidikan Matematika|35|47|43.48
+Pendidikan Guru Anak Usia Dini|30|47|24.32
+Pendidikan Jasmani, Kesehatan dan Rekreasi|35|56|41.27
+Biologi|30|45|68.57
+Pendidikan Biologi|32|46|38.33
+Pendidikan Luar Sekolah|23|9|99
+Teknologi Hasil Perikanan|21|16|75
+Pendidikan Seni Drama Tari dan Musik|24|26|53.57
+Peternakan|22|33|44.12
+Sosiologi|75|78|58.82
+Kimia|30|23|78.26
+Budidaya Perairan|30|16|99
+Matematika|13|13|54.55
+Pendidikan Kimia|23|9|99
+Pendidikan Fisika|32|11|81.82
+Fisika|23|11|70.59
+Pendidikan Teknik Bangunan|30|11|99
+Manajemen Sumberdaya Perairan|34|18|99`,
+"ULM":`Teknologi Informasi|33|550|5.81
+Teknik Pertambangan|33|626|5.22
+Farmasi|46|651|3.07
+Kedokteran|75|1030|4.04
+Ilmu Komputer|36|484|3.25
+Perpajakan (D3)|60|804|66.67
+Kedokteran Gigi|50|580|9.15
+Akuntansi (D3)|84|879|80.7
+Psikologi|62|613|4.59
+Kesehatan Masyarakat|63|644|3.58
+Teknik Lingkungan|32|311|11.24
+Administrasi Bisnis|75|723|4.29
+Keperawatan|65|515|3.58
+Manajemen|100|982|5.95
+Administrasi Publik|75|542|5.88
+Rekayasa Geologi|15|103|17.81
+Ilmu Komunikasi|76|519|6.38
+Teknik Sipil|80|559|14.93
+Akuntansi|101|648|8.38
+Arsitektur|34|196|16.97
+Pendidikan Bahasa Inggris|40|189|13.24
+Bimbingan dan Konseling|41|171|14.9
+Teknik Mesin|38|153|25.19
+Pendidikan Guru Sekolah Dasar|144|553|14.04
+Ilmu Pemerintahan|78|283|11.49
+Pendidikan Bahasa dan Sastra Indonesia|30|122|11.97
+Rekayasa Elektro|16|52|25.45
+Teknik Kimia|32|111|26.02
+Hukum|192|825|11.48
+Agribisnis|46|165|17.14
+Teknologi Industri Pertanian|37|132|13.49
+Statistika|30|82|15.96
+Pendidikan Jasmani|64|182|28.92
+Pendidikan Ekonomi|27|67|20
+Ekonomi Pembangunan|81|194|34.04
+Agroekoteknologi|45|132|31.01
+Teknologi Pendidikan|27|54|26.47
+Pendidikan Khusus|25|61|25.86
+Peternakan|38|72|25.68
+Pendidikan Sejarah|21|53|22.58
+Pendidikan Matematika|43|71|16.15
+Antropologi|20|38|27.59
+Pendidikan Komputer|29|78|19.48
+Kehutanan|157|278|27.15
+Biologi|31|50|41.67
+Kimia|31|46|27.78
+Pendidikan Pancasila dan Kewarganegaraan|51|68|25.58
+Pendidikan Sosiologi|33|59|29.87
+Pendidikan IPS|25|52|32.79
+Matematika|30|39|28.85
+Agronomi|38|46|35.19
+Sosiologi|61|88|30.38
+Ilmu Tanah|39|43|45.24
+Pendidikan Biologi|29|39|28
+Pendidikan Geografi|26|24|37.5
+Geografi|60|74|43.64
+Pendidikan IPA|28|55|33.9
+Pendidikan Seni Pertunjukan|27|35|32.73
+Ilmu Kelautan|25|27|45.45
+Proteksi Tanaman|26|32|43.48
+Teknologi Hasil Perikanan|29|28|62.5
+Pendidikan Guru Anak Usia Dini|51|58|39.53
+Pendidikan Fisika|25|19|72
+Pendidikan Kimia|26|23|56.25
+Sosial Ekonomi Perikanan|31|20|99
+Manajemen Sumber Daya Perairan|24|14|83.33
+Akuakultur|21|13|60
+Fisika|25|12|48.15
+Perikanan Tangkap|21|12|60`,
+"Unmul":`Administrasi Bisnis|32|1052|2.76
+Farmasi (D3)|25|1326|6.21
+Teknik Pertambangan|27|871|2.67
+Keperawatan|30|700|2.31
+Psikologi|32|813|3.43
+Teknik Sipil|27|610|4.4
+Teknik Industri|27|548|4.23
+Kesehatan Masyarakat|50|978|2.54
+Kedokteran Gigi|30|572|3.01
+Ilmu Komunikasi|32|605|4.91
+Pendidikan Dokter|65|1125|3.45
+Teknik Lingkungan|27|461|5.4
+Administrasi Publik|32|515|5.84
+Informatika|46|866|3.75
+Teknik Geologi|27|418|5.58
+Ilmu Pemerintahan|32|408|8.92
+Gizi|45|628|4.58
+Farmasi|75|861|3.46
+Manajemen|140|1450|4.65
+Sistem Informasi|46|564|6.33
+Bimbingan dan Konseling|32|276|8.82
+Pendidikan Guru Sekolah Dasar|64|547|8.21
+Ilmu Hubungan Internasional|32|275|13.48
+Teknik Elektro|27|221|12.82
+Pendidikan Bahasa Inggris|40|204|14.29
+Akuntansi|138|879|6.9
+Hukum|146|848|15.43
+Arsitektur|27|172|12.2
+Pendidikan Komputer|33|161|17.14
+Sastra Inggris|55|237|18.35
+Teknik Kimia|27|131|16.67
+Pembangunan Sosial|33|143|22.22
+Agribisnis|50|187|17.61
+Pendidikan Bahasa, Sastra Indonesia dan Daerah|33|116|18.46
+Ekonomi Pembangunan|91|319|15.45
+Pendidikan Ekonomi|30|102|21.88
+Pendidikan Jasmani|33|100|29.27
+Ilmu Kelautan|29|70|34.43
+Agroekoteknologi|72|189|20.11
+Ilmu Lingkungan|25|78|31.91
+Kehutanan|179|469|25
+Pendidikan Biologi|32|81|24.74
+Tari|21|40|47.06
+Pendidikan Pancasila dan Kewarganegaraan|34|84|27.91
+Pendidikan Matematika|32|78|19.67
+Pendidikan Sejarah|32|78|26.97
+Statistika|40|96|25.26
+Teknologi Hasil Pertanian|51|114|25.77
+Pendidikan Anak Usia Dini|34|82|30
+Geofisika|26|42|42.86
+Ekonomi Syariah|59|116|23.71
+Pendidikan Geografi|32|61|32
+Biologi|40|75|37.5
+Kimia|33|59|32.2
+Pendidikan Masyarakat|29|49|51.22
+Pendidikan Kimia|16|25|23.53
+Sastra Indonesia|56|76|54.05
+Matematika|28|34|47.22
+Fisika|20|24|57.14
+Peternakan|63|66|58.82
+Pengelolaan Sumberdaya Perikanan|30|31|52.17
+Akuakultur|31|26|40
+Ilmu Keolahragaan|33|28|96
+Sosial Ekonomi Perikanan|31|19|85.71
+Pendidikan Fisika|38|21|84
+Teknologi Hasil Perikanan|31|12|46.15
+Etnomusikologi|25|2|99`,
+"ITK":`Teknik Industri|51|446|9.8
+Rekayasa Keselamatan|50|516|6.19
+Informatika|79|362|7.92
+Teknik Mesin|70|430|11.42
+Teknik Lingkungan|56|317|16.88
+Bisnis Digital|65|332|10.75
+Teknik Material dan Metalurgi|66|257|16.39
+Sistem Informasi|80|289|13.84
+Teknik Sipil|86|307|13.02
+Teknik Elektro|75|275|17.59
+Perencanaan Wilayah dan Kota|80|224|26.09
+Teknik Kelautan|45|121|41.24
+Arsitektur|55|126|21.55
+Teknik Perkapalan|54|141|47.62
+Teknik Kimia|72|137|25.64
+Teknologi Pangan|56|135|27.03
+Ilmu Aktuaria|45|73|60.61
+Teknik Logistik|60|115|32.97
+Desain Komunikasi Visual|45|69|65.79
+Statistika|58|49|72.58
+Matematika|40|26|99
+Fisika|45|19|99`,
+"UBT":`Keperawatan|44|559|7.84
+Teknik Komputer|19|265|6.06
+Kedokteran|24|310|6.55
+Manajemen|59|477|8.82
+Psikologi|20|155|13.08
+Kebidanan|45|235|16.02
+Akuntansi|53|242|13.69
+Teknik Mesin|19|107|16
+Teknik Sipil|50|217|16.24
+Hukum|82|281|23.74
+Pendidikan Guru Sekolah Dasar|96|332|24.8
+Teknik Elektro|33|104|27.16
+Ekonomi Pembangunan|59|160|26.87
+Pendidikan Bahasa Indonesia|40|93|32.05
+Bimbingan dan Konseling|77|162|38.28
+Agroteknologi|46|75|46.15
+Pendidikan Bahasa Inggris|39|68|34.72
+Agribisnis|60|89|39.13
+Pendidikan Biologi|39|49|65.79
+Teknologi Hasil Perikanan|52|39|68.57
+Hukum Bisnis|39|40|88.89
+Manajemen Sumber Daya Perairan|40|33|96
+Akuakultur|46|15|92.31
+Pendidikan Matematika|49|11|62.5`,
+"UNM":`Tata Busana (D3)|32|1124|22.22
+Akuntansi (D4)|64|1710|59.02
+Kedokteran|25|590|2.91
+Bimbingan dan Konseling|80|1365|4.53
+Teknik Komputer|64|861|6.14
+Pendidikan Teknik Informatika dan Komputer|81|1067|6.58
+Pendidikan Guru Sekolah Dasar (Makassar)|159|1569|6.13
+Bahasa Inggris (D4)|71|718|83.67
+Ilmu Administrasi Bisnis|49|663|5.68
+Promosi Kesehatan (D4)|56|646|99
+Tata Boga (D4)|46|549|25.58
+Teknik Elektro (D4)|67|626|37.6
+Teknik Sipil Bangunan Gedung (D4)|83|769|36.02
+Administrasi Negara|69|612|8.71
+Psikologi|149|1283|8.67
+Teknik Mesin (D4)|49|465|29.17
+Manajemen|164|1503|7.68
+Pendidikan Pancasila dan Kewarganegaraan|36|288|8.86
+Administrasi Kesehatan|154|1150|10.6
+Mesin Otomotif (D4)|31|238|39.29
+Bisnis Digital|70|462|15.85
+Gizi|154|1023|14.06
+Akuntansi|100|831|8.75
+Pendidikan Administrasi Perkantoran|54|383|9.94
+Hukum Bisnis|49|365|10.56
+Teknologi Industri Pertanian|34|214|13.95
+Pendidikan Sejarah|36|246|9.86
+Fisioterapi|81|478|13.11
+Pendidikan Matematika|54|304|12.44
+Pendidikan Kepelatihan Olahraga|77|439|15.44
+Arsitektur|45|264|15.87
+Teknik Elektronika (D4)|31|153|56.41
+Pendidikan Biologi|59|268|15.95
+Pendidikan Sosiologi|36|195|11.91
+Pendidikan Bahasa dan Sastra Indonesia|115|558|15.66
+Pendidikan Teknik Mesin|35|134|32.84
+Pendidikan Guru Sekolah Dasar Bilingual (Makassar)|58|199|18.82
+Pendidikan Bahasa Inggris|132|504|21.54
+Pendidikan Guru PAUD|79|241|17.89
+Pendidikan IPA|35|129|19.11
+Administrasi Pendidikan|79|230|17.67
+Pendidikan Kesejahteraan Keluarga|16|216|5.91
+Pendidikan Jasmani, Kesehatan dan Rekreasi|256|839|27.1
+Sosiologi|38|135|25.45
+Sastra Inggris|83|307|28.57
+Pendidikan IPS|36|122|23.73
+Pendidikan Geografi|44|174|18.64
+Kimia|31|99|24.53
+Bioteknologi|30|101|39.02
+Pendidikan Kimia|32|107|22.86
+Pendidikan Guru Sekolah Dasar (Pare-pare)|81|225|19.92
+Ilmu Keolahragaan|59|179|27.1
+Pendidikan Bahasa Mandarin|41|104|33.94
+Biologi|34|106|22.56
+Statistika|62|174|27.15
+Pendidikan Bahasa Arab|78|213|41.42
+Ekonomi Pembangunan|81|229|23.94
+Pendidikan Teknologi Pertanian|35|140|19.01
+Pendidikan Fisika|34|87|20.38
+Matematika|34|93|26.72
+Pendidikan Guru Sekolah Dasar (Bone)|106|221|17.1
+Pendidikan Ekonomi|102|242|25.11
+Seni Tari|19|47|19.64
+Pendidikan Teknik Otomotif|48|111|45.83
+Pendidikan Matematika (Bilingual)|15|33|23.08
+Pendidikan Biologi (Bilingual)|16|33|26.09
+Kewirausahaan|107|235|31.86
+Sains Aktuaria|30|76|38.1
+Geografi|34|91|26.55
+Pendidikan Teknik Elektronika|32|69|51.16
+Teknologi Pendidikan|57|105|25.2
+Pendidikan Seni Drama, Tari, dan Musik|79|153|27.88
+Pendidikan Teknik Elektro|49|100|47.95
+Pendidikan Antropologi|41|75|41.79
+Pendidikan Teknik Bangunan|29|58|53.66
+Animasi (D4)|20|41|61.11
+Pendidikan Geografi (Bilingual)|16|28|57.14
+Pendidikan Seni Rupa|40|65|26.44
+Pendidikan Akuntansi|65|105|23.08
+Pendidikan Luar Biasa|60|81|47.95
+Sastra Indonesia|78|118|63.22
+Desain Komunikasi Visual|97|150|37.01
+Sains Lingkungan|17|23|90
+Sains Informasi Geografi|31|43|84.21
+Rekayasa Elektro|28|37|75.86
+Pendidikan Vokasional Mekatronika|39|40|91.67
+Fisika|31|35|48.15
+Pendidikan IPA (Bilingual)|18|15|48
+Pendidikan Kimia (Bilingual)|17|14|50
+Pendidikan Fisika (Bilingual)|22|14|50
+Pendidikan Luar Sekolah|49|34|99
+Pendidikan Bahasa Jerman|47|30|86.05`,
+"Unsulbar":`Farmasi (D3)|24|505|31.17
+Kedokteran|25|327|5.03
+Keselamatan dan Kesehatan Kerja (D4)|26|316|99
+Pendidikan Guru Sekolah Dasar|74|1014|8.91
+Administrasi Kesehatan|44|318|25.93
+Gizi|34|248|20.13
+Keperawatan|51|291|22.75
+Pendidikan Teknologi Informasi|29|183|21.88
+Informatika|50|260|18.6
+Terapi Gigi (D4)|26|144|99
+Manajemen|110|427|27.61
+Teknik Sipil|56|199|40
+Arsitektur|17|49|35
+Pendidikan Ilmu Pengetahuan Alam (IPA)|44|149|45.65
+Sistem Informasi|17|97|23.19
+Hukum|73|188|47.24
+Kehutanan|47|91|99
+Pendidikan Bahasa Inggris|42|161|28.38
+Agribisnis|77|209|53.85
+Agroekoteknologi|29|72|70
+Teknologi Hasil Pertanian|31|73|51.85
+Pendidikan Matematika|43|99|40.38
+Bisnis Digital|30|72|47.46
+Pendidikan Biologi|44|96|53.16
+Akuntansi|108|186|49
+Statistika|39|46|87.5
+Hubungan Internasional|66|66|91.3
+Matematika|14|17|70
+Peternakan|69|66|99
+Perencanaan Wilayah dan Kota|74|54|99
+Bioteknologi|16|14|75
+Pendidikan Fisika|32|13|86.96
+Ilmu Politik|67|43|99
+Akuakultur|32|15|99
+Perikanan Tangkap|51|20|99
+Sumber Daya Akuatik|27|9|99
+Ilmu Aktuaria|18|6|99`,
+"Untad":`Manajemen Pemasaran (D3)|29|700|99
+Keperawatan (D3)|72|1042|9.09
+Farmasi|80|599|5.07
+Teknik Informatika|68|856|7.19
+Kedokteran|75|895|6.69
+Pendidikan Guru Sekolah Dasar|142|1364|6.84
+Gizi|53|443|4.6
+Akuntansi Sektor Publik (D4)|73|512|58.33
+Teknik Geologi|61|387|13.38
+Ilmu Komunikasi|108|650|8.77
+Ekonomi Manajemen|125|971|6.63
+Administrasi Publik|102|499|11.33
+Sistem Informasi|62|372|13.04
+Ekonomi Akuntansi|111|591|9.49
+Kesehatan Masyarakat|127|692|8.05
+Teknik Sipil|100|551|14.22
+Pendidikan Bahasa Indonesia|111|512|12.47
+Bimbingan dan Konseling|78|535|10.79
+Teknik Lingkungan|62|235|24
+Ilmu Pemerintahan|103|376|17.7
+Ilmu Hukum|223|791|33.91
+Pendidikan Pancasila dan Kewarganegaraan|49|183|36
+Teknologi Rekayasa Konstruksi Jalan dan Jembatan (D4)|67|209|99
+Teknik Mesin|67|231|23.23
+Pendidikan Bahasa Inggris|126|385|24.51
+Perencanaan Wilayah dan Kota|62|191|24
+Teknik Elektro|59|160|28.8
+Teknik Arsitektur|63|180|27.07
+Pendidikan Jasmani, Kesehatan dan Rekreasi|116|329|37.5
+Sosiologi|79|187|20.13
+Pendidikan Biologi|81|170|18.82
+Teknologi Rekayasa Instalasi Listrik (D4)|60|128|99
+Statistika|52|70|22.02
+Pendidikan Matematika|61|127|21.03
+Pendidikan Sejarah|87|183|46.67
+Biologi|32|58|40.68
+Pendidikan Guru PAUD|69|175|36.76
+Matematika|31|40|26.32
+Teknologi Rekayasa Manufaktur (D4)|65|104|99
+Pendidikan Ilmu Pengetahuan Alam|43|67|35.09
+Agribisnis|159|283|26.12
+Ekonomi Pembangunan|92|121|44.44
+Antropologi|81|98|40.54
+Teknik Geo Fisika|32|30|46.88
+Pendidikan Geografi|77|101|38.46
+Kimia|33|43|50.79
+Agroteknologi|161|176|42.17
+Kehutanan|179|194|73.91
+Peternakan|143|114|81.52
+Pendidikan Kimia|57|51|52.17
+Pendidikan Fisika|64|35|94.34
+Teknik Sipil (PSDKU Touna)|32|22|62.5
+Agroteknologi (PSDKU Touna)|38|25|57.14
+Proteksi Tanaman|47|20|99
+Fisika|29|17|99
+Manajemen (PSDKU Touna)|138|54|89.29
+Ilmu Kelautan|38|18|99
+Manajemen (PSDKU Morowali)|77|20|75
+Akuakultur|99|23|99
+Teknik Sipil (PSDKU Morowali)|30|7|99
+Sosial Ekonomi Peternakan|69|11|99
+Agroteknologi (PSDKU Morowali)|37|3|99
+Sumber Daya Akuatik|69|3|99`,
+"UHO":`Teknik Pertambangan|39|1132|4.48
+Teknik Sipil (D3)|43|1382|99
+Teknik Informatika|40|977|3.88
+Ilmu Komputer|38|767|4.91
+Keperawatan|24|429|3.75
+Pendidikan Bimbingan dan Konseling|40|784|4.97
+Pendidikan Dokter|48|795|5.24
+Statistika (D3)|41|652|99
+Pendidikan Guru Sekolah Dasar|75|1023|7.04
+Gizi|39|437|7.77
+Teknik Geologi|38|418|10.98
+Teknik Arsitektur (D3)|47|529|99
+Teknik Sipil|40|483|9.4
+Teknik Mesin (D3)|51|501|99
+Psikologi|40|336|10.39
+Manajemen|109|1033|9.95
+Teknik Elektronika (D3)|45|459|99
+Farmasi|100|777|9.54
+Administrasi Bisnis|74|535|12.15
+Pendidikan Jasmani, Kesehatan dan Rekreasi|41|253|18.99
+Akuntansi|99|680|11.46
+Teknik Mesin|34|231|22.43
+Pendidikan Bahasa, Sastra Indonesia dan Daerah|49|302|16.9
+Ilmu Kesehatan Masyarakat|147|847|14.95
+Pendidikan Pancasila dan Kewarganegaraan|40|242|16.95
+Ilmu Komunikasi|78|370|18.18
+Teknik Arsitektur|32|167|20.17
+Pendidikan Biologi|36|159|16.88
+Ilmu Hukum|162|790|23.9
+Ilmu Keolahragaan|53|241|35.64
+Pendidikan Bahasa Inggris|55|201|19.81
+Ilmu Administrasi Negara|73|278|29.38
+Teknik Elektro|42|158|23.26
+Pendidikan Matematika|44|152|16.1
+Pendidikan Sejarah|40|140|26.09
+Pendidikan Anak Usia Dini (PG-PAUD)|42|148|24
+Statistika|38|86|27.1
+Pendidikan Ekonomi|45|122|33
+Agribisnis|42|100|44.12
+Pendidikan Akuntansi|46|101|42.68
+Penyuluhan Pertanian|44|91|56.6
+Sastra Inggris|69|132|40.68
+Pendidikan Geografi|46|89|34.38
+Bioteknologi|32|50|43.64
+Teknik Geofisika|33|39|57.5
+Ekonomi Pembangunan|110|161|71.43
+Agroteknologi|33|50|50
+Kimia|35|50|42.86
+Pendidikan Kimia|37|53|35.53
+Sosiologi|59|78|47.56
+Ilmu Pemerintahan|67|89|70.77
+Rekayasa Infrastruktur dan Lingkungan|32|43|75
+Kehutanan|63|84|63.38
+Ilmu Lingkungan|51|71|87.8
+Perpustakaan dan Ilmu Informasi|56|74|58.21
+Geografi|34|42|47.06
+Teknik Kelautan|41|46|99
+Biologi|34|35|63.16
+Pendidikan Fisika|42|40|49.18
+Ilmu Kelautan|37|28|99
+Matematika|27|26|54.55
+Ilmu dan Teknologi Pangan|44|41|57.69
+Ilmu Politik|83|74|99
+Sastra Indonesia|61|58|99
+Manajemen Sumberdaya Perairan|48|23|99
+Agrobisnis Perikanan|40|22|99
+Pendidikan Vokasional Teknik|60|27|99
+Ilmu Kesejahteraan Sosial|76|40|99
+Antropologi Sosial|69|26|99
+Ilmu Sejarah|70|34|99
+Sastra Prancis|32|8|99
+Fisika|33|14|99
+Jurnalistik|74|31|99
+Ilmu Tanah|26|12|99
+Peternakan|124|37|99
+Arkeologi|34|11|99
+Tradisi Lisan|44|8|99
+Teknologi Hasil Perikanan|36|6|99
+Perikanan Tangkap|39|6|99
+Budidaya Perairan|46|8|99
+Proteksi Tanaman|33|7|99
+Oseanografi|39|2|99`,
+"Unsrat":`Pendidikan Dokter Gigi|25|479|4.18
+Pendidikan Dokter|101|1582|4.15
+Farmasi|72|747|4.26
+Ilmu Keperawatan|78|632|4.08
+Informatika|80|560|7.49
+Teknik Industri|25|157|9.01
+Ilmu Administrasi Bisnis|68|329|9.03
+Ilmu Kesehatan Masyarakat|143|640|9.14
+Teknik Sipil|90|378|12.72
+Ilmu Komunikasi|67|240|12.2
+Manajemen|203|787|11.3
+Sistem Informasi|61|206|16.55
+Akuntansi|160|478|13.79
+Ilmu Administrasi Negara|63|166|19.38
+Teknik Lingkungan|40|92|24.62
+Ilmu Pemerintahan|65|158|20
+Teknik Elektro|61|151|25.53
+Teknik Mesin|48|108|31.58
+Arsitektur|61|120|21.62
+Sastra Inggris|64|116|22.86
+Ilmu Politik|49|67|39.13
+Perencanaan Wilayah dan Kota|56|94|28.95
+Ilmu Hukum|358|675|26.82
+Teknologi Pangan|41|48|40.54
+Teknik Pertanian|64|66|41.38
+Agroekoteknologi|46|36|38.46
+Ekonomi Pembangnan|107|109|48.24
+Agribisnis|102|94|51.32
+Antropologi Sosial|30|27|99
+Kehutanan|43|40|51.61
+Sosiologi|49|34|60
+Biologi|55|36|54.05
+Ilmu Perpustakaan|34|18|92.31
+Manajemen Sumberdaya Perairan|36|19|99
+Kimia|49|23|61.29
+Sastra Indonesia|36|16|66.67
+Peternakan|95|48|99
+Sastra Jerman|26|12|81.82
+Ilmu Kelautan|91|35|99
+Proteksi Tanaman|35|13|60
+Ilmu Sejarah|28|10|71.43
+Ilmu Tanah|37|12|99
+Matematika|54|20|80
+Agronomi|39|10|99
+Fisika|45|13|99
+Agrobisnis Perikanan|41|12|99
+Budidaya Perairan|33|8|99
+Pemanfaatan Sumberdaya Perikanan|21|3|99
+Teknologi Hasil Perikanan|33|4|99`,
+"Unima":`Manajemen Pemasaran (D3)|20|137|99
+Ilmu Kesehatan Masyarakat|70|185|30.64
+Teknik Informatika|69|157|31.65
+Psikologi|78|157|28.23
+Ilmu Administrasi Negara|32|49|37.7
+Pendidikan Bahasa Indonesia|42|65|38.67
+Teknik Sipil|40|54|59.18
+Akuntansi|62|90|37.01
+Manajemen|107|159|45.45
+Pendidikan Pancasila dan Kewarganegaraan|16|25|41.38
+Ilmu Ekonomi|27|30|41.67
+Arsitektur|24|25|73.91
+Pendidikan Bahasa Inggris|24|31|38.3
+Bimbingan Konseling|50|56|39.18
+Pendidikan Sosiologi|16|20|28.57
+PGSD|148|166|45.34
+Pendidikan Ekonomi|34|24|54.05
+Pendidikan Sejarah|20|19|40
+Ilmu Hukum|77|85|67.95
+Teknik Mesin|42|38|99
+Bahasa dan Sastra Inggris|30|27|77.78
+Pendidikan Biologi|20|16|44.12
+Pendidikan Informatika dan Komputer|62|45|92.31
+Ilmu Keolahragaan|17|14|90
+Pendidikan IPS|8|8|85.71
+Pendidikan Seni Musik|20|14|99
+Ilmu Geografi|10|6|99
+Pendidikan Bahasa Jepang|28|14|48.65
+Pendidikan Teknik Mesin|24|15|99
+Pendidikan Jasmani, Kesehatan, dan Rekreasi|71|32|99
+Pendidikan Teknik Elektro|23|10|99
+Geofisika|14|9
+Ilmu Lingkungan|19|9
+Ilmu Biologi|26|11|83.33
+Pendidikan Geografi|17|7|90
+Pendidikan Bahasa Jerman|5|2|42.86
+Pendidikan Seni Rupa|10|5|99
+Pendidikan Kepelatihan Olahraga|75|26|99
+Ilmu Fisika|20|7|99
+Pendidikan Matematika|55|20|97.3
+Pendidikan Fisika|19|6|99
+Pendidikan Kesejahteraan Keluarga|19|7|99
+Pendidikan IPA|37|9|99
+Ilmu Kimia|26|5|99
+Pendidikan Kimia|39|5|99
+Pendidikan Anak Usia Dini|67|11|99
+Pendidikan Bahasa Perancis|6|3|99
+Pendidikan Luar Sekolah|62|9|99
+Pendidikan Luar Biasa|62|7|99
+Pendidikan Teknik Bangunan|26|2`,
+"UNG":`Farmasi (D3)|38|1148|25
+Kedokteran|49|468|5.44
+Keperawatan|60|947|5.35
+Farmasi|41|575|5.12
+Kesehatan Masyarakat|61|611|9.26
+Pariwisata (D3)|57|513|86.96
+Psikologi|44|339|14.22
+Teknik Geologi|31|208|18.99
+Pendidikan Guru Sekolah Dasar|128|951|11.55
+Sistem Informasi|60|283|14.23
+Ilmu Komunikasi|81|379|20.48
+Teknik Komputer|52|236|20.83
+Teknik Sipil|52|221|17.96
+Administrasi Publik|102|358|13.51
+Manajemen|138|610|13.35
+Agribisnis Perikanan (D4)|62|193|99
+Bimbingan dan Konseling|55|320|19.63
+Arsitektur Bangunan Gedung (D4)|66|177|99
+Teknik Industri|38|140|30.77
+Teknologi Rekayasa Perangkat Lunak (D4)|64|200|99
+Ilmu Hukum|157|543|27.43
+Pendidikan Bahasa dan Sastra Indonesia|76|200|25.15
+Akuntansi|122|352|17.09
+Pendidikan Kimia|12|30|70.83
+Ilmu Lingkungan|20|40|68.18
+Pendidikan Kepelatihan Olahraga|63|110|81.82
+Pendidikan Biologi|31|65|44.78
+Pendidikan Pancasila dan Kewarganegaraan|70|123|59.52
+Pendidikan Anak Usia Dini|66|145|69.05
+Agribisnis|53|89|40.82
+Pendidikan Ilmu Pengetahuan Alam|58|51|65.22
+Pendidikan Bahasa Inggris|103|152|40.27
+Kimia|30|38|67.44
+Teknik Elektro|37|64|57.14
+Teknik Arsitektur|61|100|44.78
+Biologi|31|56|53.7
+Fisika|14|14|99
+Agroteknologi|42|68|66.67
+Manajemen Pendidikan|68|125|62.34
+Pendidikan Ekonomi|106|169|65.79
+Pendidikan Seni Rupa|41|37|74.07
+Sosiologi|47|82|73.53
+Statistika|29|35|48.15
+Pendidikan Sejarah|37|112|46.55
+Pendidikan Sendratasik|25|26|37.5
+Teknologi Rekayasa Energi Terbarukan (D4)|66|63|99
+Perencanaan Wilayah dan Kota|51|71|88.89
+Pendidikan Teknologi Informasi|63|77|75.47
+Pendidikan Fisika|23|18|60.98
+Matematika|26|28|59.52
+Pendidikan Jasmani Kesehatan dan Rekreasi|91|113|99
+Ekonomi Pembangunan|67|80|83.72
+Pendidikan Matematika|37|49|56.25
+Ilmu Kelautan|34|34|99
+Pendidikan Teknik Mesin|58|53|99
+Ilmu Teknologi Pangan|55|51|68.18
+Pendidikan Geografi|33|35|99
+Peternakan|55|38|99
+Pendidikan Masyarakat|44|18|99
+Teknologi Hasil Perikanan|65|19|99
+Manajamen Sumberdaya Perairan|65|21|99
+Budidaya Perairan|62|14|99
+Pendidikan Vokasional Konstruksi Bangunan|20|1|99
+Teknologi Penangkapan Ikan|35|1|99`,
+"Unpatti":`Pendidikan Dokter|60|770|7.98
+Teknik Perminyakan|20|201|11.9
+Farmasi|41|320|8.82
+Ilmu Komputer|44|289|10.24
+Teknik Geologi|21|135|16.67
+Bimbingan Konseling|32|128|20.56
+Teknik Sipil|52|199|25
+Keselamatan dan Kesehatan Kerja|12|45|30
+Pendidikan Bahasa Indonesia|48|114|47.06
+Pendidikan Pancasila dan Kewarganegaraan|44|115|60
+Teknik Industri|40|112|32.61
+Pendidikan Sejarah|60|114|58.73
+Sains Biomedis|21|46|32.61
+PGSD|105|185|45.58
+Pendidikan Bahasa Inggris|58|104|43.01
+Ilmu Hukum|274|480|45.01
+Akuntansi|173|340|45.45
+Pendidikan Jasmani, Kesehatan, dan Rekreasi|51|76|87.18
+Ilmu Komunikasi|94|146|42.25
+Peternakan|17|19|47.62
+Teknik Perkapalan|28|33|68.18
+Manajemen|176|284|39.68
+Pendidikan Ekonomi|43|68|87.5
+Teknik Mesin|55|76|99
+Pendidikan Matematika|36|45|63.16
+Penyuluhan Pertanian|17|21|99
+Teknologi Hasil Pertanian|14|16|45
+Pendidikan Biologi|45|43|59.57
+Perencanaan Wilayah dan Kota|50|49|73.91
+Pendidikan Bahasa Jerman|12|13|60
+Kehutanan|33|30|56.41
+Statistika|43|47|46.15
+Pendidikan Geografi|61|72|87.8
+Administrasi Pendidikan|23|28|50
+Ilmu Administrasi Negara|85|102|85.07
+Agribisnis|25|32|81.82
+Agroteknologi|15|15|90.91
+Ilmu Pemerintahan|85|86|93.1
+Teknik Geofisika|20|14|88.24
+Teknik Kimia|16|15|99
+Teknik Sistim Perkapalan|16|19|75
+Sosiologi|80|55|99
+Pendidikan Fisika|48|24|99
+Biologi|30|17|90
+Ilmu Kelautan|37|18|99
+Pendidikan Akuntansi|36|11|99
+Ekonomi Pembangunan|87|58|99
+Bioteknologi|22|9|68.18
+Matematika|24|13|65.22
+Ilmu Lingkungan|14|5|99
+Pendidikan Kimia|39|12|99
+Pemuliaan Tanaman|12|4|99
+Manajemen Sumber Daya Perairan|31|14|99
+Budidaya Perairan|36|10|99
+Agrobisnis Perikanan|50|14|99
+Pendidikan Guru Sekolah Dasar (Kepulauan Aru)|45|9|99
+Kimia|23|6|99
+Teknik Transportasi Laut|26|6|99
+Pemanfaatan Sd Perikanan|52|16|99
+Pendidikan Luar Sekolah|46|8|99
+Pengelolaan Hutan|14|3|99
+Teknologi Hasil Perikanan|54|9|82.76
+Ilmu Tanah|13|3|99
+Fisika|27|4|99
+Pendidikan Guru Sekolah Dasar (Maluku Barat Daya)|46|4|99
+Ilmu Hukum (Kepulauan Aru)|33|3|99
+Pendidikan Matematika (Kepulauan Aru)|28|2|99
+Ilmu Hukum (Maluku Barat Daya)|34|2|99
+Akuntansi (Kepulauan Aru)|35|2|99
+Peternakan (Maluku Barat Daya)|21|1
+Rekayasa Instrumentasi dan Otomasi|10|1
+Pendidikan Bahasa Inggris (Maluku Barat Daya)|28|1|99
+Pendidikan Bahasa Inggris (Kepulauan Aru)|28|1|99
+Akuntansi (Maluku Barat Daya)|34|1|99
+Pendidikan Jasmani, Kesehatan, dan Rekreasi (Kepulauan Aru)|46|1|99`,
+"Unkhair":`Pendidikan Dokter|38|340|12.08
+Farmasi|41|266|10.34
+Usaha Perjalanan Wisata (D3)|16|106|99
+Teknik Pertambangan|59|246|23.4
+Teknik Informatika|79|318|17.93
+Psikologi|32|125|19.67
+Manajemen|116|312|27.8
+PGSD|83|185|40.79
+Teknik Sipil|80|170|37.34
+Pendidikan Bahasa Indonesia|44|92|56.14
+Teknik Industri|38|60|64.44
+Akuntansi|96|206|31.72
+Pendidikan Pancasila dan Kewarganegaraan|36|68|67.5
+Ilmu Hukum|160|216|65.57
+Pendidikan Bahasa Inggris|64|72|91.11
+Pendidikan Guru Anak Usia Dini|102|94|72.84
+Pendidikan Matematika|38|34|99
+Sastra Indonesia|13|14|60
+Pendidikan Biologi|40|35|73.17
+Arsitektur|53|47|75
+Sastra Inggris|48|37|72
+Agribisnis|35|31|92.31
+Antropologi Sosial|19|15|99
+Pendidikan Fisika|27|21|93.75
+Ilmu Sejarah|21|17|85.71
+Teknik Mesin|52|38|99
+Ilmu Kelautan|27|14|99
+Teknologi Pertanian|20|17|83.33
+Kehutanan|28|22|87.5
+Agroteknologi|33|16|99
+Ekonomi Pembangunan|114|69|99
+Pendidikan Geografi|36|25|92
+Teknik Elektro|64|36|99
+Pendidikan Kimia|40|18|85.71
+Ilmu Tanah|26|13|99
+Budidaya Perairan|27|12|99
+Pendidikan Ilmu Pengetahuan Alam|52|16|99
+Manajemen Sumberdaya Perairan|37|8|99
+Peternakan|33|4|99
+Pemanfaatan Sumberdaya Perairan|27|2|99`,
+"Uncen":`Pendidikan Dokter|40|449|7.41
+Farmasi|22|170|4.89
+Ilmu Keperawatan|21|146|5.68
+Teknik Pertambangan|22|137|9.49
+Teknik Sipil (D3)|28|113|99
+Teknik Sipil|22|73|13.54
+Sistem Informasi|22|76|10.57
+Manajemen Administrasi Perkantoran|42|67|26.32
+Teknik Elektro|27|31|41.94
+Teknik Elektronika (D3)|25|33|99
+Teknik Mesin (D3)|22|31|99
+Teknik Mineral (D3)|25|30|99
+Pendidikan Guru Sekolah Dasar|50|55|23.15
+Hubungan Internasional|45|41|39.22
+Perencanaan Wilayah dan Kota|30|30|61.9
+Akuntansi|123|103|28.65
+Manajemen|121|96|34.64
+Ilmu Administrasi Negara|42|30|46.51
+Teknik Geologi|25|17|59.09
+Teknik Mesin|29|15|54.17
+Biologi|22|12|66.67
+Ilmu Pemerintahan|43|27|40
+Ilmu Kesehatan Masyarakat|247|177|57.6
+Pendidikan Bahasa Inggris|53|19|60.98
+Ilmu Hukum|225|79|54.95
+Statistika|21|7|58.82
+Teknologi Pangan|19|9|99
+Ilmu Kelautan|22|8|99
+Ilmu Kesejahteraan Sosial|55|14|99
+Bimbingan Konseling|57|12|96.15
+Fisika|27|5|99
+Pendidikan Biologi|53|11|99
+Ilmu Ekonomi|146|24|99
+Pendidikan Guru Anak Usia Dini|64|10|99
+Pendidikan Matematika|60|9|99
+Matematika|27|4|99
+Manajemen Pendidikan|66|10|99
+Pendidikan Geografi|57|8|99
+Antropologi Sosial|51|6|99
+Pendidikan Bahasa Sastra Indonesia dan Daerah|54|6|99
+Pendidikan Pancasila dan Kewarganegaraan|57|6|99
+Teknik Geofisika|23|2|99
+Sosiologi|50|4|99
+Kimia|25|2|99
+Ilmu Perikanan|26|2|99
+Pendidikan Fisika|65|4|99
+Ilmu Perpustakaan|51|3|99
+Ilmu Keolahragaan|104|7|99
+Pendidikan Kimia|64|3|99
+Pendidikan Kepelatihan Olahraga|138|6|99
+Pendidikan Sejarah|59|1|99
+Pendidikan Jasmani Kesehatan Rekreasi|64|1|99`,
+"Unmus":`Teknik Informatika|68|55|29.67
+Teknik Sipil|48|29|46.34
+Manajemen|108|74|37.39
+Sistem Informasi|50|28|38.46
+Akuntansi|60|33|35.82
+Ilmu Hukum|108|40|51.19
+Ilmu Administrasi Negara|100|43|42.11
+Agribisnis|40|14|80
+Pendidikan Guru Sekolah Dasar|88|33|94.59
+Pendidikan Matematika|15|4|60
+Pendidikan Komputer|47|9|53.57
+Pendidikan Kimia|18|4|75
+Teknik Mesin|34|9|92.31
+Pendidikan Bahasa Inggris|24|6|99
+Keteknikan Pertanian|32|9|85.71
+Teknik Sistem Perkapalan|18|6|99
+Peternakan|22|5|80
+Sastra Inggris|15|6|54.55
+Teknik Elektro|30|7|80
+Pendidikan Ekonomi|47|9|99
+Arsitektur|26|7|71.43
+Agroteknologi|30|6|54.55
+Pendidikan Guru Anak Usia Dini|31|5|99
+Ilmu Politik|23|4
+Perencanaan Wilayah dan Kota|29|7|99
+Pendidikan Bahasa dan Sastra Indonesia|52|8|99
+Ekonomi Pembangunan|53|8|99
+Pembangunan Sosial|19|2
+Pendidikan Fisika|19|1|99
+Manajemen Sumberdaya Perairan|32|1|99
+Pendidikan Jasmani, Kesehatan dan Rekreasi|93|3|99`,
+"Unipa":`Teknik Informatika|32|70|18.18
+Manajemen|36|39|28.72
+Teknik Pertambangan|27|35|26.67
+Teknik Sipil|24|35|27.27
+Akuntansi|39|29|32.14
+Teknik Komputer (D3)|37|26|99
+Pendidikan Guru Sekolah Dasar|48|18|49.18
+Kehutanan|81|17|99
+Ekonomi Pembangunan|52|16|99
+Budidaya Perikanan (D3)|28|10|99
+Kesehatan Hewan (D3)|27|9|99
+Teknik Perminyakan|49|9|82.76
+Konservasi Sumberdaya Hutan (D3)|18|8
+Teknik Geologi|37|8|99
+Teknik Listrik (D3)|27|6|99
+Agribisnis|40|8|99
+Pendidikan Biologi|65|8|99
+Pendidikan Bahasa Inggris|64|7|99
+Teknologi Hasil Pertanian|41|7|99
+Sastra Inggris|21|6|80
+Teknik Elektro|37|6|99
+Ekowisata (D3)|28|4|99
+Antropologi|23|5|99
+Budidaya Ternak (D3)|28|3|99
+Budidaya Tanaman Pangan (D3)|35|3|99
+Budidaya Tanaman Perkebunan (D3)|35|3
+Sastra Indonesia|24|4|99
+Ilmu Kelautan|41|4|99
+Pendidikan Matematika|63|3|99
+Agroteknologi|41|3|99
+Kimia|42|3|99
+Peternakan|39|3|99
+Teknik Pertanian dan Biosistem|40|3|99
+Manajemen Sumberdaya Perairan|42|2|99
+Matematika|40|2|99
+Biologi|43|1|99
+Ilmu Lingkungan|39|1|99
+Pendidikan Kimia|69|1|99
+Konservasi Hutan|42|1|99
+Pendidikan Fisika|41|1|99
+Nutrisi dan Teknologi Pakan Ternak|41|1
+Ilmu Tanah|40|1|99`};
 // RERATA: rata-rata skor UTBK peserta diterima, skala rata-rata 7 subtes. Rerata SNPMB 2024 digeser +8 (beda rata-rata 7 kampus ke survei 2026),
-// dirata-rata dengan median survei @TakanashiKim 2026, lalu +20 karena surveinya memakai cara dibagi 8. ITS dan Undip hanya dari SNPMB, Unhas hanya dari survei, UNS hanya dari SNPMB, Unesa dari rerata 2026 per prodi (impresiupdate.id).
-const RERATA={ITB:748,UI:727,UGM:719,ITS:702,Unair:684,Undip:681,Unpad:677,UB:662,UPNYK:655,Unhas:620,UNS:654,UPNVJ:650,Unnes:621,UNJ:620,Unesa:590};
+// dirata-rata dengan median survei @TakanashiKim 2026, lalu +20 karena surveinya memakai cara dibagi 8. ITS, Undip, dan semua kampus mulai IPB hanya dari SNPMB, Unhas hanya dari survei, UNS hanya dari SNPMB, Unesa dari rerata 2026 per prodi (impresiupdate.id).
+const RERATA={ITB:748,UI:727,UGM:719,ITS:702,Unair:684,Undip:681,Unpad:677,UB:662,UPNYK:655,Unhas:620,UNS:654,UPNVJ:650,Unnes:621,UNJ:620,Unesa:590,IPB:676,UNY:640,USU:627,Unsoed:626,UPNVJT:615,Unud:609,UM:603,Polban:638,PENS:632,PNJ:620,Polines:608,Polinema:585,PPNS:578,Polibatam:568,Polmed:556,PNP:555,Polsri:544};
 // SNBP kampus lain: kursi dibanding peminat 2025 (kampusimpian.com, mengutip SNPMB), dibatasi 99.
 // KETAT: prodi|keketatan SNBP %|keketatan mandiri %. UI: SNBP dan SIMAK 2026 (simak.ui.ac.id). Unair: SNBP 2025, mandiri 2025, Kedokteran SNBP 2026. Undip: mandiri = kursi 2026 / pendaftar 2025
 const KETAT=`UGM: Kedokteran|2.68|1.04
