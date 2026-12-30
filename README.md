@@ -8,6 +8,7 @@ Website untuk melihat target nilai dan peluang masuk PTN 2027 lewat SNBP, SNBT, 
 - `data.js`: data prodi, kampus, dan daftar logo
 - `sekolah.js`: Top 1000 Sekolah berdasarkan UTBK 2022 (LTMPT), dimuat saat bagian Sekolah dibuka
 - `sekolah-lain.js`: 42 ribu SMA, SMK, MA, dan sederajat di luar Top 1.000 (Data Referensi Kemendikdasmen, Desember 2026), dimuat saat sekolah dicari
+- Kuota eligible SNBP 2027 di kedua berkas itu dari snpmb.id/snbp/kuota-sekolah, diambil 30 Desember 2026. Ambil ulang setelah masa sanggah 15 Januari 2027
 - `qris.png`: QRIS ITS SATSET untuk pop-up donasi. Kosongkan `const QRIS` di `index.html` untuk mematikannya
 - `kalibrasi.py`: uji rumus target UTBK ke 57 prodi dan rerata 50 prodi Unesa
 - `cek-snbp.js`: uji rumus persentase SNBP (`node cek-snbp.js`)
